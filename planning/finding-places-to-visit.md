@@ -59,3 +59,9 @@ elsewhere.
 - **Own experience (Coyoctor, August 2026):** a site with no opening hours on Google Maps
   and reviews that made it sound like open ground was locked behind a gate when I arrived
   at 6 pm ([the story]({{ '/2026/08/24/south-through-ecuador-chimborazo-cuenca-ingapirca.html' | relative_url }})).
+
+## Museum first, site second
+- **Own experience (Lambayeque, Peru, August 2026):** when a site's finds are shown in a
+  museum elsewhere, the site itself may add little. After the Tumbas Reales museum, the
+  site where the tombs were found was not very informative
+  ([the story]({{ '/2026/08/26/into-peru-a-desert-camp-and-the-lambayeque-tombs.html' | relative_url }})).
