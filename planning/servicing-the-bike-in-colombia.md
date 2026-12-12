@@ -33,7 +33,7 @@ warranty booklet.
 
 ## Know your tool kit
 - **Own experience (2026):** my bike came with a small tool bag under the seat. I only found
-  it after paying a mechanic to tighten a mirror that I could have tightened myself.
+  it after asking a mechanic to tighten a mirror that I could have tightened myself.
 
 ## Tyre pressure
 - **Own experience (2026):** the owner's manual and the sticker on the swingarm both give
