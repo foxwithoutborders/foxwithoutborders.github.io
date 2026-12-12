@@ -38,3 +38,10 @@ Which map apps worked for me on the road. This is my experience, not a rulebook.
   closed the main roads across the mountains for days
   ([the story]({{ '/2026/08/10/a-week-near-ulloa-and-an-earthquake.html' | relative_url }})).
   Check on the morning which roads are open before you load the bike.
+
+## Surface labels can be wrong
+- **Own experience (Huila, August 2026):** a Wikiloc track called the road from La Argentina
+  to Isnos mostly offroad, and OsmAnd had no reliable surface for it either. On the ground
+  it was gravel with erosion, with no offroad at all. Before the Trampolín de la Muerte I
+  looked at the road on Google Street View, and that matched what I found
+  ([the story]({{ '/2026/08/15/san-agustin-isnos-and-the-trampolin-de-la-muerte.html' | relative_url }})).
