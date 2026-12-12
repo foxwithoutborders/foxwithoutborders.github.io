@@ -71,7 +71,12 @@ Chocó ([SGC](https://www2.sgc.gov.co/Noticias/Paginas/Sismo-de-magnitud-7-4-el-
 checked 12 December 2026).
 
 I had planned to visit the Museo del Oro Quimbaya in Armenia that day, and I still rode
-there. The museum was closed. For the way back I took the paved road that looked better,
+there. The museum was closed. So was every Suzuki shop I tried: I had hoped to get the
+broken right mirror replaced, but after the earthquake everything was shut.
+
+Around these days, on a hard trocha between Ulloa and Armenia, I rode too fast for the
+road. A bump made the bike jump, and I crashed into the mud slope beside the track. The
+windshield was bent backwards. For the way back I took the paved road that looked better,
 and it turned out to be worse, because of the landslides.
 
 ![A landslide on the road back from Armenia]({{ '/assets/images/colombia/quake-landslide-traffic.jpg' | relative_url }})
