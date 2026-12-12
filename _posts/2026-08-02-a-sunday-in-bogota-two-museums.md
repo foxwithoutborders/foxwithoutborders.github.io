@@ -4,9 +4,8 @@ title: "A Sunday in Bogotá: two museums, one worth it"
 date: 2026-08-02
 ---
 
-On Sunday 2 August I took public transport downtown. I bought a TuLlave card at the
-TransMilenio station. Every bus of line 6, the one Google Maps suggested, passed without
-taking passengers, so I took line 8 instead.
+On Sunday 2 August I took TransMilenio downtown. Every bus of line 6, the one Google Maps
+suggested, passed without taking passengers, so I took line 8 instead.
 
 The Museo del Oro was highly worth it. I listened to the audio guide on my phone over the
 museum's wifi, until after about two hours the page blocked me because it took me for a
