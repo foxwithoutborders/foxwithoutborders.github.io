@@ -20,3 +20,12 @@ This is my experience, not riding instruction.
 ## Front brake pads wear fast
 - **Own experience (Colombia, 2026):** the original front brake pads were down to about 2 mm
   at 6,000 km, after many mountain descents. Check them regularly.
+
+## Steep mud
+- **Own experience (Colombia, 2026):** I fell at low speed on a steep, muddy track going
+  downhill. On very slick mud I couldn't find any way of braking that held the loaded bike.
+  The decision that counts is made at the top: whether the descent is rideable at all, or
+  whether to turn around.
+- **Own experience (Colombia, 2026):** a local who helped me lift the bike rides that track
+  every day, on a light commuter bike with bald tyres, and said he had never crashed there.
+  Knowing the line and riding a light bike count for a lot.

@@ -81,6 +81,22 @@ Interculturalidad, saw there wasn't really a lot to get out of it, and continued
 planned to camp near the Laguna de la Cocha, but because of the rain I skipped it and took
 a hotel in Pasto.
 
+## The last coupon service
+
+In Pasto the motorcycle was due for its 6,000 km service, the last free one in the
+warranty booklet. I lost time finding the right place: one of the three dealer addresses
+in the booklet turned out to be the workshop of another brand, with a store next door that
+only sold motorcycles. At one of the two branches that do services they took the bike
+without an appointment, and I got it back the same day. They messaged me to ask before
+replacing the worn front brake pads. I felt well treated as a foreigner, and they took
+care to explain things so that I could understand them with my basic Spanish.
+
+I didn't think much would change after this service: the bike had worked fine so far. As I
+understood it, the warranty only covered the motorcycle in Colombia, so it ended anyway
+once I left the country, and no service abroad would give it back. The warranty mattered
+mostly for resale: a bike still under warranty and always serviced in Colombia would have
+sold better.
+
 ## The Museo del Oro in Pasto
 
 In Pasto I visited the Museo del Oro Nariño. It was fine indeed, with many explanations
