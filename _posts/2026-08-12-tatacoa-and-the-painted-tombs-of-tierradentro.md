@@ -74,4 +74,5 @@ also quite remote for what it is.
 
 Leaving Tierradentro was the only moment on the trip when I believe I saw members of an
 armed group, at their checkpoint along the road. They didn't wear camouflage, they had
-rubber boots and automatic rifles. They didn't stop me.
+rubber boots and automatic rifles, so I assume they were paramilitaries. They didn't stop
+me.
