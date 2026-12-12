@@ -44,3 +44,6 @@ This is my experience, not a rulebook.
 - **Own experience (2026):** keep iOverlander check-ins short. What helps the next traveller
   is what has changed or what the entry gets wrong (is the road open, which pin is right),
   not how to camp.
+- **Own experience (Punta Balcones, Peru, August 2026):** a flat parking area with raised
+  platforms above the sand, reachable over only a couple of metres of soft sand; quiet,
+  no dogs ([the story]({{ '/2026/08/26/into-peru-a-desert-camp-and-the-lambayeque-tombs.html' | relative_url }})).

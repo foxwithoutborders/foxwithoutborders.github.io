@@ -24,6 +24,10 @@ not a rulebook.
 - **Own experience (Quindío, August 2026):** the same eSIM works with two networks in
   Colombia, Claro and Tigo. In the mountains around Salento, Claro refused me while Tigo
   worked. If data stops, switch off automatic network selection and try the other network.
+- **Own experience (Peru, August 2026):** after crossing into Peru, the same eSIM
+  registered on all three networks but gave no data. The access point I had added in
+  Colombia had disappeared at the border; Airalo's support told me, and adding it again
+  fixed it at once. After a border, check the access point first.
 
 ## Download before remote places
 - **Own experience (Tierradentro, August 2026):** at San Andrés de Pisimbalá there was
