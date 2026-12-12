@@ -31,6 +31,13 @@ warranty booklet.
 - **Own experience (Bogotá, August 2026):** one shop asked me to wash the bike before the
   service. It was the only one on the whole trip that did.
 
+## Small repairs without an appointment
+- **Own experience (Neiva, August 2026):** a Suzuki dealer replaced both mirrors as a walk-in,
+  in about 15 minutes, for about 28,100 COP each. It worked because they had the genuine
+  parts in stock and a free moment; a part that has to be ordered can take days.
+- **Own experience (Armenia, August 2026):** on the day of the earthquake of 10 August every
+  Suzuki shop I tried was closed.
+
 ## Know your tool kit
 - **Own experience (2026):** my bike came with a small tool bag under the seat. I only found
   it after asking a mechanic to tighten a mirror that I could have tightened myself.
