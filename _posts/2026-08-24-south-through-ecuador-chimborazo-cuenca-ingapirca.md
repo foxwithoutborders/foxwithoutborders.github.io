@@ -42,6 +42,25 @@ Behind the museum are the ruins and terraces of the old site.
 
 ![A stone water channel]({{ '/assets/images/ecuador/pumapungo-water-channel.jpg' | relative_url }})
 
+## A mechanic in Cuenca
+
+In Cuenca I took the motorcycle to Morejón Motos. Google Maps only showed me the Suzuki car
+dealer in town; I found this shop on Suzuki's list of motorcycle workshops. I walked in
+without an appointment and was served at once. The bike needed three things: the mirror
+had broken again, the handlebar was still bent from the crash on Guagua Pichincha, and the
+windshield was still bent back from
+[the crash near Armenia]({{ '/2026/08/10/a-week-near-ulloa-and-an-earthquake.html' | relative_url }}).
+
+They had no Suzuki mirror in stock, so instead of making me wait for one they fitted a
+Honda mirror that fits. They bent the handlebar back into line cold, and bent the
+windshield back into place. Two mechanics took about 45 minutes, and it cost 35 USD for
+everything. The mechanic spoke fluent English, clearly enjoyed the work, and knew his way
+around adventure bikes.
+
+I felt good leaving. It was the first time I saw a mechanic actually look for a practical
+solution to a problem, where others would probably just have told me to replace the part.
+The handlebar held for the rest of the trip.
+
 ## Cojitambo and Coyoctor
 
 Cojitambo was a nice walk up the hill, but again a ruin, and I would see plenty of ruins

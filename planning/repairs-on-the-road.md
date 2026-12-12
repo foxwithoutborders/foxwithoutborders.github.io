@@ -1,0 +1,27 @@
+---
+layout: page
+title: Repairs on the road
+permalink: /planning/repairs-on-the-road/
+---
+
+Small repairs after falls, on a Suzuki V-Strom 250 SX in 2026. This is my experience, not
+repair instructions.
+
+## Ask for a practical fix, not only a new part
+- **Own experience (Cuenca, Ecuador, August 2026):** a workshop bent my bent handlebar back
+  into line cold, bent the windshield back, and fitted a Honda mirror because no Suzuki one
+  was in stock, all as a walk-in, in about 45 minutes, for 35 USD. The handlebar held for
+  the rest of the trip.
+- **Own experience (2026):** it was the first time on the trip that a mechanic looked for a
+  practical solution where others would probably just have told me to replace the part.
+
+## A bent crash bar
+- **Own experience (2026):** several falls bent my aftermarket crash bar inward. Part of it
+  looked dangerously close to the engine cover, but when I checked again, that spot sits
+  that close by design.
+- **Own experience (2026):** the bent bar only caused trouble twice: once when a screw or
+  the bar itself came loose and it rattled, and once when it touched the oil cooler and
+  rattled again.
+- **Own experience (Calama, Chile, October 2026):** the only mechanic who was willing to try
+  straightening it was in Calama. He bent it with his own strength, so it didn't get back
+  to its original shape.

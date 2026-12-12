@@ -72,6 +72,9 @@ downhill and claimed he did it in third gear, which I struggle to believe: I had
 the bike some of the way down while the road kept skidding, and finally did the last
 stretch in first gear.
 
+I believe this crash also bent the handlebar slightly. I only noticed later that it no
+longer lined up with the front wheel; riding, I didn't feel it.
+
 I waited in Lloa to avoid Quito's rush hour.
 
 ![The view from Lloa in the evening]({{ '/assets/images/ecuador/quito-from-above.jpg' | relative_url }})
