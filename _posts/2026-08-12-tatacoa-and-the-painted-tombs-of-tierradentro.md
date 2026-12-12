@@ -17,18 +17,16 @@ it later). Otherwise it was a nice night.
 
 ![A cactus in the Tatacoa desert]({{ '/assets/images/colombia/tatacoa-cactus.jpg' | relative_url }})
 
-## New mirrors in Neiva
+## Neiva and La Plata
 
-On the way south I passed through Neiva. By then the left mirror had also come loose, in
-another small crash on a trocha, and several falls had bent the crash bar inward, closer to
-the plastic engine cover. At Moto Sport, the Suzuki dealer, I walked in and asked whether
-they had time. They did, had both genuine mirrors in stock, and fitted them in about
-15 minutes, for about 28,100 COP each. I felt well treated there as a foreigner without
-fluent Spanish.
+The next day, on the way to La Plata, I passed through Neiva. By then the left mirror had
+also come loose, in another small crash on a trocha, and several falls had bent the crash
+bar inward, closer to the plastic engine cover. At Moto Sport, the Suzuki dealer, I walked
+in and asked whether they had time. They did, had both genuine mirrors in stock, and fitted
+them in about 15 minutes, for about 28,100 COP each. I felt well treated there as a
+foreigner without fluent Spanish.
 
-## Lunch in La Plata
-
-The next day I stopped for lunch in La Plata. I ordered mamona without knowing what it
+Then I stopped for lunch in La Plata. I ordered mamona without knowing what it
 was. It came with a purple drink that tasted like coconut; I still don't know what it
 was.
 
