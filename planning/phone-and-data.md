@@ -16,3 +16,11 @@ not a rulebook.
 - **Own experience (Boyacá, July 2026):** it wasn't the riding itself. Near Tasco the phone
   also rebooted while I was standing on foot in an area with weak signal. Up in the páramo,
   where there was no signal at all, it didn't reboot.
+
+## An eSIM that connects but gives no data
+- **Own experience (Colombia, August 2026):** after installing a new Airalo eSIM for Latin
+  America, the phone found the network but had no data. The install hadn't set the access
+  point (APN). Adding the APN shown in the Airalo app by hand fixed it.
+- **Own experience (Quindío, August 2026):** the same eSIM works with two networks in
+  Colombia, Claro and Tigo. In the mountains around Salento, Claro refused me while Tigo
+  worked. If data stops, switch off automatic network selection and try the other network.

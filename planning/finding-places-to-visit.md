@@ -29,3 +29,10 @@ elsewhere.
   a "Piedras Pintadas" pin near Gámeza showed rock paintings that looked newly made, not
   ancient. Near Tasco, neither the Google Maps pin nor a Wikiloc track got me to the rock
   paintings at all ([the story]({{ '/2026/07/29/over-the-paramo-to-charala-and-a-rock-art-hunt.html' | relative_url }})).
+
+## Read up before a museum
+- **Own experience (Bogotá, August 2026):** a museum gave me most when I already knew some
+  of the history. Of two big museums in Bogotá on the same day, the one where I had some
+  context was worth it and the other gave me almost nothing
+  ([the story]({{ '/2026/08/02/a-sunday-in-bogota-two-museums.html' | relative_url }})).
+  Since then I try to read about a country's history before its big museums.

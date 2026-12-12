@@ -45,3 +45,7 @@ Each item says what kind of evidence it is. Rules change: check the source befor
 ## Getting around Medellín
 - **Own experience (July 2026):** I used a Cívica card on the metro and on buses
   (for example to Parque Ecológico La Romera). Fares felt affordable.
+
+## Getting around Bogotá
+- **Own experience (August 2026):** TransMilenio and the city buses need a TuLlave card. I
+  bought mine at the ticket window of a TransMilenio station.
