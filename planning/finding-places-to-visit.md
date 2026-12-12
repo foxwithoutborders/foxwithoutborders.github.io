@@ -29,6 +29,10 @@ elsewhere.
   a "Piedras Pintadas" pin near Gámeza showed rock paintings that looked newly made, not
   ancient. Near Tasco, neither the Google Maps pin nor a Wikiloc track got me to the rock
   paintings at all ([the story]({{ '/2026/07/29/over-the-paramo-to-charala-and-a-rock-art-hunt.html' | relative_url }})).
+- **Check a street name before you ride for it.** **Own experience (Roldanillo, August 2026):**
+  tourism websites described a mural street, the "Calle de las Letras". I could find
+  nothing about it on Google
+  ([the story]({{ '/2026/08/10/a-week-near-ulloa-and-an-earthquake.html' | relative_url }})).
 
 ## Read up before a museum
 - **Own experience (Bogotá, August 2026):** a museum gave me most when I already knew some
@@ -36,3 +40,9 @@ elsewhere.
   context was worth it and the other gave me almost nothing
   ([the story]({{ '/2026/08/02/a-sunday-in-bogota-two-museums.html' | relative_url }})).
   So read about a country's history before you visit its big museums.
+
+## Sites can close on the day
+- **Own experience (Tierradentro, August 2026):** on the day of my visit a tomb site and a
+  museum were closed, and I only learned it at the ticket office
+  ([the story]({{ '/2026/08/12/tatacoa-and-the-painted-tombs-of-tierradentro.html' | relative_url }})).
+  Ask there what is open before you plan your day.

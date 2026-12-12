@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "A week near Ulloa, and an earthquake"
-date: 2026-08-06
+date: 2026-08-10
 ---
 
 For a week I stayed on a finca near Ulloa and rode out on day trips, without luggage. The

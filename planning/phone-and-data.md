@@ -24,3 +24,8 @@ not a rulebook.
 - **Own experience (Quindío, August 2026):** the same eSIM works with two networks in
   Colombia, Claro and Tigo. In the mountains around Salento, Claro refused me while Tigo
   worked. If data stops, switch off automatic network selection and try the other network.
+
+## Download before remote places
+- **Own experience (Tierradentro, August 2026):** at San Andrés de Pisimbalá there was
+  almost no mobile data. Download offline maps and any guide to the site before you get
+  there.
