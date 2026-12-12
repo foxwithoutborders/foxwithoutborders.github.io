@@ -16,7 +16,10 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   if you are not the owner. The procedure costs nothing.
   Source: [gob.ec – Autorización de internación de vehículo de turista](https://www.gob.ec/senae/tramites/autorizacion-internacion-vehiculo-turista-al-territorio-ecuatoriano).
   Checked 2026-12-12.
-- **Own experience (August 2026):** the crossing was fast.
+- **Own experience (August 2026):** the crossing was fast. It was the only border on my
+  trip where an official inspected the motorcycle, and only superficially. At the other
+  borders they only wanted to see a photo of the bike parked at the border, or nothing
+  at all.
 
 ### Keep your things with you
 - **Own experience (August 2026):** on the Colombian side many people were roaming around
