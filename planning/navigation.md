@@ -23,6 +23,6 @@ Which map apps worked for me on the road. This is my experience, not a rulebook.
 - **Own experience (Colombia, August 2026):** to stop OsmAnd from sending me onto tracks just
   to save distance, I made two motorcycle profiles. The first is my default for paved roads,
   with "No unpaved roads" and "Avoid 4WD roads" switched on. The second allows unpaved roads,
-  for days when I want a track or the last stretch to a camp or finca is dirt. Switching
-  profile takes two taps. The avoid settings also show as chips on the route screen, where
-  you can drop one for a single route without changing the profile.
+  for days when I want a track or the last stretch to a camp or finca is dirt. The avoid
+  settings also show as chips on the route screen, where you
+  can drop one for a single route without changing the profile.

@@ -35,4 +35,4 @@ elsewhere.
   of the history. Of two big museums in Bogotá on the same day, the one where I had some
   context was worth it and the other gave me almost nothing
   ([the story]({{ '/2026/08/02/a-sunday-in-bogota-two-museums.html' | relative_url }})).
-  Since then I try to read about a country's history before its big museums.
+  So read about a country's history before you visit its big museums.
