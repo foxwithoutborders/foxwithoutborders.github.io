@@ -32,8 +32,14 @@ Then I walked through the centre, past a lot of murals.
 
 ![A portrait mural in the centre]({{ '/assets/images/colombia/bogota-mural-portrait.jpg' | relative_url }})
 
-I walked almost all the way back to my flat and didn't see a single food stall. In the end
-I sat down in an empanada shop and tried an avena casera, which tastes like an oat shake,
+I walked almost all the way back to my flat and didn't see a single food stall. That
+evening I found out why: since April 2026 a city decree, Decreto 117 de 2026, prohibits
+street vendors from using or storing gas cylinders in public space
+([Alcaldía de Bogotá](https://bogota.gov.co/mi-ciudad/gobierno/bogota-fortalece-la-organizacion-y-preservacion-del-espacio-publico),
+checked 12 December 2026). The AI assistant I used as my travel guide hadn't told me, so I
+walked through the city looking for stalls until I figured out that something was wrong.
+
+In the end I sat down in an empanada shop and tried an avena casera, which tastes like an oat shake,
 and masato, a fermented drink made from corn or rice. The corn one was slightly sour and
 sweet, with a cinnamon flavour, while the rice one lacked the sourness.
 
