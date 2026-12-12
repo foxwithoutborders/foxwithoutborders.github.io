@@ -11,6 +11,11 @@ This is my experience, not a rulebook.
 - **Own experience (Colombia, July 2026):** a room cost me about 18 to 30 USD a night,
   which was most of my daily spending.
 
+## A base for a week
+- **Own experience (Colombia, August 2026):** for a week's break I searched Airbnb with
+  filters for the whole week's price, a kitchen, a washing machine, wifi and parking. That
+  found a whole cottage on a finca, with more privacy than any of the rooms.
+
 ## A bed with a safe place for the bike
 - **Own experience (2026):** the real constraint wasn't price but custody: somewhere the
   bike and luggage are safe while I'm out hiking or in a museum. That's also why I camped
@@ -36,3 +41,6 @@ This is my experience, not a rulebook.
   entry, add a check-in to it instead of a new pin a few metres away. On one hill above a
   reservoir there were already two pins and a comment for the same spot; a third pin would
   only have confused the next traveller.
+- **Own experience (2026):** keep iOverlander check-ins short. What helps the next traveller
+  is what has changed or what the entry gets wrong (is the road open, which pin is right),
+  not how to camp.
