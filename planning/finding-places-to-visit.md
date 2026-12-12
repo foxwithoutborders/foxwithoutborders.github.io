@@ -46,3 +46,8 @@ elsewhere.
   museum were closed, and I only learned it at the ticket office
   ([the story]({{ '/2026/08/12/tatacoa-and-the-painted-tombs-of-tierradentro.html' | relative_url }})).
   Ask there what is open before you plan your day.
+
+## Street food can beat the museums
+- **Own experience (Ecuador, August 2026):** in Quito the street food was a special
+  experience, while the archaeological museums showed things I would later see much more
+  of in Peru ([the story]({{ '/2026/08/19/into-ecuador-a-week-in-quito.html' | relative_url }})).
