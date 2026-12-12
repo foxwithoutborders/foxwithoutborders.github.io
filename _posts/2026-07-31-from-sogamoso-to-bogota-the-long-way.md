@@ -2,6 +2,7 @@
 layout: post
 title: "From Sogamoso to Bogotá the long way"
 date: 2026-07-31
+description: "From Sogamoso to Bogotá the long way: the Suamox museum, Villa de Leyva, a hilltop camp above the Tominé reservoir and the Guavio reservoir, July 2026."
 ---
 
 On 31 July, before leaving Sogamoso, I visited the Suamox archaeological museum when it

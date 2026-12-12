@@ -2,6 +2,7 @@
 layout: post
 title: "Trujillo: Chan Chan, El Brujo and the Huaca de la Luna"
 date: 2026-09-04
+description: "Around Trujillo, Peru, from Huanchaco: the eroded adobe of Chan Chan and El Dragón, the well-preserved wall paintings of El Brujo and the Huaca de la Luna."
 ---
 
 ## Huanchaco

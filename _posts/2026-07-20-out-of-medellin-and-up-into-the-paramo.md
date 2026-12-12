@@ -2,6 +2,7 @@
 layout: post
 title: "Out of Medellín and up into the páramo"
 date: 2026-07-20
+description: "Fitting out the bike in Medellín, a tent parcel that never reached its pickup point, and the first ride out of Medellín up into the Colombian páramo."
 ---
 
 Before leaving Medellín I fitted the bike out. On 15 July I bought a phone mount; the shop adjusted it to

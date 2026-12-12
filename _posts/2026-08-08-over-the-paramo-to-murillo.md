@@ -2,6 +2,7 @@
 layout: post
 title: "Over the páramo to Murillo"
 date: 2026-08-08
+description: "Riding the public road over the páramo past the Nevado del Ruiz to Murillo, Tolima, up to about 4,100 m, and why the Valle de las Tumbas needs a park ticket."
 ---
 
 I had hoped to find a free way up to the Valle de las Tumbas on the Nevado del Ruiz. It

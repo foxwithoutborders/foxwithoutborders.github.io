@@ -2,6 +2,7 @@
 layout: post
 title: "Tatacoa, and the painted tombs of Tierradentro"
 date: 2026-08-12
+description: "A night at the Tatacoa desert (a disappointment), mirrors fixed in Neiva, and the painted underground tombs of Tierradentro, Colombia, August 2026."
 ---
 
 After the chaos on the Nevados road

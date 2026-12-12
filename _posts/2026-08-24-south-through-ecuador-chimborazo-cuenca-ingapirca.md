@@ -2,6 +2,7 @@
 layout: post
 title: "South through Ecuador: Chimborazo, Cuenca and Ingapirca"
 date: 2026-08-24
+description: "South through Ecuador by motorcycle: past Chimborazo, the Pumapungo museum and a mechanic in Cuenca, Cojitambo, Coyoctor and the Inca site of Ingapirca."
 ---
 
 ## Past Chimborazo

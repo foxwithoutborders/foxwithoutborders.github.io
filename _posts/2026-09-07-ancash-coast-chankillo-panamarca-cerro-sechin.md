@@ -2,6 +2,7 @@
 layout: post
 title: "The Áncash coast: Chankillo, Pañamarca and Cerro Sechín"
 date: 2026-09-07
+description: "The Áncash coast of Peru: Chankillo's towers seen only from afar, Pañamarca's reburied murals with access and hours, Cerro Sechín and the Chankillo fortress."
 ---
 
 For two nights I stayed in Tortugas, a small place by the sea near Casma.
