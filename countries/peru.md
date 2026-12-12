@@ -39,12 +39,10 @@ Each item says what kind of evidence it is. Rules change: check the source befor
 ## Tolls
 
 - **Own experience (2026):** I never paid a toll as a motorcyclist in Peru.
-- **Own experience (2026):** in Colombia there is always a lane for motorcycles to pass a
-  toll free on the right. Peruvian toll stations often have no such lane. More often there
-  is a gap for motorcycles on the other side of the road, so you may have to cross the
-  oncoming lanes; this was usually at small toll stations with little traffic.
-  Occasionally I had to leave the road completely and take a gravel path around the toll
-  station.
+- **Own experience (2026):** many Peruvian toll stations have a free passage for
+  motorcycles on the right. Occasionally it is on the left, so you have to cross the
+  oncoming lanes; this was mostly at small toll stations. At some there was nothing at
+  all, and I had to leave the road and take a gravel path around the toll station.
 
 ## Fuel
 
