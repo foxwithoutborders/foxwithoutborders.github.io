@@ -56,8 +56,11 @@ still pending, and that the site will be run separately from Kuélap although it
 
 On Tuesday I left my luggage at the reception of my guesthouse and rode to Nuevo Tingo
 with an empty bike. There I took the bus to the cable car; the cable car ticket, 26.50
-soles in cash, includes that bus. At the top I paid the entrance to Kuélap itself, 30
-soles for foreigners, and I needed my physical passport.
+soles in cash, includes that bus. The entrance to Kuélap itself I had to buy online in
+advance, for a fixed date and time slot, on the Ministry of Culture's site
+[tuboleto.cultura.pe](https://tuboleto.cultura.pe); I am not sure whether tickets can also
+be bought at the entrance. It was 30 soles for foreigners, and at the top I needed my
+physical passport.
 
 ![From the cable car]({{ '/assets/images/peru/kuelap-cable-car.jpg' | relative_url }})
 
