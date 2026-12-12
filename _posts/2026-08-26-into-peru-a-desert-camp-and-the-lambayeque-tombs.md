@@ -23,9 +23,6 @@ platforms, so a tent doesn't have to stand directly on the sand.
 
 ![My tent on a raised platform at Punta Balcones]({{ '/assets/images/peru/punta-balcones-camp.jpg' | relative_url }})
 
-From here on I often used my tent with only the inner net, without the outer cover
-against wind and rain, as it was mostly warm and dry.
-
 There were no dogs; only the seagulls and the waves made some noise at night. In the
 morning I saw a shy fox, which hadn't bothered me at night. There was a medium amount of
 litter on the beach, no houses for a couple of hundred metres, and two locals walking on

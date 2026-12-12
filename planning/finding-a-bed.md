@@ -47,5 +47,6 @@ This is my experience, not a rulebook.
 - **Own experience (Punta Balcones, Peru, August 2026):** a flat parking area with raised
   platforms above the sand, reachable over only a couple of metres of soft sand; quiet,
   no dogs ([the story]({{ '/2026/08/26/into-peru-a-desert-camp-and-the-lambayeque-tombs.html' | relative_url }})).
-- **Own experience (Peru, from August 2026):** on the dry coast I often pitched only the
-  inner net of the tent, without the outer cover, as it was mostly warm and dry.
+- **Own experience (Peru, from August 2026):** from my first camp in Peru on, I often used
+  the tent with only the inner net, without the outer cover against wind and rain, as it
+  was mostly warm and dry.
