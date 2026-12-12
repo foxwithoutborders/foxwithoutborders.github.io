@@ -33,6 +33,9 @@ elsewhere.
   tourism websites described a mural street, the "Calle de las Letras". I could find
   nothing about it on Google
   ([the story]({{ '/2026/08/10/a-week-near-ulloa-and-an-earthquake.html' | relative_url }})).
+- **Tourism texts can describe things that aren't there.** **Own experience (Cojitambo,
+  August 2026):** a tourism text described mortar between the stones; I couldn't see any
+  ([the story]({{ '/2026/08/24/south-through-ecuador-chimborazo-cuenca-ingapirca.html' | relative_url }})).
 
 ## Read up before a museum
 - **Own experience (Bogotá, August 2026):** a museum gave me most when I already knew some
@@ -51,3 +54,8 @@ elsewhere.
 - **Own experience (Ecuador, August 2026):** in Quito the street food was a special
   experience, while the archaeological museums showed things I would later see much more
   of in Peru ([the story]({{ '/2026/08/19/into-ecuador-a-week-in-quito.html' | relative_url }})).
+
+## No published hours can mean a locked gate
+- **Own experience (Coyoctor, August 2026):** a site with no opening hours on Google Maps
+  and reviews that made it sound like open ground was locked behind a gate when I arrived
+  at 6 pm ([the story]({{ '/2026/08/24/south-through-ecuador-chimborazo-cuenca-ingapirca.html' | relative_url }})).
