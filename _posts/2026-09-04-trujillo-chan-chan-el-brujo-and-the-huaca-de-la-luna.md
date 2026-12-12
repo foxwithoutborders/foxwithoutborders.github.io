@@ -30,12 +30,19 @@ I skipped the Huaca Esmeralda.
 
 ## El Brujo
 
-El Brujo was probably the first time on my trip through Latin America that I saw such
-well-preserved paintings on walls, which made it particular.
+El Brujo was quite impressive. Again I didn't expect something like this in the middle of
+the desert, and it was probably the first time on my trip through Latin America that I saw
+such well-preserved paintings on walls.
 
 ![Painted reliefs at El Brujo]({{ '/assets/images/peru/el-brujo-painted-wall.jpg' | relative_url }})
 
 ![A painted room at El Brujo]({{ '/assets/images/peru/el-brujo-painted-room.jpg' | relative_url }})
+
+I also enjoyed the nicely displayed exhibits in the museum. Seeing the mummy of the Señora
+de Cao was interesting because of her tattoos, but unfortunately she was displayed so far
+away that it was hard to really distinguish them.
+
+![A figure in the museum at El Brujo]({{ '/assets/images/peru/el-brujo-museum-figure.jpg' | relative_url }})
 
 ## The Huaca de la Luna
 
