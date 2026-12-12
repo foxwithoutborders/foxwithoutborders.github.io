@@ -6,6 +6,57 @@ date: 2026-07-13
 
 The journey started in Medellín, with a city to explore and a bike I didn't know yet.
 
+## Buying the bike
+
+My plan had been a Royal Enfield Himalayan 450 with tubeless wheels. It looked like the
+best match for the trip: fuel injection for the high Andes, and tubeless tyres that I could
+plug at the roadside. On 3 July the Royal Enfield dealer told me there was a waiting list of
+about three months, and that I would have to pay a deposit of 3 million pesos just to get
+on it. I was disappointed.
+
+The same day I walked into a RUNT office, the national traffic register, with nothing but
+my passport, and was registered on the spot. A foreigner needs that before any vehicle can
+be registered in his name
+([how it works]({{ '/planning/buying-a-motorcycle-in-colombia/' | relative_url }})).
+
+So I looked for what I could buy straight away with fuel injection and factory tubeless
+tyres, and ended up with a Suzuki V-Strom 250 SX. At the Suzuki dealer in Envigado,
+E.V. Motos, someone on the staff, not the salesman who later sold me the bike, told me it
+had no USB socket and maybe only four gears. Both were wrong: it has a USB socket and six
+gears. On 4 July the dealer found a bike for me, and I signed.
+
+Later, after many falls, I came to see its lower weight as an advantage: about 167 kg
+ready to ride
+([suzukicycles.org, from Suzuki's brochure](https://www.suzukicycles.org/V-Strom/V-Strom-250SX.shtml)),
+against 196 kg for the Himalayan 450 with 90 % fuel and oil
+([Royal Enfield](https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-himalayan-technical-specifications-spanish.pdf)),
+both checked 12 December 2026. And the small Suzuki carried me well through the whole
+trip. Only on long climbs at high altitude did it really lack power.
+
+Paying turned out to be harder than choosing. Every transfer I tried to the dealer's
+Colombian account failed, so I paid the 22.2 million pesos in cash, withdrawn 2 million at
+a time from ATMs with three different cards
+([what I learned]({{ '/planning/paying-for-a-vehicle-in-cash/' | relative_url }})). Back in
+my room I counted 162 notes of 50,000 and thought almost 4 million were missing, until I
+found more notes in the bag: 240, all there. Then I carried the cash on public transport to
+the dealer in Envigado. That is probably exactly what people in Medellín would avoid. But
+after my first days in the city I felt safer than I had expected from abroad. I paid on
+6 July.
+
+On 9 July I collected the bike with its new plate. The first ride, back through Medellín's
+streets to my hostel, was stressful. I had no phone mount yet, so I struggled to find my
+way, and the tank was almost empty. I was really worried that the engine would stop on
+those few kilometres. Only much later, riding through the desert of northern Peru with no
+petrol station for a long way, did I learn that the empty warning still leaves something
+like 50 km.
+
+The registration card came back with a typo in my surname. It came from my RUNT record, so
+fixing it took a correction at the RUNT office on 10 July and a new card from the traffic
+office in Sabaneta on 11 July. Annoying, because it was avoidable, but the staff in
+Sabaneta were very nice and helpful.
+
+## Getting to know the city
+
 ![A colourful street-art wall in Comuna 13]({{ '/assets/images/colombia/medellin-comuna-13-mural.jpg' | relative_url }})
 
 Comuna 13 was the best start I could have had. I went with Zippy Tours. The guide told us
