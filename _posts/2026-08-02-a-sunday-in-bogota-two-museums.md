@@ -2,6 +2,7 @@
 layout: post
 title: "A Sunday in Bogotá: two museums, one worth it"
 date: 2026-08-02
+description: "A Sunday in Bogotá: the Museo del Oro was worth it, the Museo Nacional less so, and why there were no street food stalls (a 2026 decree on gas cylinders)."
 ---
 
 On Sunday 2 August I took TransMilenio downtown. Every bus of line 6, the one Google Maps

@@ -2,6 +2,7 @@
 layout: post
 title: "Medellín, a new bike and a first ride"
 date: 2026-07-13
+description: "Start of a motorcycle trip through Latin America in Medellín, Colombia: buying a bike when the planned model had a long waiting list, and first days in the city."
 ---
 
 The journey started in Medellín, with a city to explore and a bike I didn't know yet.

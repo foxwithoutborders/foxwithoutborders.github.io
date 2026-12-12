@@ -2,6 +2,7 @@
 layout: post
 title: "Into Peru: a desert camp and the tombs of Lambayeque"
 date: 2026-08-26
+description: "Into Peru at Huaquillas with SOAT insurance, a desert camp at Punta Balcones, almost running out of fuel, and the royal tombs museums of Lambayeque."
 ---
 
 ## Across the border

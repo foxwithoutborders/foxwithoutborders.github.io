@@ -2,6 +2,7 @@
 layout: post
 title: "Two páramo camps on the way to Boyacá"
 date: 2026-07-28
+description: "Wild camping by motorcycle in the Colombian páramo: a rainy night above Laguna El Salado near Pamplona, a farm camp near Susacón, then on past Lago de Tota."
 ---
 
 On 26 July I left Bucaramanga for good. I passed through Pamplona in a hurry and rode up

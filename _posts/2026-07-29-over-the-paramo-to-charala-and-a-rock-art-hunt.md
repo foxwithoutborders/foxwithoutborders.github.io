@@ -2,6 +2,7 @@
 layout: post
 title: "Over the páramo to Charalá, and a rock art hunt near Tasco"
 date: 2026-07-29
+description: "Riding over the páramo from Sogamoso to Charalá at almost 4,000 m, a rough gravel way back after dark, and the iron and coal mining around Paz de Río, Colombia."
 ---
 
 On 29 July I rode from Sogamoso over the páramo to Charalá in Santander. Around midday I

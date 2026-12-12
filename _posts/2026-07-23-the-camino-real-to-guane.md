@@ -2,6 +2,7 @@
 layout: post
 title: "The Camino Real to Guane"
 date: 2026-07-23
+description: "First service in Bucaramanga, why the bike was hard to start, and walking the old stone Camino Real from Barichara down to Guane in Santander, Colombia."
 ---
 
 On 21 July the bike had its first service, at 1,000 km, at Suzuki Motoriente La 21 in

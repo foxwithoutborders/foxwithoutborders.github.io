@@ -2,6 +2,7 @@
 layout: post
 title: "Cajamarca: cheese, the Ransom Room and Kuntur Wasi"
 date: 2026-09-02
+description: "One day in Cajamarca, Peru: wrapped cheese, the Ransom Room (8 soles) and the small Kuntur Wasi museum and site near San Pablo, September 2026."
 ---
 
 After the long ride from Chachapoyas I had one full day in Cajamarca.

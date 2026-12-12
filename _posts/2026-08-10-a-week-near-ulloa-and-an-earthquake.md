@@ -2,6 +2,7 @@
 layout: post
 title: "A week near Ulloa, and an earthquake"
 date: 2026-08-10
+description: "A week of day rides from a finca near Ulloa, Colombia: the cemetery of Marsella, Roldanillo, Pijao and the Páramo de Chilí, and an earthquake, August 2026."
 ---
 
 For a week I stayed on a finca near Ulloa and rode out on day trips, without luggage. The

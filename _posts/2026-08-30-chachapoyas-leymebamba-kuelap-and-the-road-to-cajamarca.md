@@ -2,6 +2,7 @@
 layout: post
 title: "Chachapoyas: mummies, Kuélap and the road to Cajamarca"
 date: 2026-08-30
+description: "Chachapoyas, Peru: the Leymebamba mummy museum, Silic before its opening, Kuélap by cable car with an online ticket, and the rough road via Balsas to Cajamarca."
 ---
 
 ## Up into the cloud forest

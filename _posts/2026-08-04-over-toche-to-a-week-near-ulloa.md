@@ -2,6 +2,7 @@
 layout: post
 title: "Over Toche, to a week near Ulloa"
 date: 2026-08-04
+description: "Leaving Bogotá by motorcycle over the Toche road with its wax palms, a forest camp at about 3,080 m, then Salento, Filandia and Ulloa in Colombia's coffee region."
 ---
 
 On the evening after the service I noticed some fluid dripping from the bike. I wiped it

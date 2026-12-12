@@ -2,6 +2,7 @@
 layout: post
 title: "Last days around Bucaramanga"
 date: 2026-07-25
+description: "Last days around Bucaramanga, Colombia: a hike towards the Charta waterfalls, the Casa de Bolívar collection on the Guane people, and a short visit to Girón."
 ---
 
 On 24 July I rode to Charta for a hike to two waterfalls. On the ground, every way to the
