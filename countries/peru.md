@@ -50,3 +50,11 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   almost ran out between Piura and Mórrope
   ([the story]({{ '/2026/08/26/into-peru-a-desert-camp-and-the-lambayeque-tombs.html' | relative_url }})).
   Plan your fuel stops in advance.
+
+## Roads
+
+- **Own experience (September 2026):** the road from Leymebamba down from the Calla Calla
+  pass to the Marañón bridge at Balsas, on the way from Chachapoyas to Cajamarca, is
+  mostly unpaved, one lane on a cliff edge without barriers. It took me four hours on a
+  loaded motorcycle; I would not ride it at night or in the wet
+  ([the story]({{ '/2026/08/30/chachapoyas-leymebamba-kuelap-and-the-road-to-cajamarca.html' | relative_url }})).
