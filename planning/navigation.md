@@ -26,3 +26,15 @@ Which map apps worked for me on the road. This is my experience, not a rulebook.
   for days when I want a track or the last stretch to a camp or finca is dirt. The avoid
   settings also show as chips on the route screen, where you
   can drop one for a single route without changing the profile.
+
+## Don't trust the arrival time on tracks
+- **Own experience (Quindío, August 2026):** on the track from Pijao up the Páramo de Chilí,
+  OsmAnd's arrival time was far too optimistic; the last stretch was an enduro trail
+  ([the story]({{ '/2026/08/10/a-week-near-ulloa-and-an-earthquake.html' | relative_url }})).
+  On tracks, plan with much more time than the app shows.
+
+## After an earthquake
+- **Own experience (Colombia, August 2026):** after the earthquake of 10 August, landslides
+  closed the main roads across the mountains for days
+  ([the story]({{ '/2026/08/10/a-week-near-ulloa-and-an-earthquake.html' | relative_url }})).
+  Check on the morning which roads are open before you load the bike.
