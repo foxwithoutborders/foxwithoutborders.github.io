@@ -73,9 +73,7 @@ within two. Photos were allowed.
 
 ![Hundreds of small ceramic vessels]({{ '/assets/images/peru/tumbas-reales-pottery.jpg' | relative_url }})
 
-The Moche also made explicit ceramics; this is part of their culture.
-
-![A Moche vessel showing a couple]({{ '/assets/images/peru/tumbas-reales-erotic-vessel.jpg' | relative_url }})
+![A Moche vessel showing a birth]({{ '/assets/images/peru/tumbas-reales-birth-vessel.jpg' | relative_url }})
 
 I arrived at Huaca Rajada, where the tombs were found, slightly tight, so I rushed
 through its museum and went to the site instead. I was a little disappointed: I had
