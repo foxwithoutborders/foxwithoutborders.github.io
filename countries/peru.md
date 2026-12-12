@@ -22,15 +22,29 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   Source: [SUNAT – procedimiento DESPA-PG.16, vehículos para turismo](https://www.sunat.gob.pe/legislacion/procedim/despacho/especiales/vehiculos/procGeneral/despa-pg.16.htm).
   Checked 2026-12-12.
 - **Own experience (August 2026):** I bought it the evening before crossing, from an
-  online agent over WhatsApp. They needed photos of my passport, the motorcycle and its
+  online agent, El Tip Viajero, over WhatsApp (+51 941 483 585; they also take email at
+  gerenteeltipviajero@gmail.com). They needed photos of my passport, the motorcycle and its
   registration, sent a card payment link, and the digital policy arrived in under half an
-  hour. Six months cost 150 soles.
+  hour. Six months cost me 150 soles by card.
+  Source for the contact: [El Tip Viajero – SOAT](https://www.eltipviajero.com/soat).
+  Checked 2026-12-12.
+- **Unverified (prices listed in August 2026):** the agent's page showed motorcycle prices
+  from about 56 soles for a week, 85 for a month and 140 for six months to 260 for a year
+  when paying at a bank, a little more by card. The page shows the prices only as images
+  and says they can change without notice, so check it before you buy.
 - **Own experience (2026):** police in northern Peru checked several times whether I had a
-  SOAT ([the story]({{ '/2026/08/26/into-peru-a-desert-camp-and-the-lambayeque-tombs.html' | relative_url }})).
+  SOAT. One officer suggested that without one it would cost me some money paid to him.
+  If you can't get a SOAT in time, expect to be asked for a bribe at such checks.
 
 ## Tolls
 
 - **Own experience (2026):** I never paid a toll as a motorcyclist in Peru.
+- **Own experience (2026):** in Colombia there is always a lane for motorcycles to pass a
+  toll free on the right. Peruvian toll stations often have no such lane. More often there
+  is a gap for motorcycles on the other side of the road, so you may have to cross the
+  oncoming lanes; this was usually at small toll stations with little traffic.
+  Occasionally I had to leave the road completely and take a gravel path around the toll
+  station.
 
 ## Fuel
 
