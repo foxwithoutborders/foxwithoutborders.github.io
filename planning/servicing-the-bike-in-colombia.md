@@ -23,6 +23,10 @@ warranty booklet.
   checked 2026-12-12.
 - **Own experience (2026):** the list of dealers in the warranty booklet was more accurate
   for me than Google Maps.
+- **Own experience (Pasto, August 2026):** the booklet wasn't perfect either. One of the
+  three dealer addresses it listed in Pasto was the workshop of another brand, with a store
+  next door that only sold motorcycles. I lost time there before finding one of the two
+  branches that do services.
 
 ## No appointment needed
 - **Own experience (Colombia to Argentina, 2026):** I never booked a service slot. I turned
@@ -45,3 +49,19 @@ warranty booklet.
 ## Tyre pressure
 - **Own experience (2026):** the owner's manual and the sticker on the swingarm both give
   22 psi front and 29 psi rear for this bike, the same solo or loaded.
+
+## Leftover oil
+- **Own experience (Colombia, 2026):** at the first two coupon services I paid for two
+  bottles of oil each time, and the shop gave me back what was left of the second one. I brought the leftovers from two services to
+  the 6,000 km service in Pasto, the shop used them, and there was no oil on the bill. I
+  paid 92,999.99 COP for the filter, supplies and new front brake pads (August 2026).
+- **Own experience (2026):** later on the trip I stopped carrying leftover oil. The bottles
+  always leaked slightly, which wasn't good for my luggage.
+
+## Worn parts
+- **Own experience (Pasto, August 2026):** the shop messaged me to ask before replacing the
+  worn front brake pads (the old ones were at about 2 mm). They didn't have the pads listed
+  for this model, so they fitted a genuine Suzuki pad listed for a smaller model, which they
+  said fits the same brake. They first quoted 125,000 COP for the model's own pads and
+  charged 56,000 COP for the substitute (**Quote**). That the substitute fits:
+  **Unverified** — I couldn't confirm it in an official parts catalogue.
