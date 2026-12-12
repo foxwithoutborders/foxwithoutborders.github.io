@@ -58,3 +58,9 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   mostly unpaved, one lane on a cliff edge without barriers. It took me four hours on a
   loaded motorcycle; I would not ride it at night or in the wet
   ([the story]({{ '/2026/08/30/chachapoyas-leymebamba-kuelap-and-the-road-to-cajamarca.html' | relative_url }})).
+- **Own experience (September 2026):** the Cañón del Pato road (Chuquicara–Huallanca–Caraz)
+  had roadworks; I was first told to expect hours of waiting but was let through after
+  30–60 minutes. The tunnels are very dusty behind trucks
+  ([the story]({{ '/2026/09/09/ancash-mountains-canon-del-pato-paron-punta-olimpica-chavin.html' | relative_url }})).
+- **Own experience (September 2026):** riding through the Punta Olímpica tunnel road
+  (Carhuaz–Chacas) with only photo stops needed no Huascarán national park ticket.
