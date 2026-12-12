@@ -13,3 +13,6 @@ not a rulebook.
   What solved it was switching on **airplane mode while riding** and navigating with
   offline maps and downloaded tracks. After Colombia it happened only very rarely while
   riding.
+- **Own experience (Boyacá, July 2026):** it wasn't the riding itself. Near Tasco the phone
+  also rebooted while I was standing on foot in an area with weak signal. Up in the páramo,
+  where there was no signal at all, it didn't reboot.

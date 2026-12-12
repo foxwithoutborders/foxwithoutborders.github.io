@@ -7,6 +7,10 @@ permalink: /planning/finding-a-bed/
 How I found places to sleep on a motorcycle trip through Latin America.
 This is my experience, not a rulebook.
 
+## What it costs
+- **Own experience (Colombia, July 2026):** a room cost me about 18 to 30 USD a night,
+  which was most of my daily spending.
+
 ## A bed with a safe place for the bike
 - **Own experience (2026):** the real constraint wasn't price but custody: somewhere the
   bike and luggage are safe while I'm out hiking or in a museum. That's also why I camped
@@ -28,3 +32,7 @@ This is my experience, not a rulebook.
 - **Own experience (2026):** access to the same spot can depend on who is around. Other
   travellers' reports for Laguna El Salado range from locked and refused, to a small fee,
   to open and free, which is how I found it.
+- **Own experience (Cundinamarca, July 2026):** when a camp spot already has an iOverlander
+  entry, add a check-in to it instead of a new pin a few metres away. On one hill above a
+  reservoir there were already two pins and a comment for the same spot; a third pin would
+  only have confused the next traveller.

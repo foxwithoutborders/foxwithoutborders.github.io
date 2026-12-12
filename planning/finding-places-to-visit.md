@@ -25,3 +25,7 @@ elsewhere.
   **Own experience (Charta, Santander, July 2026):** a Wikiloc loop to two waterfalls
   looked like a clean public circuit, but on the ground every way to the waterfalls led
   through private land. I walked up the valley road instead and turned back at a stream.
+- **Look at the photos before you ride to a pin.** **Own experience (Boyacá, July 2026):**
+  a "Piedras Pintadas" pin near Gámeza showed rock paintings that looked newly made, not
+  ancient. Near Tasco, neither the Google Maps pin nor a Wikiloc track got me to the rock
+  paintings at all ([the story]({{ '/2026/07/29/over-the-paramo-to-charala-and-a-rock-art-hunt.html' | relative_url }})).
