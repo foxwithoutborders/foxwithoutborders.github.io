@@ -25,26 +25,18 @@ E.V. Motos, someone on the staff, not the salesman who later sold me the bike, t
 had no USB socket and maybe only four gears. Both were wrong: it has a USB socket and six
 gears. On 4 July the dealer found a bike for me, and I signed.
 
-Later, after many falls, I came to see its lower weight as an advantage: about 167 kg
-ready to ride
-([suzukicycles.org, from Suzuki's brochure](https://www.suzukicycles.org/V-Strom/V-Strom-250SX.shtml)),
-against 196 kg for the Himalayan 450 with 90 % fuel and oil
-([Royal Enfield](https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-himalayan-technical-specifications-spanish.pdf)),
-both checked 12 December 2026. And the small Suzuki carried me well through the whole
-trip. Only on long climbs at high altitude did it really lack power.
-
 Paying turned out to be harder than choosing. Every transfer I tried to the dealer's
 Colombian account failed, so I paid the 22.2 million pesos in cash, withdrawn 2 million at
 a time from ATMs with three different cards
-([what I learned]({{ '/planning/paying-for-a-vehicle-in-cash/' | relative_url }})). Back in
-my room I counted 162 notes of 50,000 and thought almost 4 million were missing, until I
+([what I learned]({{ '/planning/paying-for-a-vehicle-in-cash/' | relative_url }})). Back at
+my Airbnb I counted 162 notes of 50,000 and thought almost 4 million were missing, until I
 found more notes in the bag: 240, all there. Then I carried the cash on public transport to
 the dealer in Envigado. That is probably exactly what people in Medellín would avoid. But
 after my first days in the city I felt safer than I had expected from abroad. I paid on
 6 July.
 
 On 9 July I collected the bike with its new plate. The first ride, back through Medellín's
-streets to my hostel, was stressful. I had no phone mount yet, so I struggled to find my
+streets to my Airbnb, was stressful. I had no phone mount yet, so I struggled to find my
 way, and the tank was almost empty. I was really worried that the engine would stop on
 those few kilometres. Only much later, riding through the desert of northern Peru with no
 petrol station for a long way, did I learn that the empty warning still leaves something
@@ -54,6 +46,17 @@ The registration card came back with a typo in my surname. It came from my RUNT 
 fixing it took a correction at the RUNT office on 10 July and a new card from the traffic
 office in Sabaneta on 11 July. Annoying, because it was avoidable, but the staff in
 Sabaneta were very nice and helpful.
+
+Looking back, giving up the Himalayan was not a bad swap. The Suzuki is lighter: about
+167 kg ready to ride
+([suzukicycles.org, from Suzuki's brochure](https://www.suzukicycles.org/V-Strom/V-Strom-250SX.shtml)),
+against 196 kg for the Himalayan 450 with 90 % fuel and oil
+([Royal Enfield](https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-himalayan-technical-specifications-spanish.pdf)),
+both checked 12 December 2026. After many falls I came to see that as an advantage, and the
+small Suzuki carried me well through the whole trip. Where it lacked power was on long
+climbs at high altitude and in strong wind, which I felt most in the Atacama desert and in
+Patagonia. For part of the way through Chile and Argentina a friend rode with me on the new
+Himalayan, and it struggled much less on those climbs and in the wind.
 
 ## Getting to know the city
 

@@ -21,12 +21,6 @@ This is my experience, not financial advice.
 - **Own experience (July 2026):** six withdrawals of 2,000,000 COP cost me about
   449,000 COP in ATM fees and exchange margin together, according to my card apps.
 
-## Count by value, and count twice
-- **Own experience (July 2026):** after the first six withdrawals I counted 162 notes and
-  thought almost 4 million pesos were missing. They were in another part of the bag: 240
-  notes of 50,000, exactly the 12,000,000 withdrawn. Recount everything before you
-  dispute a withdrawal.
-
 ## Get a receipt
 - **Own experience (July 2026):** the dealer gave me a receipt stating the amount, that it
   was paid in cash, and my name and passport number. Keep it with the invoice.

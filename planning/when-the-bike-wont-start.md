@@ -21,7 +21,3 @@ This is my experience, not a workshop manual. Check your own bike's manual.
   the starter. With the throttle open it wouldn't start; with it fully closed it started
   at once. After that it started at the first press.
 
-## Pull the clutch, even in neutral
-- **Own experience (2026):** on my bike the starter only works with the clutch lever pulled,
-  even in neutral.
-

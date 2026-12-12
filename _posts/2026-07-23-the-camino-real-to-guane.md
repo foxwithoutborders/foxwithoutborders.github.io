@@ -10,7 +10,7 @@ was free under Suzuki's service coupon; I paid 140,700 COP for the oil and the f
 they tested the battery and the charging, both fine.
 
 For a while the bike had sometimes been hard to start, mostly when the engine was cold.
-The senior mechanic first told me the spark plug cap ("la bruja") had not been seated
+The senior mechanic first told me the spark plug cap had not been seated
 properly, which sounded like nonsense to me. Then a young mechanic showed me the real
 cause: I was opening the throttle slightly while pressing the starter. With the throttle
 open it wouldn't start; with the throttle closed it started at once. I was very happy that

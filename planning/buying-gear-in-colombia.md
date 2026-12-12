@@ -27,20 +27,24 @@ Prices are what I was quoted or paid at the time.
 ## Phone mount
 - **Own experience (Medellín, July 2026):** FP Ultra Shock Adventure, 178,000 COP at FullMoto
   El Poblado, with built-in vibration damping. It holds the phone in an open cradle without
-  a lock. I fitted it myself.
+  a lock. It comes with everything to fit it to the handlebar yourself, but the width of the
+  cradle has to be set to your phone; the shop did that for me, as I found no tool for it
+  in the box.
 
 ## Helmet
 - **Own experience (Medellín, July 2026):** SHAFT SH-3540 DV modular helmet, ECE 22.06,
   440,000 COP.
+- **Own experience (2026):** later in the trip a weak part of this helmet broke. I don't
+  think it is of good quality.
 
 ## Puncture kit
 - **Own experience (Medellín, July 2026):** for tubeless tyres I bought a plug kit (reamer,
   insertion tool, plugs and cement) and a bicycle mini pump with a Schrader valve fitting.
 
 ## Having things delivered
-- **Own experience (Medellín, July 2026):** I ordered my tent online. The courier delivered
-  it to a small pickup point in a shop, which stayed closed all afternoon. The courier's
-  head office gave me the parcel against my passport, and the staff there advised having
+- **Own experience (Medellín, July 2026):** I ordered my tent online. The courier,
+  Coordinadora, delivered it to one of its small pickup points in a shop, which stayed
+  closed all afternoon. Coordinadora's head office gave me the parcel against my passport, and the staff there advised having
   parcels sent to the head office rather than to a small pickup point.
 - **Own experience (Colombia, July 2026):** opening a Mercado Libre account needed a
   Colombian phone number, so I bought from a shop's own website instead.

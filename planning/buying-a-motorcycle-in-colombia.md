@@ -26,7 +26,8 @@ Each item says what kind of evidence it is. Rules change: check the source befor
 ## Check how your name is spelled
 - **Own experience (July 2026):** a typo in my surname on my RUNT record ended up on the
   bike's registration card. Fixing it took a correction at the RUNT office and then a new
-  registration card, for which I had to book an appointment and bring the bike. Check the
+  registration card, for which I had to book an appointment. I was told to bring the bike;
+  it stayed in the office's car park and nobody looked at it. Check the
   spelling on everything you sign, starting with the RUNT registration.
 
 ## Is the bike actually available?
