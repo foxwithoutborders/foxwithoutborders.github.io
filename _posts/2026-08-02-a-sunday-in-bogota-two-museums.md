@@ -45,3 +45,18 @@ sweet, with a cinnamon flavour, while the rice one lacked the sourness.
 
 The next day was gone before it started: the bike had to be washed and then serviced at a
 mechanic, so I spent the day waiting.
+
+It was the 3,000 km service, at Raging Moto (Suzuki Calle 72). The mechanic asked me to
+wash the bike first. That was probably right, as it was really dirty from the gravel roads,
+but it was the only shop on the whole trip that asked for it. I dropped the bike off at
+2 pm and collected it around 4 pm. The service cost 185,700 COP: 140,700 for the oil and
+the filter, the same as in Bucaramanga, and this time 45,000 for the labour. The mechanic
+was very helpful and tried to explain to me what he did. Waiting is part of it: on every
+service day of the trip I spent the day without my bike
+([servicing notes]({{ '/planning/servicing-the-bike-in-colombia/' | relative_url }})).
+
+He also fixed my left mirror, which kept working loose. That one was really stupid of me:
+only later did I find out that there was a tool bag under the seat, and I could have
+tightened it myself. Afterwards I noticed two loose screws below the swingarm. They were
+very obvious, but the manual showed that they are only lifting points for removing the
+rear wheel, so nothing important. The mechanic tightened them anyway.
