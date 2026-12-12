@@ -4,6 +4,11 @@ title: "Over Toche, to a week near Ulloa"
 date: 2026-08-04
 ---
 
+On the evening after the service I noticed some fluid dripping from the bike. I wiped it
+away, but by the next morning it was back. So before leaving I went back to the mechanic.
+He told me it was lubricant he had used on the cables, draining off. He had a rather good
+reputation, so I believed him, and a few days later it was dry.
+
 On 4 August I left Bogotá for the coffee region. At Cajamarca (Tolima) I left the main road
 and took the road over Toche towards Salento. Several locals had told me that it was open.
 

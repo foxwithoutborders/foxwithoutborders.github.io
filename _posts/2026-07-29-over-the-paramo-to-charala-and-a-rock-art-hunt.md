@@ -14,6 +14,11 @@ ones.
 
 ![A forest of tall frailejones]({{ '/assets/images/colombia/la-rusia-frailejon-forest.jpg' | relative_url }})
 
+The bike surprised me up there: at almost 4,000 m it ran better than I had expected. But
+these mountain roads didn't allow fast riding anyway, so I didn't yet notice the lack of
+power that I would feel later in the mountains of northern Chile, where the roads were in
+better condition.
+
 In Charalá I had a pastel de pollo at a local bakery. There is a museum in town, but it
 didn't sound exciting to me, so I rather headed back. This time I didn't want to cross
 the pass at 3,800 m again, so I took a lower way.
