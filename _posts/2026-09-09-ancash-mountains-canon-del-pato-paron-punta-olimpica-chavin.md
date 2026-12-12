@@ -33,25 +33,28 @@ better equipment and a group.
 
 ![Laguna Parón with Artesonraju]({{ '/assets/images/peru/laguna-paron-artesonraju.jpg' | relative_url }})
 
-## A dog bite on the way back
+## A dog bite on the Parón road
 
-Riding back down from Parón, a dog came out at a roadside farmhouse and bit me on the lower
-leg, at about -9.03864, -77.74303. The people at the house didn't intervene and showed no
-interest in resolving it, and I couldn't find out who the owner was. That matters: without
-an owner, the dog can't be observed, so you have to treat the bite as a possible rabies
-exposure.
+On the road to Laguna Parón, a dog came out at a roadside farmhouse and bit me on the lower
+leg. The people at the house didn't intervene and showed no interest in resolving it, and I
+couldn't find out who the owner was. That matters: without an owner, the dog can't be
+observed, so you have to treat the bite as a possible rabies exposure. I don't give the
+exact spot here, because these dogs often move from one owner to the next. I believe many
+dogs are only taken in for a while, and once the owner feels the dog isn't worth it, they
+chase it away; likely that is also what happened to this one after the bite.
 
 I went to the police in Caraz. They registered my report, but told me that in such a minor
 case they have no possibility to intervene inside the indigenous community.
 
 At the hospital in Caraz the wound was cleaned, but they refused the rabies vaccination
 I asked for. At the hospital in Carhuaz a physician confirmed right away that they give
-it, and I got it the same day, free of charge. Be ready to insist, though: even there the
-staff first called the wound superficial until I pointed out that it had bled. Later, in
-Huaraz and in Lima, staff gave me the booster, but apparently didn't know the schedule
-that applies to someone who was vaccinated before. I had been vaccinated before the trip;
-for such people the standard is two doses on days 0 and 3, without immunoglobulin
-([Minnesota Department of Health](https://health.state.mn.us/diseases/rabies/risk/postexposure.html),
+it, and I got the first dose the same day, free of charge. Be ready to insist, though: even
+there the staff first called the wound superficial until I pointed out that it had bled. I
+then waited for Lima to get the second dose. There, too, the staff gave it to me but
+apparently didn't know the schedule for someone who was vaccinated before. I had been
+vaccinated before the trip; for such a case Peru's Ministry of Health gives two booster
+doses, on day 0 and day 3
+([MINSA rabies manual, section 4.8](https://cdn.www.gob.pe/uploads/document/file/7669920/6497680-manual-de-rabia-08-06-22.pdf),
 checked 12 December 2026).
 
 If you get bitten in northern Peru, you don't have to be scared to death. Dog rabies in
