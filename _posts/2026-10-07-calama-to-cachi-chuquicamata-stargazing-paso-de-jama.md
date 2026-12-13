@@ -36,11 +36,6 @@ friend to the booking later was no problem. We met at the visits office at Av. G
 at our lodging and took an Uber there. They asked for our passports; we wore long sleeves
 and closed shoes anyway.
 
-## A wrong bill in Calama
-
-At a restaurant in Calama, the bill listed three drinks we never had. It was the only time
-during my whole trip through Latin America that I clearly got a wrong bill.
-
 ## Stargazing in San Pedro de Atacama
 
 ![On the road to San Pedro de Atacama]({{ '/assets/images/chile/road-to-san-pedro.jpg' | relative_url }})
@@ -52,6 +47,10 @@ bubble, on another only the remaining section of a ring left by a supernova that
 apparently still expanding. At the end the professor answered our questions, which
 inspired me to do my own research into the universe and its future for some days
 afterwards.
+
+At a very touristy restaurant in San Pedro de Atacama, the bill listed three drinks we
+never had. It was the only time during my whole trip through Latin America that I clearly
+got a wrong bill.
 
 ![The Milky Way over San Pedro de Atacama]({{ '/assets/images/chile/space-milky-way.jpg' | relative_url }})
 
