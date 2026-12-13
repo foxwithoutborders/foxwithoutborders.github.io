@@ -13,6 +13,8 @@ again.
 
 ![The ferry at the Strait of Magellan]({{ '/assets/images/argentina/strait-of-magellan-ferry.jpg' | relative_url }})
 
+On the way north from Ushuaia I also saw a rhea with its young running next to the road.
+
 That night I camped just 50 metres from my camp on the way south, for the same reason: the
 pumas.
 
@@ -78,11 +80,12 @@ slope next to the gravel road when they lost control of it the evening before.
 ![The mountains around Cerro Castillo]({{ '/assets/images/chile/cerro-castillo.jpg' | relative_url }})
 
 At the end I took the bimodal ferry from Caleta Gonzalo through the night (more on the
-[Chile page]({{ '/countries/chile/' | relative_url }})).
+[Chile page]({{ '/countries/chile/' | relative_url }})), and the next morning the next ferry,
+from Caleta Puelche to La Arena.
 
 ![On the ferry at dusk]({{ '/assets/images/chile/bimodal-ferry-night.jpg' | relative_url }})
 
-![The morning crossing]({{ '/assets/images/chile/bimodal-ferry-morning.jpg' | relative_url }})
+![On the ferry from Caleta Puelche to La Arena]({{ '/assets/images/chile/ferry-to-la-arena.jpg' | relative_url }})
 
 ## Sea lions on the coast
 
@@ -97,7 +100,7 @@ just exhausted after trying to reach the colony not far from there, so it probab
 smartest idea to get so close: it finally got scared and swam off again in its exhausted
 state.
 
-![A young sea lion on the beach at sunset]({{ '/assets/images/chile/young-sea-lion-sunset.jpg' | relative_url }})
+![The young sea lion on the beach]({{ '/assets/images/chile/young-sea-lion.jpg' | relative_url }})
 
 From there I rode on to Santiago, where I again used Waze to avoid the toll roads into the
 city (see the Chile page).

@@ -69,6 +69,11 @@ Each item says what kind of evidence it is. Rules change: check the source befor
 
 ## The bimodal ferry from Caleta Gonzalo
 
+- **Quote (8 November 2026):** I booked the bimodal ferry (Caleta Gonzalo to Hornopirén, one
+  ticket for both crossings) online on Somarco's booking site the same afternoon, and paid with
+  my foreign card. Tip: set the number of passengers to 0 when you book a motorcycle, as the
+  motorcycle ticket already includes the rider. With 0 passengers I paid CLP 18,200; with
+  1 passenger the site showed CLP 30,300.
 - **Own experience (8–9 November 2026):** the ferry was mostly on time, and there was no point
   in arriving two hours early, except that the gravel road from Chaitén to the port is rather
   poor, so allow some extra time for it. The night crossing was fine, and the road on land
