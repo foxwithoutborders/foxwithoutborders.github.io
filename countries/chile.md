@@ -32,3 +32,23 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   for about 1,000 Chilean pesos (as far as I remember) in a building nearby, asking for the
   vehicle and the passengers. I paid by card. The crossing took about an hour in total
   ([the story]({{ '/2026/09/30/from-pisac-to-arica.html' | relative_url }})).
+
+## Leaving Chile (Paso de Jama)
+
+- **Border report (October 2026):** I had lost the paper the PDI (Chile's border police)
+  gave me on entry and only noticed the evening before leaving. At the PDI office in San
+  Pedro de Atacama they told me that the PDI had recently given up that office, and that it
+  wasn't a problem anyway, as I had a stamp in my passport. That turned out to be true: at
+  the Jama border they asked for the PDI paper, but when I explained that I had lost it they
+  just checked my passport and let me through
+  ([the story]({{ '/2026/10/07/calama-to-cachi-chuquicamata-stargazing-paso-de-jama.html' | relative_url }})).
+
+## Tierra del Fuego: entry from Argentina and the Primera Angostura ferry
+
+- **Border report (30 October 2026):** on the way to Tierra del Fuego I crossed into Chile
+  and back into Argentina on the same day; each border took about 30 minutes. Entering Chile,
+  they checked my luggage for forbidden food.
+- **Own experience (October–November 2026):** the Primera Angostura ferry across the Strait
+  of Magellan was easy. On the way south it was already at the port and I didn't have to wait
+  at all; on the way north later I waited about 45 minutes. I paid only a small amount, but I
+  don't remember how much ([the story]({{ '/2026/10/29/sarmiento-to-ushuaia-and-ruta-j.html' | relative_url }})).
