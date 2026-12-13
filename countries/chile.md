@@ -52,3 +52,36 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   of Magellan was easy. On the way south it was already at the port and I didn't have to wait
   at all; on the way north later I waited about 45 minutes. I paid only a small amount, but I
   don't remember how much ([the story]({{ '/2026/10/29/sarmiento-to-ushuaia-and-ruta-j.html' | relative_url }})).
+
+## Paso Roballos (from Argentina)
+
+- **Border report (6 November 2026):** I would recommend Paso Roballos only from Argentina to
+  Chile, not the other way around: just after the Argentinian border post there is a really
+  steep section of loose gravel, like marbles. The road up to the pass and down again is all
+  gravel.
+- **Border report (6 November 2026):** arrive early. I reached the Argentinian post shortly
+  before closing time; they took some time to process my papers, about 30 minutes. The Chilean
+  post is some 20 minutes further on gravel, and by the time I got there it had officially
+  closed. The staff were really nice, but they struggled to process my documents, as they
+  needed other staff in town to do it (probably because of poor connectivity up there), and
+  those staff don't pick up the phone after closing time. I was close to spending the night in
+  no man's land between the posts. In the end I got through after about 90 minutes ([the story]({{ '/2026/11/04/ushuaia-to-santiago.html' | relative_url }})).
+
+## The bimodal ferry from Caleta Gonzalo
+
+- **Quote (8 November 2026):** I booked the bimodal ferry (Caleta Gonzalo to Hornopirén, one
+  ticket for both crossings) online on Somarco's booking site the same afternoon, and paid with
+  my foreign card. Tip: set the number of passengers to 0 when you book a motorcycle, as the
+  motorcycle ticket already includes the rider. With 0 passengers I paid CLP 18,200; with
+  1 passenger the site showed CLP 30,300.
+- **Own experience (8–9 November 2026):** the ferry was mostly on time, and there was no point
+  in arriving two hours early, except that the gravel road from Chaitén to the port is rather
+  poor, so allow some extra time for it. The night crossing was fine, and the road on land
+  between the two ferries, from Fiordo Largo to Leptepu, was paved, in very good shape and easy
+  to ride at night ([the story]({{ '/2026/11/04/ushuaia-to-santiago.html' | relative_url }})).
+
+## Tolls around Santiago
+
+- **Own experience (November 2026):** as in Buenos Aires, I used Waze to avoid the toll roads
+  into and out of Santiago ([the story]({{ '/2026/11/04/ushuaia-to-santiago.html' | relative_url }})).
+
