@@ -21,6 +21,13 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   on the Chilean side and slightly worse on the Argentinian side
   ([the story]({{ '/2026/10/07/calama-to-cachi-chuquicamata-stargazing-paso-de-jama.html' | relative_url }})).
 
+## Entry into Tierra del Fuego from Chile
+
+- **Border report (30 October 2026):** coming back into Argentina on the way to Ushuaia, the
+  border took about 30 minutes; I crossed both borders on the same day (see the
+  [Chile page]({{ '/countries/chile/' | relative_url }}) for the Chilean side and the ferry)
+  ([the story]({{ '/2026/10/29/sarmiento-to-ushuaia-and-ruta-j.html' | relative_url }})).
+
 ## Tolls around Buenos Aires
 
 - **Own experience (October 2026):** the toll roads of Buenos Aires are all automatic, and we
