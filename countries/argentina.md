@@ -21,6 +21,21 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   on the Chilean side and slightly worse on the Argentinian side
   ([the story]({{ '/2026/10/07/calama-to-cachi-chuquicamata-stargazing-paso-de-jama.html' | relative_url }})).
 
+## Tolls around Buenos Aires
+
+- **Own experience (October 2026):** the toll roads of Buenos Aires are all automatic, and we
+  couldn't register our foreign motorcycles for them. Instead we used Waze to avoid them,
+  which worked fine. Only once, when leaving the city later, Waze would have led me onto a
+  ramp marked as a toll road as the only way through, so I took another road
+  ([the story]({{ '/2026/10/12/cachi-to-buenos-aires-quebrada-de-las-flechas.html' | relative_url }})).
+
+## Finding a bed
+
+- **Own experience (October 2026):** Booking.com listings in Argentina were not always
+  accurate. One place we had booked on the way to Buenos Aires turned out to be quite
+  different from its listing. I asked Booking.com to correct the listing, but they didn't
+  bother to change it.
+
 ## Insurance
 
 - **Own experience (October 2026):** before crossing at Paso de Jama I wanted third-party
