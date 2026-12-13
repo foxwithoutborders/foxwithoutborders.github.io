@@ -12,6 +12,9 @@ Each item says what kind of evidence it is. Rules change: check the source befor
 - **Own experience (October 2026):** for daily updates on which passes between Chile and
   Argentina are open or closed, I used the WhatsApp channel of Chile's Unidad de Pasos
   Fronterizos; see the [Chile page]({{ '/countries/chile/' | relative_url }}).
+- **Border report (November 2026):** for Paso Roballos (steep gravel after the Argentinian
+  post, and arrive well before closing time), see the
+  [Chile page]({{ '/countries/chile/' | relative_url }}).
 
 ## Entry from Chile (Paso de Jama)
 
