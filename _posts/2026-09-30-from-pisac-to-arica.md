@@ -56,7 +56,8 @@ like 30 minutes, but the form made it last about an hour in the end.
 ## Arica
 
 In Arica the clock is two hours ahead of Peru. In the afternoon I still made it to the
-Museo de Sitio Colón 10, where Chinchorro burials are shown in the ground where they were
-found.
+Museo de Sitio Colón 10. It was a nice small museum, as you can see the Chinchorro remains
+just where they were found. But the museum I visited the next day would turn out to be an
+exceptional experience, as it gives a very good insight into the Chinchorro culture.
 
 ![Chinchorro remains at the Museo de Sitio Colón 10]({{ '/assets/images/chile/arica-colon-10-chinchorro.jpg' | relative_url }})
