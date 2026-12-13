@@ -24,7 +24,7 @@ The textiles were the surprise, among them a Nasca cotton cloth embroidered with
 
 ![The Estela Raimondi at the national museum]({{ '/assets/images/peru/lima-museo-nacional-estela-raimondi.jpg' | relative_url }})
 
-![A Wari cloth of cotton and camelid fibre at the national museum]({{ '/assets/images/peru/lima-museo-nacional-wari-cloth.jpg' | relative_url }})
+![The Nasca cotton cloth embroidered with feathers at the national museum]({{ '/assets/images/peru/lima-museo-nacional-nasca-feather-cloth.jpg' | relative_url }})
 
 ## Mateo Salado
 
