@@ -14,6 +14,14 @@ To get around the city I bought the Lima bus card. For me it was totally pointle
 buses were not covered by the card, and I could only use it once or twice, on a covered
 line downtown.
 
+## A service in Lima
+
+During the week the motorcycle had its 12,000 km service at MC MotoShop Suzuki, a small
+family-run shop in Pueblo Libre. Compared with Trujillo it was quite convincing: they did
+what the schedule asked for, including the air filter and spark plug that Trujillo hadn't
+had in stock. The details are in
+[servicing the bike in Peru]({{ '/planning/servicing-the-bike-in-peru/' | relative_url }}).
+
 ## Museo Nacional de Arqueología, Antropología e Historia del Perú
 
 The national museum was free when I went, I believe because of the ongoing construction
