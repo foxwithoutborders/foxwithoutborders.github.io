@@ -1,0 +1,52 @@
+---
+layout: post
+title: "A week in Buenos Aires: Mataderos, La Boca, Tigre and ESMA"
+date: 2026-10-18
+description: "A week in Buenos Aires by motorcycle: the Mataderos Sunday fair, La Boca's memory mural, a commuter boat to Tres Bocas in the Tigre delta, and ESMA, October 2026."
+---
+
+The week in Buenos Aires was mostly for planning and recovering, so there is not that much
+to tell. But a few things stayed with me.
+
+![Sunrise over the port, seen from our flat]({{ '/assets/images/argentina/buenos-aires-port-sunrise.jpg' | relative_url }})
+
+## The Mataderos Sunday fair
+
+The Sunday fair in Mataderos was partly a local fair, but in the centre also quite
+touristy. Still, it was very nice and pleasantly relaxing. They had some good local food,
+and I bought my metal yerba mate straw there, so I could enjoy mate on my way through
+Argentina afterwards.
+
+![At the Mataderos fair]({{ '/assets/images/argentina/mataderos-fair.jpg' | relative_url }})
+
+## La Boca and the murals
+
+In La Boca I found the memorial mural good, "La Boca no olvida sus desaparecidos" (La Boca
+does not forget its disappeared). I also liked a rather small but funny stencil elsewhere
+in the city. For the rest, I was surprised how few murals there actually were, as
+northern Latin America had many more.
+
+![The memorial mural in La Boca]({{ '/assets/images/argentina/la-boca-memory-mural.jpg' | relative_url }})
+
+![A small stencil on a Buenos Aires wall]({{ '/assets/images/argentina/buenos-aires-stencil.jpg' | relative_url }})
+
+## A commuter boat to Tres Bocas
+
+From Tigre we took the commuter boat to Tres Bocas for a short walk on the island. The path
+got worse and worse, and when we reached a broken bridge across a swamp I decided we should
+turn back.
+
+![An old ship on the river at Tigre]({{ '/assets/images/argentina/tigre-old-ship.jpg' | relative_url }})
+
+![The path on the island at Tres Bocas]({{ '/assets/images/argentina/tres-bocas-path.jpg' | relative_url }})
+
+## ESMA
+
+ESMA was quite impressive, as it is still the place where things actually happened. When I
+read how the former prisoners perceived the noises coming from the street, the same noises
+that were still there when I visited, it struck me. It also struck me to imagine that the
+aeroplanes that once flew over ESMA, and over the area where my flat was, carried people
+from every part of society to be thrown into the sea after they had been stupefied with
+barbiturates.
+
+![A former torture room in the basement of ESMA]({{ '/assets/images/argentina/esma-room.jpg' | relative_url }})
