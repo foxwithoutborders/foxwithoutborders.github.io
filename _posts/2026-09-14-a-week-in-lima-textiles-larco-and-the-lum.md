@@ -24,7 +24,7 @@ The textiles were the surprise, among them a Nasca cotton cloth embroidered with
 
 ![The Estela Raimondi at the national museum]({{ '/assets/images/peru/lima-museo-nacional-estela-raimondi.jpg' | relative_url }})
 
-![A Wari cloth of cotton and camelid fibre at the national museum]({{ '/assets/images/peru/lima-museo-nacional-wari-cloth.jpg' | relative_url }})
+![The Nasca cotton cloth embroidered with feathers at the national museum]({{ '/assets/images/peru/lima-museo-nacional-nasca-feather-cloth.jpg' | relative_url }})
 
 ## Mateo Salado
 
@@ -64,12 +64,3 @@ hardly see anywhere I've been since I started my journey in Colombia.
 ![A textile with a stepped pattern at the Museo Amano]({{ '/assets/images/peru/lima-amano-stepped-textile.jpg' | relative_url }})
 
 ![A red tunic at the Museo Amano]({{ '/assets/images/peru/lima-amano-red-tunic.jpg' | relative_url }})
-
-## Practical notes
-
-- **Own experience (Sep 2026):** the Lima bus card is only worth buying if you will ride
-  the lines it covers; most buses I took didn't accept it.
-- **Own experience (Sep 2026):** the national museum was free, I believe because of construction work;
-  the Museo Larco was 50 soles; the LUM is free, with your name and ID written in a book.
-- **Own experience (Sep 2026):** for textiles, the national museum and the Museo Amano were
-  better than the Museo Larco.
