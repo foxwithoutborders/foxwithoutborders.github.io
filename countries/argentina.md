@@ -39,7 +39,8 @@ Each item says what kind of evidence it is. Rules change: check the source befor
 - **Own experience (October 2026):** she needed a photo of the vehicle registration (for
   my Colombian bike, the *licencia de tránsito*), a photo of my passport and the start date.
   There was no payment link: I sent my card number, expiry date and the cardholder's name
-  over WhatsApp, and she said it would be a single debit at the end of the month. The same
+  over WhatsApp, and she said it would be a single debit at the end of the month.
+  Afterwards I couldn't find that debit in my banking app. The same
   afternoon she sent three documents by WhatsApp: the policy, a *tarjeta vehicular* for
   driving in Argentina (to print on white paper) and the Mercosur certificate (to print on
   green paper). She said keeping everything digital is also fine. My policy started at
