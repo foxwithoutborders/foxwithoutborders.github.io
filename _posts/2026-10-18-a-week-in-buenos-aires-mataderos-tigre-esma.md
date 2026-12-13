@@ -49,4 +49,4 @@ aeroplanes that once flew over ESMA, and over the area where my flat was, carrie
 from every part of society to be thrown into the sea after they had been stupefied with
 barbiturates.
 
-![A room at ESMA]({{ '/assets/images/argentina/esma-room.jpg' | relative_url }})
+![A former torture room in the basement of ESMA]({{ '/assets/images/argentina/esma-room.jpg' | relative_url }})
