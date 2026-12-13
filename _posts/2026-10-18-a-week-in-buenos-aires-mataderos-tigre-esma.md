@@ -2,7 +2,7 @@
 layout: post
 title: "A week in Buenos Aires: Mataderos, La Boca, Tigre and ESMA"
 date: 2026-10-18
-description: "A week in Buenos Aires by motorcycle: the Mataderos Sunday fair, La Boca's memory mural, a commuter boat to Tres Bocas in the Tigre delta, and ESMA, October 2026."
+description: "A week in Buenos Aires: the Mataderos Sunday fair, La Boca's memory mural, a commuter boat to Tres Bocas, the immigration museum and ESMA, Oct 2026."
 ---
 
 The week in Buenos Aires was mostly for planning and recovering, so there is not that much
@@ -39,6 +39,13 @@ turn back.
 ![An old ship on the river at Tigre]({{ '/assets/images/argentina/tigre-old-ship.jpg' | relative_url }})
 
 ![The path on the island at Tres Bocas]({{ '/assets/images/argentina/tres-bocas-path.jpg' | relative_url }})
+
+## Museo de la Inmigración
+
+The immigration museum didn't impress me. It gave some information about how people
+arrived and how they integrated into society, but it was all in Spanish and looked like a
+patchwork of information rather than a continuous story that would be easy to follow and
+cover the whole immigration.
 
 ## ESMA
 
