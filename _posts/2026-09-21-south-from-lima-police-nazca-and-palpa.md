@@ -17,9 +17,9 @@ that, and one of them broke the USB charging socket on my motorcycle. Then one o
 colleagues offered to drop the fine, which was quite expensive, if I paid them roughly a
 third of it in cash.
 
-From the exit of Lima southwards to approximately Ica, there are many corrupt police on
-the highway. On iOverlander I found afterwards that many people had already made similar
-experiences on this stretch.
+These were the only police I saw on the way, and the only ones who stopped me. But on
+iOverlander I found afterwards several entries from other travellers with similar
+experiences, on the highway from the exit of Lima south to roughly Ica.
 
 ## A tip from fellow travellers
 
