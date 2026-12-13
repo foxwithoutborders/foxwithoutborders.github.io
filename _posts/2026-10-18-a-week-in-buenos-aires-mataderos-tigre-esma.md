@@ -8,6 +8,12 @@ description: "A week in Buenos Aires: the Mataderos Sunday fair, La Boca's memor
 The week in Buenos Aires was mostly for planning and recovering, so there is not that much
 to tell. But a few things stayed with me.
 
+Buenos Aires was also where I decided to skip my initial idea of travelling through Brazil
+and Bolivia later. I realised that I had already seen so many things in Latin America that
+the only things genuinely left were Patagonia, which I was already planning to ride, and
+possibly the Amazon. But the Amazon I could still do in Peru, Ecuador or Colombia, and I
+would decide on the way back north whether and where I would go there.
+
 ![Sunrise over the port, seen from our flat]({{ '/assets/images/argentina/buenos-aires-port-sunrise.jpg' | relative_url }})
 
 ## The Mataderos Sunday fair
