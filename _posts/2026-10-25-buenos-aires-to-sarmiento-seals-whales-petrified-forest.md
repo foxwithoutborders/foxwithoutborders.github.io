@@ -32,7 +32,8 @@ we also found a dead baby whale.
 ## Parting ways
 
 At the turn-off to the Bosque Petrificado Sarmiento my friend and I parted. He wanted to
-make it to the Carretera Austral and up to Santiago, and from there I continued on my own.
+make it to the Carretera Austral and up to Santiago, while I would ride that part only
+later. From there I continued on my own.
 
 ## Bosque Petrificado Sarmiento
 
