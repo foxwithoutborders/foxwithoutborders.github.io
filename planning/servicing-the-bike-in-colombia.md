@@ -8,6 +8,10 @@ How I got a new Suzuki V-Strom 250 SX serviced in Colombia in 2026, while its wa
 service coupons still applied. This is my experience, not Suzuki's rules: check your own
 warranty booklet.
 
+- **Own experience (2026):** Colombian shops always had the parts I needed for this
+  model; further south that changed. For Peru see
+  [servicing the bike in Peru]({{ '/planning/servicing-the-bike-in-peru/' | relative_url }}).
+
 ## The coupon services
 - **Own experience (2026):** the warranty booklet sets a service every 3,000 km, starting
   with one at 1,000 km, and each is stamped on a coupon. At the 1,000 km service the labour

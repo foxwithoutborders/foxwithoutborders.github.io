@@ -13,6 +13,15 @@ together with another traveller.
 
 ![The pier at Huanchaco in the evening]({{ '/assets/images/peru/huanchaco-pier.jpg' | relative_url }})
 
+## A service in Trujillo
+
+On 4 September the motorcycle had its 10,000 km service at BM3 Motos, an authorized Suzuki
+shop in Trujillo. I dropped it off at ten in the morning and got it back the same evening.
+They offered a long list of extra work, including changing the brake and fork fluids on a
+bike that was two months old. It left me with the impression that some Peruvian shops tend
+to sell services that aren't needed. The details are in
+[servicing the bike in Peru]({{ '/planning/servicing-the-bike-in-peru/' | relative_url }}).
+
 ## Chan Chan and El Dragón
 
 Chan Chan was another eroded adobe experience. I went through the few rooms of the site

@@ -1,0 +1,33 @@
+---
+layout: page
+title: Fuel range
+permalink: /planning/fuel-range/
+---
+
+How far a Suzuki V-Strom 250 SX went on a tank in 2026, loaded for travel. These are my own
+figures from fill-ups, not the manufacturer's.
+
+## The tank
+- **Own experience (2026):** the tank holds 12 litres (owner's manual). When the fuel
+  warning started, about 2.4 litres were left.
+- **Unverified:** I assumed that about 50 km remain once the warning starts flashing. I
+  never rode the tank completely dry, so that is not proven.
+
+## What decides the range
+- **Own experience (Colombia to Patagonia, 2026):** speed and wind decided the range, not
+  altitude.
+
+| Riding | About km per litre | About km until the warning (9.6 litres) |
+|---|---|---|
+| Steady 90–95 km/h | 46–48 | 440–460 |
+| Mountain roads | 37–40 | 355–385 |
+| Desert, mixed riding | 33 | 315 |
+| About 100 km/h in strong wind | 25 | 240 |
+| 120 km/h | 19–21 | 180–200 |
+
+- **Own experience (2026):** the strong-wind figure comes from one measured fill-up of
+  9.64 litres; the others are my estimates from fill-ups. The last column is simply 9.6
+  litres times the consumption.
+- **Own experience (Peru, August 2026):** when I was close to empty, slowing down to about
+  50 km/h on a windy desert highway got me to the next station
+  ([the story]({{ '/2026/08/26/into-peru-a-desert-camp-and-the-lambayeque-tombs.html' | relative_url }})).
