@@ -64,3 +64,9 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   ([the story]({{ '/2026/09/09/ancash-mountains-canon-del-pato-paron-punta-olimpica-chavin.html' | relative_url }})).
 - **Own experience (September 2026):** riding through the Punta Olímpica tunnel road
   (Carhuaz–Chacas) with only photo stops needed no Huascarán national park ticket.
+
+## Getting around in Lima
+
+- **Own experience (September 2026):** the Lima bus card was pointless for me. Most buses I
+  took did not accept it, and I could use it only once or twice, on a covered line downtown
+  ([the story]({{ '/2026/09/14/a-week-in-lima-textiles-larco-and-the-lum.html' | relative_url }})).
