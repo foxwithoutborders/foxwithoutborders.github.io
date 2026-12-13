@@ -79,7 +79,7 @@ through and stop now and then for photos; I saw many people doing that.
 
 ## Chavín de Huántar
 
-Chavín was not overwhelming. The buildings are generally rather well preserved, because
+Entry to the Chavín monument was 20 soles at the gate (September 2026). Chavín was not overwhelming. The buildings are generally rather well preserved, because
 they are made of stone, unlike the adobe pyramids in the desert, which were vastly eroded.
 But carved art was left in only very few places, and the most interesting pieces could
 only be seen from some distance, which spoiled the appreciation of the art. I skipped the
