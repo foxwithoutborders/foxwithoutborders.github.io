@@ -49,3 +49,6 @@ source before you go.
   Historia del Perú: free, I believe because of construction work. Museo Larco: 50 soles.
   Lugar de la Memoria (LUM): free; at the entrance you write your name and ID number in a
   book.
+- **Own experience (Palpa and Nazca, September 2026):** the Mirador de Llipata at Palpa is
+  free. The Mirador de las Líneas tower near Nazca cost roughly 6 soles; most geoglyphs can
+  be seen for free, and the tower didn't give a much better view.

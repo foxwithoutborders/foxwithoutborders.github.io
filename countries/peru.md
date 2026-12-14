@@ -64,6 +64,9 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   almost ran out between Piura and Mórrope
   ([the story]({{ '/2026/08/26/into-peru-a-desert-camp-and-the-lambayeque-tombs.html' | relative_url }})).
   Plan your fuel stops in advance.
+- **Own experience (September 2026):** on the PE-30A from Nazca towards the Cusco region,
+  the road between Puquio and Izcahuaca was very good, but there are few fuel stations
+  along it ([the story]({{ '/2026/09/21/south-from-lima-police-nazca-and-palpa.html' | relative_url }})).
 
 ## Roads
 
@@ -78,6 +81,13 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   ([the story]({{ '/2026/09/09/ancash-mountains-canon-del-pato-paron-punta-olimpica-chavin.html' | relative_url }})).
 - **Own experience (September 2026):** riding through the Punta Olímpica tunnel road
   (Carhuaz–Chacas) with only photo stops needed no Huascarán national park ticket.
+- **Own experience (September 2026):** south of Lima, the Panamericana Sur has several
+  60 km/h stretches across the desert, while the highway otherwise allows 100 km/h for
+  motorcycles, and the police put speed radars on them. I was caught on one. When I said I
+  would pay the official fine at the Banco de la Nación, an officer offered to drop it for
+  roughly a third of it in cash. Afterwards I
+  found several similar reports from other travellers on iOverlander for the highway from
+  Lima south to roughly Ica ([the story]({{ '/2026/09/21/south-from-lima-police-nazca-and-palpa.html' | relative_url }})).
 
 ## Dog bites and rabies
 
