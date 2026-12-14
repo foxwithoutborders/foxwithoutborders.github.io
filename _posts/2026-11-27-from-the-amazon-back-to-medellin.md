@@ -13,25 +13,23 @@ whole, but they didn't have a lot of taste.
 
 ![Palm-weevil larvae, toasted ants and mashed plantain]({{ '/assets/images/peru/palm-weevil-larvae-and-ants.jpg' | relative_url }})
 
-## Floods and beetles
-
-Heavy rainfall in northern Peru had caused floods, and I had to cross flooded areas. Crossing
-them, my bike got under water. Since then I travelled with another traveller, a Colombian
-rider.
-
-The first night after this heavy rainfall we stayed at a hotel in Suyo, and the whole hotel
-was basically covered in beetles. I had never seen so many beetles before.
-
 ## A closed border
+
+Heavy rainfall in northern Peru had caused floods, and on the way to the border I rode through
+previously flooded areas. Since my bike had got under water, I was travelling with another
+traveller, a Colombian rider.
 
 We went to the border at Macará. The Peruvian staff let us through, telling us we had to ask
 the Ecuadorian staff first whether they would let us in. The Ecuadorians told us to come back
-in two days, as the borders were closed for elections. So we spent the evening and the
-following day waiting in a village close to the border. When we went again after two days,
-they told us the border would only open the day after.
+in two days, as the borders were closed for elections.
 
-So we decided to head to the coast, to Máncora, at least to move a little. We crossed clearly
-flooded areas but arrived well, and the next day we left Peru through the border at
+So we spent the evening and the following day waiting in Suyo, a village close to the border.
+The first night after the heavy rainfall, the whole hotel was basically covered in beetles. I
+had never seen so many beetles before.
+
+When we went to the border again after two days, they told us it would only open the day
+after. So we decided to head to the coast, to Máncora, at least to move a little. We crossed clearly
+previously flooded areas but arrived well, and the next day we left Peru through the border at
 Huaquillas, which was fast. The border details are on the
 [Ecuador page]({{ '/countries/ecuador/' | relative_url }}).
 
@@ -83,9 +81,7 @@ also disappointed that they couldn't get good pictures.
 
 ![The plankton glowing, as far as a phone camera can show it]({{ '/assets/images/colombia/plankton-glow.jpg' | relative_url }})
 
-After the tour I had a coco loco at a beach bar for 30,000 COP. It was tasty, and it obviously
-took the lady some time to prepare, so the price was likely justified. Apart from the
-plankton, though, Rincón del Mar is mostly a touristy beach resort.
+Apart from the plankton, though, Rincón del Mar is mostly a touristy beach resort.
 
 ## A quiet village
 
