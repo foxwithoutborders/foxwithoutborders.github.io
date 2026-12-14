@@ -23,8 +23,6 @@ out of the rain. It was cold and wet. In the morning the farmer had closed the g
 his cattle; I opened it to pass and closed it again behind me. No one ever asked for
 money.
 
-![The track at Laguna El Salado in the morning mist]({{ '/assets/images/colombia/laguna-el-salado-morning.jpg' | relative_url }})
-
 ## A farm camp near Susacón
 
 The next evening, near Susacón, I asked the farmers in the house across the road whether
@@ -34,11 +32,7 @@ places I camped anywhere in Colombia.
 
 ![Tent and motorcycle against the sunset near Susacón]({{ '/assets/images/colombia/susacon-camp-sunset.jpg' | relative_url }})
 
-![The stream and mountain at the Susacón camp]({{ '/assets/images/colombia/susacon-stream.jpg' | relative_url }})
-
 On 28 July I rode on into Boyacá, past Lago de Tota, to Sogamoso.
-
-![An empty road through a high valley in Boyacá]({{ '/assets/images/colombia/road-to-boyaca.jpg' | relative_url }})
 
 ![Lago de Tota seen from the hills]({{ '/assets/images/colombia/lago-de-tota.jpg' | relative_url }})
 
@@ -47,8 +41,6 @@ On 28 July I rode on into Boyacá, past Lago de Tota, to Sogamoso.
 On 29 July I rode from Sogamoso over the páramo to Charalá in Santander. Around midday I
 was up at almost 4,000 m, among frailejones in flower and a whole forest of tall old
 ones.
-
-![The páramo on the way to Charalá]({{ '/assets/images/colombia/la-rusia-paramo-panorama.jpg' | relative_url }})
 
 ![A flowering frailejón with mountains behind]({{ '/assets/images/colombia/la-rusia-frailejon-flowers.jpg' | relative_url }})
 
@@ -88,8 +80,6 @@ farmers do, and walked the last part. I stood exactly at the end point of the Wi
 track, searched the boulders around it and walked 500 to 1,000 m of the trail, but I
 couldn't find a single painting.
 
-![Farmland near Tasco where I searched for the rock paintings]({{ '/assets/images/colombia/tasco-farmland.jpg' | relative_url }})
-
 ## Sogamoso to Villa de Leyva
 
 On 31 July, before leaving Sogamoso, I visited the Suamox archaeological museum when it
@@ -113,21 +103,11 @@ A man who seemed to be the owner told me I could camp there.
 
 ![The reservoir seen from the camp in the evening]({{ '/assets/images/colombia/reservoir-camp-view.jpg' | relative_url }})
 
-![The motorcycle seen from the tent in the morning]({{ '/assets/images/colombia/reservoir-camp-dawn.jpg' | relative_url }})
-
-![The dirt track leaving the camp]({{ '/assets/images/colombia/reservoir-camp-track.jpg' | relative_url }})
-
 ## The Guavio reservoir and into Bogotá
 
 On 1 August I rode to the Guavio reservoir in the morning.
 
 ![The Guavio reservoir deep in its valley]({{ '/assets/images/colombia/guavio-canyon.jpg' | relative_url }})
 
-![A bridge towards a tunnel on the road to Gachalá]({{ '/assets/images/colombia/guavio-bridge.jpg' | relative_url }})
-
-![Waiting at a roadworks stop near the reservoir]({{ '/assets/images/colombia/guavio-roadworks.jpg' | relative_url }})
-
 For lunch I went to Ubalá. I found the restaurant I had picked, but no staff were around.
 On the way to Bogotá there were too many roadworks, so I only arrived around 6 pm.
-
-![Ubalá seen from above]({{ '/assets/images/colombia/ubala-from-above.jpg' | relative_url }})
