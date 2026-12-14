@@ -2,6 +2,8 @@
 layout: page
 title: Weather forecasts
 permalink: /planning/weather/
+description: "How useful weather forecasts were on a 2026 motorcycle trip through South America: why the rain icons misled me, and why I stopped relying on them."
+group: "Riding"
 ---
 
 How useful weather forecasts were for me on the road. This is my experience, not a

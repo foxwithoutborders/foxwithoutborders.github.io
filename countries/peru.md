@@ -2,6 +2,7 @@
 layout: page
 title: Peru
 permalink: /countries/peru/
+description: "Riding a foreign motorcycle through Peru in 2026: borders, SOAT insurance, tolls, fuel, roads, dog bites, the Yurimaguas–Iquitos boats and Lima transport."
 ---
 
 Notes from riding a Colombian-registered motorcycle through Peru in 2026.

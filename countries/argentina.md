@@ -2,6 +2,7 @@
 layout: page
 title: Argentina
 permalink: /countries/argentina/
+description: "Riding a Colombian-registered motorcycle through Argentina in 2026: passes to Chile, Tierra del Fuego, Buenos Aires tolls, beds and insurance."
 ---
 
 Notes from riding a Colombian-registered motorcycle through Argentina in 2026.

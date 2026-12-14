@@ -2,6 +2,8 @@
 layout: page
 title: Phone and mobile data
 permalink: /planning/phone-and-data/
+description: "Phone and mobile data on a 2026 motorcycle trip through South America: reboots while riding, an eSIM with no data, what data cost, offline downloads."
+group: "On the road"
 ---
 
 Problems I had with my phone on the road, and what fixed them. This is my experience,

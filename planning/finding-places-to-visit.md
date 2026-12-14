@@ -2,6 +2,8 @@
 layout: page
 title: Finding places to visit
 permalink: /planning/finding-places-to-visit/
+description: "How I found places worth visiting on a 2026 motorcycle trip through South America beyond top-10 lists: museums, closures and street food."
+group: "On the road"
 ---
 
 How I looked for places worth visiting on a motorcycle trip through Latin America.

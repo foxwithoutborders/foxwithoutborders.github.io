@@ -2,6 +2,8 @@
 layout: page
 title: Fuel range
 permalink: /planning/fuel-range/
+description: "Fuel range of a loaded Suzuki V-Strom 250 SX in 2026: tank size, the fuel warning, and km per litre at different speeds, in wind and in the mountains."
+group: "Keeping the bike running"
 ---
 
 How far a Suzuki V-Strom 250 SX went on a tank in 2026, loaded for travel. These are my own

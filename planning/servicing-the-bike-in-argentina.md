@@ -2,6 +2,8 @@
 layout: page
 title: Servicing the bike in Argentina
 permalink: /planning/servicing-the-bike-in-argentina/
+description: "Servicing a Suzuki V-Strom 250 SX in Argentina in 2026: an electrical fault fixed in Buenos Aires, and a big service with a new chain in Ushuaia."
+group: "Keeping the bike running"
 ---
 
 How I got a Suzuki V-Strom 250 SX repaired and serviced in Argentina in 2026. This is my

@@ -2,6 +2,8 @@
 layout: page
 title: Navigation
 permalink: /planning/navigation/
+description: "Map apps on a 2026 motorcycle trip through South America: Google Maps versus OsmAnd in the mountains, offroad profiles, arrival times, surface labels."
+group: "Riding"
 ---
 
 Which map apps worked for me on the road. This is my experience, not a rulebook.

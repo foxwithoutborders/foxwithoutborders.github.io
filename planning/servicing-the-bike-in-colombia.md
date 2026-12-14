@@ -2,6 +2,8 @@
 layout: page
 title: Servicing the bike in Colombia
 permalink: /planning/servicing-the-bike-in-colombia/
+description: "Servicing a new Suzuki V-Strom 250 SX in Colombia in 2026 with the warranty coupons: finding a shop, no appointment needed, tool kit, tyre pressure."
+group: "Keeping the bike running"
 ---
 
 How I got a new Suzuki V-Strom 250 SX serviced in Colombia in 2026, while its warranty
