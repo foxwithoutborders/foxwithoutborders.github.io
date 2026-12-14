@@ -1,8 +1,10 @@
 ---
 layout: post
-title: "Chachapoyas: mummies, Kuélap and the road to Cajamarca"
+title: "Chachapoyas to Cajamarca: mummies, Kuélap and Kuntur Wasi"
 date: 2026-08-30
-description: "Chachapoyas, Peru: the Leymebamba mummy museum, Silic before its opening, Kuélap by cable car with an online ticket, and the rough road via Balsas to Cajamarca."
+description: "Northern Peru by motorcycle: the Leymebamba mummies, Silic and Kuélap near Chachapoyas, the cliff road down to Balsas, then Cajamarca and Kuntur Wasi."
+redirect_from:
+  - /2026/09/02/cajamarca-cheese-and-kuntur-wasi.html
 ---
 
 ## Up into the cloud forest
@@ -20,23 +22,18 @@ exhibit, in remarkable condition.
 
 ![A striped textile at the Museo Leymebamba]({{ '/assets/images/peru/leymebamba-textile-stripes.jpg' | relative_url }})
 
-![A textile with red bands]({{ '/assets/images/peru/leymebamba-textile-bands.jpg' | relative_url }})
-
 The mummies are in a room you walk through like any other gallery, with other exhibits in
 it; the mummies themselves are behind glass in a smaller room inside it. The museum warns
 about the human remains at the entrance.
 
 ![The mummies behind glass]({{ '/assets/images/peru/leymebamba-mummy-room.jpg' | relative_url }})
 
-![A funerary bundle and a mummy]({{ '/assets/images/peru/leymebamba-funerary-bundle.jpg' | relative_url }})
-
 The panels are in Spanish only, but the labels of the individual objects are in Spanish,
-English and German. Staff at the entrance said photos were allowed. Entry was 30 soles,
-the same for Peruvians and foreigners, and the museum is open every day from 10:00 to
-16:30 (tariff board on site, August 2026). There is free parking right in front. I paid
-cash, and change was a real problem: in the end I paid the exact amount so the staff
-didn't have to look for coins in their own pockets. Leymebamba is a small village, but
-arriving at lunchtime is no problem, there are places to eat.
+English and German. Staff at the entrance said photos were allowed. I paid cash, and
+change was a real problem: in the end I paid the exact amount so the staff didn't have to
+look for coins in their own pockets
+([entrance fees]({{ '/planning/entrance-fees/' | relative_url }})). Leymebamba is a small
+village, but there are places to eat, so arriving at lunchtime is no problem.
 
 ## Silic, before its opening
 
@@ -47,47 +44,26 @@ looked finished, with at most five minutes of climbing.
 
 ![A round house at Silic above the valley]({{ '/assets/images/peru/silic-round-house.jpg' | relative_url }})
 
-![A frieze of diamonds on a wall at Silic]({{ '/assets/images/peru/silic-frieze.jpg' | relative_url }})
-
 There are no explanations along the path, but the staff let me into the new interpretation
-centre, which is small but gives some background. They told me the official opening is
-still pending, and that the site will be run separately from Kuélap although it is close.
+centre, which is small but gives some background. They told me the official opening was
+still pending, and that the site would be run separately from Kuélap although it is close.
 
 ## Kuélap
 
-The entrance ticket for Kuélap I had to buy online in advance, for a fixed date and time
-slot, on the Ministry of Culture's site
-[tuboleto.cultura.pe](https://tuboleto.cultura.pe). It was 30 soles for foreigners. I am
-not sure whether tickets can also be bought at the site.
-
-On Tuesday I left my luggage at the reception of my guesthouse and rode to Nuevo Tingo
-with an empty bike. As far as I remember, they checked that I had the Kuélap ticket
-before selling me the cable car ticket, which cost 26.50 soles in cash and includes the
-bus to the cable car. At the top I needed my physical passport.
+I had bought the Kuélap ticket online in advance, for a fixed date and time slot
+([entrance fees]({{ '/planning/entrance-fees/' | relative_url }})). On Tuesday I left my
+luggage at the guesthouse and rode to Nuevo Tingo with an empty bike. From there a bus and
+a cable car take you up.
 
 ![From the cable car]({{ '/assets/images/peru/kuelap-cable-car.jpg' | relative_url }})
 
-![The walls of Kuélap from the path up]({{ '/assets/images/peru/kuelap-wall-from-path.jpg' | relative_url }})
-
 ![The outer wall]({{ '/assets/images/peru/kuelap-outer-wall.jpg' | relative_url }})
 
-![The narrow entrance with stairs]({{ '/assets/images/peru/kuelap-entrance-stairs.jpg' | relative_url }})
-
-Kuélap is huge, and therefore certainly impressive. But after all it is only ruins: not
-many objects are actually shown, and the interpretation centre is very small and gives
-only limited information about the site.
-
-![A tower above the valley]({{ '/assets/images/peru/kuelap-tower-over-valley.jpg' | relative_url }})
-
-![A curved wall inside]({{ '/assets/images/peru/kuelap-curved-wall.jpg' | relative_url }})
+Kuélap is huge, and therefore certainly impressive. But in the end it is only ruins: few
+objects are shown, and the interpretation centre is very small and tells you little about
+the site. Parts of it were still under conservation and covered with tarpaulins.
 
 ![The tall round building]({{ '/assets/images/peru/kuelap-round-building.jpg' | relative_url }})
-
-![A round house with a diamond frieze]({{ '/assets/images/peru/kuelap-diamond-frieze.jpg' | relative_url }})
-
-Parts of the site were still under conservation and covered with tarpaulins.
-
-![Ruins under tarpaulins]({{ '/assets/images/peru/kuelap-conservation-tarps.jpg' | relative_url }})
 
 Then back down by cable car and bus, back to Chachapoyas on the bike to pick up my
 luggage, and off again, past Kuélap, towards Cajamarca on the same day.
@@ -99,23 +75,60 @@ counted. Chachapoyas to Leymebamba was about two hours again; Leymebamba to the 
 over the Marañón at Balsas took four.
 
 The critical part is the descent from the Calla Calla pass down to Balsas. Most of it is
-not paved any more: the pavement went some time ago, and what is left is broken surface
-over rubble. It is one lane on the edge of a cliff, with no barriers, and in places I
-rode in first gear. My guess is that any major rain could destroy a whole segment and
-make the road impassable.
-
-![At the Calla Calla pass]({{ '/assets/images/peru/calla-calla-pass.jpg' | relative_url }})
+no longer paved: the pavement went some time ago, and what is left is broken surface over
+rubble. It is one lane on the edge of a cliff, with no barriers, and in places I rode in
+first gear. My guess is that any heavy rain could wash away a whole section and make the
+road impassable.
 
 ![The descent towards Balsas]({{ '/assets/images/peru/descent-to-balsas.jpg' | relative_url }})
 
 It is not technical. I saw two minibuses doing the whole way and a single sedan doing part
 of it. But these are locals who know how to drive here, and even the minibuses were slower
 than me on average. On iOverlander there are plenty of wild camping spots pinned along this
-road, likely because it takes longer than people expect; my tent was my fallback if I
+road, probably because it takes longer than people expect; my tent was my fallback if I
 didn't make it.
 
 ![The Marañón at Balsas]({{ '/assets/images/peru/maranon-at-balsas.jpg' | relative_url }})
 
 From the Balsas bridge onwards the road gets better, and I rode that part at night without
-any problems. On the section above Balsas, though, I would avoid riding at night or in the
-wet. I reached Cajamarca late and exhausted.
+any problems ([Peru page]({{ '/countries/peru/' | relative_url }})). I reached Cajamarca
+late and exhausted.
+
+## Cajamarca: cheese, finally
+
+After that long ride I had one full day in Cajamarca. The town is known for its dairy, and
+Google Maps shows plenty of cheese shops. I had hoped to find cheese cut from the wheel,
+but everywhere it was sold only wrapped. Still, after the poor cheeses in Colombia, it
+came closer to what Europeans expect from cheese. The rest of the morning went to
+restocking at the market and the supermarket.
+
+## The Ransom Room
+
+The Cuarto del Rescate is the room where, as the story goes, Atahualpa offered to pay his
+ransom. The ticket also covers the museums of the Belén complex nearby, which I didn't
+visit. The room itself is a five-minute stop: you look at it from the doorway and can't go
+in.
+
+![The Cuarto del Rescate under its roof]({{ '/assets/images/peru/cuarto-del-rescate.jpg' | relative_url }})
+
+For lunch I had a vegetarian set menu in the centre: a good size but light, served fast in
+a busy place in a nice old building.
+
+## Kuntur Wasi
+
+In the afternoon I rode out to Kuntur Wasi, near San Pablo. The museum and the
+archaeological site have separate tickets, and I don't see the point of that.
+
+![A carved monolith, once the top step of a stairway, with a feline face]({{ '/assets/images/peru/kuntur-wasi-carved-stone.jpg' | relative_url }})
+
+All explanations are in Spanish. According to the visitors' book almost every visitor is
+Peruvian, but I still think they could make a little effort and add more English. The
+staff were nice and genuinely helpful.
+
+Honestly, after so many pre-Columbian museums and sites, this one no longer impressed me
+much. The best thing for me was the view.
+
+![The walls and the view over the mountains]({{ '/assets/images/peru/kuntur-wasi-wall-and-view.jpg' | relative_url }})
+
+I rode back to Cajamarca into the sunset, and the next day down from the mountains to the
+coast and Trujillo.

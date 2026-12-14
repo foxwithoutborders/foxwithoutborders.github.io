@@ -17,3 +17,20 @@ source before you go.
 ## Ecuador
 - **Own experience (Quitsato, August 2026):** guided visit of the solar clock on the
   equator, about 30 minutes: 5 USD. Not good value for me.
+
+## Peru
+- **Own experience (Museo Leymebamba, August 2026):** 30 soles, the same for Peruvians and
+  foreigners; open every day 10:00–16:30 (tariff board on site). I paid cash, and change was
+  a problem: bring the exact amount. Free parking in front.
+- **Own experience (Silic, near Kuélap, August 2026):** free, as the site was not yet
+  officially open.
+- **Own experience (Kuélap, September 2026):** the entrance ticket had to be bought online in
+  advance, for a fixed date and time slot, on the Ministry of Culture's site
+  [tuboleto.cultura.pe](https://tuboleto.cultura.pe): 30 soles for foreigners. I don't know
+  whether tickets are also sold at the site. At Nuevo Tingo, as far as I remember, they
+  checked the Kuélap ticket before selling the cable car ticket: 26.50 soles, cash,
+  including the bus to the cable car. At the top I needed my physical passport.
+- **Own experience (Cuarto del Rescate, Cajamarca, September 2026):** 8 soles, including the
+  museums of the Belén complex.
+- **Own experience (Kuntur Wasi, near San Pablo, September 2026):** two separate tickets:
+  12 soles for the museum, 5 soles for the site.
