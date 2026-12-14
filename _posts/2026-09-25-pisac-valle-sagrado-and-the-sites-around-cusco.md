@@ -20,7 +20,7 @@ broken south of Lima. It only got fixed much later, in Buenos Aires.
 Most sites in the region can only be visited with the Boleto Turístico. It isn't sold at
 the gate of the Pisac archaeological park but at the park's ticket office down in the town,
 so I had to ride back down to buy it
-([entrance fees]({{ '/planning/entrance-fees/' | relative_url }})).
+([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees)).
 
 ## Pisac
 

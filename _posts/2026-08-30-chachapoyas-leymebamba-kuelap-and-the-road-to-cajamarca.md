@@ -32,7 +32,7 @@ The panels are in Spanish only, but the labels of the individual objects are in 
 English and German. Staff at the entrance said photos were allowed. I paid cash, and
 change was a real problem: in the end I paid the exact amount so the staff didn't have to
 look for coins in their own pockets
-([entrance fees]({{ '/planning/entrance-fees/' | relative_url }})). Leymebamba is a small
+([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees)). Leymebamba is a small
 village, but there are places to eat, so arriving at lunchtime is no problem.
 
 ## Silic, before its opening
@@ -51,7 +51,7 @@ still pending, and that the site would be run separately from Kuélap although i
 ## Kuélap
 
 I had bought the Kuélap ticket online in advance, for a fixed date and time slot
-([entrance fees]({{ '/planning/entrance-fees/' | relative_url }})). On Tuesday I left my
+([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees)). On Tuesday I left my
 luggage at the guesthouse and rode to Nuevo Tingo with an empty bike. From there a bus and
 a cable car take you up.
 

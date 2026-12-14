@@ -27,7 +27,7 @@ too, which turned out to be useful further south
 ## Chuquicamata
 
 The open pit was the most impressive part of the Codelco tour
-([how to book]({{ '/planning/entrance-fees/' | relative_url }})). Unfortunately the tour
+([how to book]({{ '/planning/what-things-cost/' | relative_url }}#chile-entrance-fees)). Unfortunately the tour
 didn't include the underground part of the mine, which might have been more interesting.
 The tour was varied and enjoyable, but it said little about how the ore is mined and
 processed.

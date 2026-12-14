@@ -112,7 +112,7 @@ Rincón del Mar some 28 hours after leaving Chachagüí.
 In Rincón del Mar I enjoyed the day on the beach with a drink: lulo with gin, basil and lime.
 
 In the evening I went on the boat tour to see the bioluminescent plankton, which my hotel
-organised ([entrance fees]({{ '/planning/entrance-fees/' | relative_url }})). It was unique:
+organised ([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#colombia-entrance-fees)). It was unique:
 when you swim in it, your whole body starts to shine in the dark, as the movement in the
 water makes the plankton light up. Unfortunately you need a very good camera to capture it,
 and many others on the boat were also disappointed with their pictures.

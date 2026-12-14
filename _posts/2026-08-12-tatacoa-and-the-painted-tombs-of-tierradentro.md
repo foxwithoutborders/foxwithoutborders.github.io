@@ -43,7 +43,7 @@ that day. There was almost no mobile data, so in the evening I read the park's o
 guide that I had downloaded. It had only very little about the individual tombs.
 
 The next morning I bought the two-day ticket
-([entrance fees]({{ '/planning/entrance-fees/' | relative_url }})). At the ticket office they told me that Alto del Aguacate, one of
+([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#colombia-entrance-fees)). At the ticket office they told me that Alto del Aguacate, one of
 the tomb sites, was closed that day because of the presence of armed groups in the
 region.
 

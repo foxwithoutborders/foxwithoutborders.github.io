@@ -1,14 +1,35 @@
 ---
 layout: page
-title: Entrance fees
-permalink: /planning/entrance-fees/
-description: "Entrance fees for archaeological parks, museums and natural sites on a 2026 motorcycle trip through South America, with the official source and date."
+title: What things cost
+permalink: /planning/what-things-cost/
+description: "Prices I paid on a 2026 motorcycle trip through Colombia, Ecuador, Peru, Chile and Argentina: beds, meals and entrance fees by country, with date."
+redirect_from:
+  - /planning/food-and-drink-prices/
+  - /planning/entrance-fees/
 ---
 
-Entrance fees I paid or checked in 2026. Fees change every year: check the official
-source before you go.
+Prices I paid or checked on the road in 2026, by country, with place and date. Prices change
+quickly and entrance fees change every year: use them as a rough guide, and check the
+official source before you go. What the bike cost to service and repair is on the
+servicing and repair pages.
 
 ## Colombia
+
+### Beds {#colombia-beds}
+- **Own experience (Colombia, July 2026):** a room cost me about 18 to 30 USD a night,
+  which was most of my daily spending.
+
+### Food and drink {#colombia-food}
+- **Own experience (Berlín, Santander, 20 July 2026):** menú del día in a small local
+  restaurant: about 20,000 COP.
+- **Own experience (Bucaramanga, 23 July 2026):** set vegan lunch in a small restaurant
+  (soup, salad, main, dessert and a drink): 17,000 COP.
+- **Own experience (Girón, 25 July 2026):** a limonada de coco in a café: 17,000 COP,
+  overpriced for a drink.
+- **Own experience (Villa de Leyva, 31 July 2026):** menú del día in a small restaurant
+  (soup or fruit, then a main, here trout): 22,000 COP.
+
+### Entrance fees and tours {#colombia-entrance-fees}
 - **Official rule (checked 12 December 2026):** Tierradentro, two-day ticket for
   foreigners: 75,000 COP
   ([ICANH, Resolución 1702 de 2025](https://www.icanh.gov.co/wp-content/uploads/2025/12/1.9-Actualizacion-tarifas-IPC-San-Agustin-Idolos-y-Tierradentro_VB26.11.25-1.pdf)).
@@ -17,10 +38,23 @@ source before you go.
   plankton, organised by my hotel: 60,000 COP.
 
 ## Ecuador
+
+### Entrance fees and tours {#ecuador-entrance-fees}
 - **Own experience (Quitsato, August 2026):** guided visit of the solar clock on the
   equator, about 30 minutes: 5 USD. Not good value for me.
 
 ## Peru
+
+### Beds {#peru-beds}
+- **Own experience (Végueta, Peru, September 2026):** a small room in a guesthouse for 40
+  soles, with the bike in a locked lot right next to it.
+- **Own experience (PE-30A, Peru, September 2026):** a private campsite in a small village
+  between Nazca and the Cusco region: 10 soles a night.
+
+### Food and drink {#peru-food}
+- **Own experience (Cajamarca, September 2026):** vegetarian set menu in the centre: 9 soles.
+
+### Entrance fees and tours {#peru-entrance-fees}
 - **Own experience (Museo Leymebamba, August 2026):** 30 soles, the same for Peruvians and
   foreigners; open every day 10:00–16:30 (tariff board on site). I paid cash, and change was
   a problem: bring the exact amount. Free parking in front.
@@ -63,6 +97,8 @@ source before you go.
   mandatory and is paid by tip (I gave 20 soles for two hours).
 
 ## Chile
+
+### Entrance fees and tours {#chile-entrance-fees}
 - **Own experience (Chuquicamata, October 2026):** the Codelco tour of the mine was free. I
   wrote to Codelco's visits office (visitas@codelco.cl). Their reply said visits run on
   Mondays and Thursdays at 11:30, that only private individuals can book, directly with them

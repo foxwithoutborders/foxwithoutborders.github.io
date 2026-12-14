@@ -68,7 +68,7 @@ At Palpa, the Mirador de Llipata looks onto geoglyphs on the hillsides.
 
 Most geoglyphs can be seen for free. Near Nazca I still went up the paid Mirador de las
 Líneas tower, and was rather disappointed: the view wasn't much better
-([entrance fees]({{ '/planning/entrance-fees/' | relative_url }})).
+([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees)).
 
 ![Geoglyphs on a hill near Nazca, seen for free at sunset]({{ '/assets/images/peru/nazca-free-viewpoint-geoglyphs.jpg' | relative_url }})
 

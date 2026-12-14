@@ -8,12 +8,8 @@ How I found places to sleep on a motorcycle trip through Latin America.
 This is my experience, not a rulebook.
 
 ## What it costs
-- **Own experience (Colombia, July 2026):** a room cost me about 18 to 30 USD a night,
-  which was most of my daily spending.
-- **Own experience (Végueta, Peru, September 2026):** a small room in a guesthouse for 40
-  soles, with the bike in a locked lot right next to it.
-- **Own experience (PE-30A, Peru, September 2026):** a private campsite in a small village
-  between Nazca and the Cusco region: 10 soles a night.
+What I paid for beds is listed by country on
+[What things cost]({{ '/planning/what-things-cost/' | relative_url }}).
 
 ## A base for a week
 - **Own experience (Colombia, August 2026):** for a week's break I searched Airbnb with
