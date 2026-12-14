@@ -21,8 +21,7 @@ away to see well.
 
 ![The boat passing a sandbank]({{ '/assets/images/peru/slow-boat-sandbank.jpg' | relative_url }})
 
-There was a lot of music playing on board, and people kept their phones and loudspeakers
-charged at the boat's plugs.
+There was a lot of music playing on board.
 
 The village stops were regular and long enough to buy some things now and then. A Peruvian
 traveller on the boat took me and some other foreigners to local shops in the villages that
