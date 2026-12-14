@@ -24,6 +24,9 @@ This is my experience, not a rulebook.
 - **Own experience (2026):** the real constraint wasn't price but custody: somewhere the
   bike and luggage are safe while I'm out hiking or in a museum. That's also why I camped
   rarely: a tent can't guard the luggage while I'm away.
+- **Own experience (Pisac, Peru, September 2026):** listings are not always accurate. The
+  free parking listed for my hospedaje turned out to be a cow field behind the house, with a
+  broken gate.
 
 ## Where to look
 - **Own experience (2026):** Booking.com doesn't list every hotel in a town. Google Maps
