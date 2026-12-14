@@ -23,11 +23,49 @@ whole, but they didn't have a lot of taste.
 
 ![Palm-weevil larvae, toasted ants and mashed plantain]({{ '/assets/images/peru/palm-weevil-larvae-and-ants.jpg' | relative_url }})
 
+## A broken chain
+
+The next day, on the road towards Pedro Ruiz near El Asentadero, the rusted clip link of the
+chain came off. The chain jammed between the front sprocket and the engine and partly broke
+the sprocket cover. A local family stopped their car and told me they would get the
+mechanic from the village. Pushing the motorcycle up the steep hill to the village, a couple
+of hundred metres away, turned out to be quite an exercise: it took me roughly two hours, and
+might have taken even longer if the mechanic hadn't helped me on the last 200 metres. He
+freed the chain and fitted a spare clip link. He asked for 5 soles; I gave him 40.
+
+I rode on to Bagua Grande and was happy to rest in a hospedaje for the night after pushing the
+bike uphill. The next morning I bought a new chain there, and a workshop fitted it. Bagua
+Grande itself was not exciting.
+
+## Under water
+
+The day after, a stream was running across the road because of the floods. I wanted to check
+it first, but locals told me it was fine and I could pass, so I rode on. Close to the other
+shore the water suddenly got really deep. I should have stopped, but I went on, and shortly
+before the shore the water lifted the bike and I lost the ground under my feet. Some people
+helped me get the motorcycle ashore. They expected money, so I gave them 20 soles, and they
+told me that was more than enough.
+
+While I waited for my things to dry, I noticed that the engine wouldn't start, and I thought
+the air filter must be full of water. I wasn't in a hurry, but a Colombian rider and some
+other people gathered around me and were highly motivated to help, even though I told them
+there was no rush. In the end they lifted the motorcycle to a 90° angle to get all the water
+out, which turned out to be the right move: the engine started again. Unfortunately I had
+given my last 20 soles to the first helpers, so I had to leave this group slightly
+disappointed, without any money.
+
+Water had also got into the engine oil, which turned milky. With a mechanic I changed the oil
+twice, and the next day it was clear again. After that the motorcycle worked fine until the
+end of my journey.
+
+My phone had stopped working after getting under water, so I couldn't use my offline maps any
+more, and I followed the Colombian rider to the border. Afterwards he told me he was also
+happy not to travel alone, so we stayed together for some days.
+
 ## A closed border
 
 Heavy rainfall in northern Peru had caused floods, and on the way to the border I rode through
-regions that were flooded at that moment. Since my bike had got under water, I was travelling with another
-traveller, a Colombian rider.
+regions that were flooded at that moment.
 
 We went to the border at Macará. The Peruvian staff let us through, telling us we had to ask
 the Ecuadorian staff first whether they would let us in. The Ecuadorians told us to come back
