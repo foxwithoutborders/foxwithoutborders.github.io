@@ -13,6 +13,9 @@ and this was one example: the listed free parking turned out to be a cow field b
 the house, with a broken gate. Still, contrary to other regions of Peru, I believe this
 part of Pisac to be quite safe.
 
+In Cusco I also tried to find a replacement for the USB charging socket that the police had
+broken south of Lima. It only got fixed much later, in Buenos Aires.
+
 ## The Boleto Turístico
 
 Most sites in the region are only covered by the Boleto Turístico. I took the integral
