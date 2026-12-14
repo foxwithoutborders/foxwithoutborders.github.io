@@ -63,17 +63,17 @@ Medellín, where my trip had started in July, and so I closed my loop.
 I couldn't make it in 24 hours, as there was a lot of rain. I rode through the night via
 Segovia and Zaragoza. There were actually quite a lot of vehicles heading to the coast as
 well, motorcyclists and truck drivers included; there was just less traffic in the other
-direction. At 4 in the morning I found a bus stop and slept two hours on the bench before
-continuing. I finally reached the coast at Rincón del Mar some 28 hours after leaving
+direction. At one point I waited at a petrol station for the heaviest rain to pass. At 4 in
+the morning I found a bus stop and slept two hours on the bench before continuing. I finally reached the coast at Rincón del Mar some 28 hours after leaving
 Chachagüí.
 
-![A stop in the rain during the night]({{ '/assets/images/colombia/night-stop-in-the-rain.jpg' | relative_url }})
+![Waiting at a petrol station for the heaviest rain to pass]({{ '/assets/images/colombia/night-stop-in-the-rain.jpg' | relative_url }})
 
 ## Swimming in light
 
-In Rincón del Mar I enjoyed the day with a drink at the beach.
+In Rincón del Mar I enjoyed the day with a drink at the beach: lulo with gin, basil and lime.
 
-![A drink on the beach in Rincón del Mar]({{ '/assets/images/colombia/drink-on-the-beach-rincon.jpg' | relative_url }})
+![Lulo with gin, basil and lime on the beach in Rincón del Mar]({{ '/assets/images/colombia/drink-on-the-beach-rincon.jpg' | relative_url }})
 
 In the evening I went on the boat tour to see the bioluminescent plankton, which my hotel
 organised for 60,000 COP. It was a unique experience: swimming in it, your whole body starts
