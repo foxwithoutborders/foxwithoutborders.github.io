@@ -62,8 +62,8 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   they checked my luggage for forbidden food.
 - **Own experience (October–November 2026):** the Primera Angostura ferry across the Strait
   of Magellan was easy. On the way south it was already at the port and I didn't have to wait
-  at all; on the way north later I waited about 45 minutes. I paid only a small amount, but I
-  don't remember how much ([the story]({{ '/2026/10/29/sarmiento-to-ushuaia-and-ruta-j.html' | relative_url }})).
+  at all; on the way north later I waited about 45 minutes. I paid 13,000 CLP by card each
+  way ([the story]({{ '/2026/10/29/sarmiento-to-ushuaia-and-ruta-j.html' | relative_url }})).
 
 ## Paso Roballos (from Argentina)
 
@@ -91,11 +91,18 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   poor, so allow some extra time for it. The night crossing was fine, and the road on land
   between the two ferries, from Fiordo Largo to Leptepu, was paved, in very good shape and easy
   to ride at night ([the story]({{ '/2026/11/04/ushuaia-to-santiago.html' | relative_url }})).
+- **Own experience (9 November 2026):** the next morning's ferry, from Caleta Puelche to La
+  Arena, cost 8,280 CLP, paid by card.
 
 ## Tolls around Santiago
 
 - **Own experience (November 2026):** as in Buenos Aires, I used Waze to avoid the toll roads
   into and out of Santiago ([the story]({{ '/2026/11/04/ushuaia-to-santiago.html' | relative_url }})).
+
+## Tolls on Ruta 5
+
+- **Own experience (November 2026):** on Ruta 5 and other motorways outside the cities, the
+  toll booths charged my motorcycle 800 to 1,250 CLP each, and I paid by card.
 
 ## Ruta 1 along the coast to Iquique
 

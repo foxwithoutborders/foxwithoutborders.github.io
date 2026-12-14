@@ -1,10 +1,13 @@
 ---
 layout: page
-title: Buying gear in Colombia
-permalink: /planning/buying-gear-in-colombia/
+title: Buying gear
+permalink: /planning/buying-gear/
+description: "Riding gear and accessories for a motorcycle trip, bought in Medellín and Lima in 2026: crash bar, phone mount, helmet, gloves and tent, with prices."
+redirect_from:
+  - /planning/buying-gear-in-colombia/
 ---
 
-How I bought riding gear and accessories in Medellín in July 2026.
+How I bought riding gear and accessories: in Medellín in July 2026, unless noted otherwise.
 Prices are what I was quoted or paid at the time.
 
 ## Crash bar
@@ -37,12 +40,19 @@ Prices are what I was quoted or paid at the time.
 - **Own experience (2026):** later in the trip a weak part of this helmet broke. I don't
   think it is of good quality.
 
+## Gloves
+- **Own experience (Medellín, July 2026):** a pair of gloves from a shop in El Poblado:
+  638,000 COP.
+- **Own experience (Lima, September 2026):** before heading south I bought warm, waterproof
+  gloves for the Andes and Patagonia at Motoviajeros Perú in Chorrillos: 129 USD.
+
 ## Puncture kit
 - **Own experience (Medellín, July 2026):** for tubeless tyres I bought a plug kit (reamer,
   insertion tool, plugs and cement) and a bicycle mini pump with a Schrader valve fitting.
 
 ## Having things delivered
-- **Own experience (Medellín, July 2026):** I ordered my tent online. The courier,
+- **Own experience (Medellín, July 2026):** I ordered my tent online, for 1,099,999 COP
+  paid by card. The courier,
   Coordinadora, delivered it to one of its small pickup points in a shop, which stayed
   closed all afternoon. Coordinadora's head office gave me the parcel against my passport, and the staff there advised having
   parcels sent to the head office rather than to a small pickup point.

@@ -11,7 +11,7 @@ Before leaving Medellín I fitted the bike out. On 15 July I bought a phone moun
 adjusted it to the width of my phone and I fitted it myself. On 16 July FullMoto El Poblado
 fitted a crash bar, at the price and in the time they had promised the day before. They
 explained that they had to wait for the engine to cool down before bolting the bar on
-([gear notes]({{ '/planning/buying-gear-in-colombia/' | relative_url }})).
+([gear notes]({{ '/planning/buying-gear/' | relative_url }})).
 
 ## The tent parcel
 

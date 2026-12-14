@@ -29,6 +29,11 @@ not a rulebook.
   Colombia had disappeared at the border; Airalo's support told me, and adding it again
   fixed it at once. After a border, check the access point first.
 
+## What data cost
+- **Own experience (July–November 2026):** Airalo eSIM data for Latin America cost me
+  16 USD the first time (July) and then 22 USD each time I topped up (August, September and
+  twice in November). In late September I also bought a Nomad eSIM for 29 USD.
+
 ## Download before remote places
 - **Own experience (Tierradentro, August 2026):** at San Andrés de Pisimbalá there was
   almost no mobile data. Download offline maps and any guide to the site before you get

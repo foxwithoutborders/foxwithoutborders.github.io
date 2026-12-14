@@ -13,7 +13,8 @@ Suzuki's rules: check your own service booklet. See also
 - **Own experience (Calama, October 2026):** at about 18,000 km, Pro Motos Castillo did the
   15,000 and 18,000 km services and, as a precaution, the 21,000 km service too, so that I wouldn't need a
   mechanic in Patagonia while riding with a friend. They did the service as required,
-  although, as with every service, I can't see everything a shop really does.
+  although, as with every service, I can't see everything a shop really does. I paid
+  146,960 CLP by card.
 - **Own experience (Calama, October 2026):** their mechanic was the only one on my trip
   willing to try to straighten my bent crash bar. He bent it back by hand
   ([repairs on the road]({{ '/planning/repairs-on-the-road/' | relative_url }})).
