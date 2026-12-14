@@ -2,6 +2,7 @@
 layout: page
 title: Colombia
 permalink: /countries/colombia/
+description: "Riding a motorcycle in Colombia in 2026: tolls, speed limits, filtering between cars, Medellín's driving restrictions, and public transport in two cities."
 ---
 
 Notes from riding a Colombian-registered motorcycle through Colombia in 2026.

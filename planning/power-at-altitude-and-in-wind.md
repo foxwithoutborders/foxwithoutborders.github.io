@@ -2,6 +2,8 @@
 layout: page
 title: Power at altitude and in wind
 permalink: /planning/power-at-altitude-and-in-wind/
+description: "How a 250 cc Suzuki V-Strom 250 SX coped with high passes in the Atacama and strong wind in Patagonia in 2026, next to a Royal Enfield Himalayan 450."
+group: "Keeping the bike running"
 ---
 
 What a 250 cc single-cylinder motorcycle (Suzuki V-Strom 250 SX) was like on high passes and

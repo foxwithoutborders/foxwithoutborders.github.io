@@ -2,6 +2,7 @@
 layout: page
 title: What things cost
 permalink: /planning/what-things-cost/
+group: "On the road"
 description: "Prices I paid on a 2026 motorcycle trip through Colombia, Ecuador, Peru, Chile and Argentina: beds, meals, entrance fees and cash machine fees, by country."
 redirect_from:
   - /planning/food-and-drink-prices/

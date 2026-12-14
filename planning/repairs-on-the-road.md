@@ -2,6 +2,8 @@
 layout: page
 title: Repairs on the road
 permalink: /planning/repairs-on-the-road/
+description: "Small repairs on a Suzuki V-Strom 250 SX in 2026: asking for practical fixes, a bent crash bar, a failed chain clip link and water in the engine."
+group: "Keeping the bike running"
 ---
 
 Small repairs after falls, on a Suzuki V-Strom 250 SX in 2026. This is my experience, not

@@ -2,6 +2,8 @@
 layout: page
 title: Servicing the bike in Peru
 permalink: /planning/servicing-the-bike-in-peru/
+description: "Servicing a Suzuki V-Strom 250 SX in Peru in 2026: parts getting scarce, unneeded extra work, a good service in Lima, leaving the bike with a mechanic."
+group: "Keeping the bike running"
 ---
 
 How I got a Suzuki V-Strom 250 SX serviced in Peru in 2026, after its Colombian warranty had

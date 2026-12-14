@@ -2,6 +2,7 @@
 layout: page
 title: Buying gear
 permalink: /planning/buying-gear/
+group: "On the road"
 description: "Riding gear and accessories for a motorcycle trip, bought in Medellín and Lima in 2026: crash bar, phone mount, helmet, gloves and tent, with prices."
 redirect_from:
   - /planning/buying-gear-in-colombia/

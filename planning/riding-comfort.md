@@ -2,6 +2,8 @@
 layout: page
 title: Riding comfort
 permalink: /planning/riding-comfort/
+description: "What helped my back and neck on long motorcycle days in 2026: resting the backpack on the luggage, riding unloaded from a base, and posture."
+group: "Riding"
 ---
 
 What helped my back and neck on long riding days. This is my experience, not medical

@@ -2,6 +2,7 @@
 layout: page
 title: Ecuador
 permalink: /countries/ecuador/
+description: "Riding a Colombian-registered motorcycle through Ecuador in 2026: the Rumichaca, Macará and Huaquillas borders, the election closure, police, repairs."
 ---
 
 Notes from riding a Colombian-registered motorcycle through Ecuador in 2026.

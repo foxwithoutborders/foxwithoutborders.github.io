@@ -2,6 +2,7 @@
 layout: page
 title: Chile
 permalink: /countries/chile/
+description: "Riding a foreign motorcycle through Chile in 2026: borders with Peru and Argentina, insurance, the Magellan and Carretera Austral ferries, tolls, Ruta 1."
 ---
 
 Notes from riding a Colombian-registered motorcycle through Chile in 2026.

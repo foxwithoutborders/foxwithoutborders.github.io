@@ -2,6 +2,8 @@
 layout: page
 title: Road safety in Colombia
 permalink: /planning/road-safety-in-colombia/
+description: "What I saw on Colombian roads on a 2026 motorcycle trip, next to the official accident figures. Not a safety assessment: check official travel advice."
+group: "Riding"
 ---
 
 What I saw on Colombian roads, and the official numbers. This is not an assessment of how

@@ -2,6 +2,8 @@
 layout: page
 title: Servicing the bike in Chile
 permalink: /planning/servicing-the-bike-in-chile/
+description: "Servicing a Suzuki V-Strom 250 SX in Chile in 2026: services in Calama before Patagonia, spare oil filters, and tyres and the 30,000 km service in Santiago."
+group: "Keeping the bike running"
 ---
 
 How I got a Suzuki V-Strom 250 SX serviced in Chile in 2026. This is my experience, not
