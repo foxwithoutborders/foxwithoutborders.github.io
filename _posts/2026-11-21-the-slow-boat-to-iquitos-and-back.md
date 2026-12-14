@@ -14,10 +14,15 @@ distinct experience from anything I had seen so far.
 
 The people on the boat were very relaxed and easygoing. They talked easily to me and among
 themselves, and enjoyed the time they had on the journey. Already at the port in Yurimaguas I
-saw dolphins, the ones with the clearly visible fin. There were birds on the banks, but too far
+saw dolphins with a clearly visible fin. Those are grey river dolphins (tucuxi, *bufeo gris*
+in Peru): the pink river dolphin has no real dorsal fin, only a low ridge
+([OBIS-SEAMAP – Amazon river dolphin](https://seamap.env.duke.edu/species/180407/html)). There were birds on the banks, but too far
 away to see well.
 
 ![The boat passing a sandbank]({{ '/assets/images/peru/slow-boat-sandbank.jpg' | relative_url }})
+
+There was a lot of music playing on board, and people kept their phones and loudspeakers
+charged at the boat's plugs.
 
 The village stops were regular and long enough to buy some things now and then. A Peruvian
 traveller on the boat took me and some other foreigners to local shops in the villages that

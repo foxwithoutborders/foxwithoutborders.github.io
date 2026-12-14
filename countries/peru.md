@@ -93,7 +93,8 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   hammock on board the night before.
 - **Own experience (November 2026):** at least once a day the boat stopped at a village long
   enough to go to a small shop. There is mobile signal only when the boat approaches a
-  village. In Nauta the boat stopped for about 3 hours to unload. My boat left Yurimaguas on
+  village. There were charging plugs on board that occasionally had no
+  electricity; many travellers used them for phones, loudspeakers and other devices. In Nauta the boat stopped for about 3 hours to unload. My boat left Yurimaguas on
   21 November around 10:00 and arrived at Puerto Masusa in Iquitos on 24 November around
   10:00. I drank only about 4–5 litres of water on the whole trip, as the wind on the river
   is cooler than in the forest ([the story]({{ '/2026/11/21/the-slow-boat-to-iquitos-and-back.html' | relative_url }})).
@@ -105,7 +106,7 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   Iquitos: daily at 16:00, 200 soles, seats only. I bought the ticket in advance in Iquitos at
   Multiservicios Noah, Calle Pevas 200 (on Google Maps "Edu Express"), and exchanged the
   receipt for the ticket with my passport at the port in Nauta. I was asked to come at 14:00;
-  boarding was possible until 15:30, and it left exactly at 16:00. The trip is scheduled for
+  boarding went on until the boat left, exactly at 16:00. The trip is scheduled for
   19 hours; mine took 22, including 2 hours stuck on a sandbank. At San Regis (around 18:00)
   and Lagunas (around 8:00) villagers sell food and drinks on board.
 - **Quote (November 2026):** shared cars from Iquitos to Nauta leave from Calle Elías Aguirre,
