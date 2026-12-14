@@ -79,6 +79,26 @@ Each item says what kind of evidence it is. Rules change: check the source befor
 - **Own experience (September 2026):** riding through the Punta Olímpica tunnel road
   (Carhuaz–Chacas) with only photo stops needed no Huascarán national park ticket.
 
+## Dog bites and rabies
+
+- **Own experience (Áncash, September 2026):** after a dog bite on the road to Laguna Parón,
+  the hospital in Caraz cleaned the wound but refused the rabies vaccine I asked for. At the
+  hospital in Carhuaz a physician confirmed right away that they give it, and I got the
+  first dose the same day, free of charge. Be ready to insist: even there the staff first
+  called the wound superficial until I pointed out that it had bled. In Lima the staff gave
+  me the second dose but didn't seem to know the schedule for someone vaccinated before
+  ([the story]({{ '/2026/09/09/ancash-mountains-canon-del-pato-paron-punta-olimpica-chavin.html' | relative_url }})).
+- **Official rule (checked 12 December 2026):** for someone vaccinated before, Peru's
+  Ministry of Health gives two booster doses, on day 0 and day 3
+  ([MINSA rabies manual, section 4.8](https://cdn.www.gob.pe/uploads/document/file/7669920/6497680-manual-de-rabia-08-06-22.pdf)).
+- **Unverified (press report, checked 12 December 2026):** dog rabies in Peru is
+  concentrated in the south: of 83 rabid dogs recorded in 2022–2024, 80 were in Arequipa
+  ([Diario Correo, citing the Ministry of Health's CDC](https://diariocorreo.pe/salud/que-hacer-si-me-muerde-un-perro-con-rabia-noticia/?outputType=amp)).
+  So a bite in northern Peru is no reason to panic, but still get the vaccine.
+- **Own experience (2026):** I would recommend the rabies vaccination before the trip to
+  anyone riding a motorcycle through Latin America. Particularly in rural Peru, but also
+  elsewhere, dogs are very aggressive towards motorcyclists.
+
 ## Yurimaguas and Iquitos: leaving the motorcycle and the boats
 
 - **Own experience (November 2026):** the guesthouse where I stayed offered to keep the
@@ -117,4 +137,4 @@ Each item says what kind of evidence it is. Rules change: check the source befor
 
 - **Own experience (September 2026):** the Lima bus card was pointless for me. Most buses I
   took did not accept it, and I could use it only once or twice, on a covered line downtown
-  ([the story]({{ '/2026/09/14/a-week-in-lima-textiles-larco-and-the-lum.html' | relative_url }})).
+  ([the story]({{ '/2026/09/09/ancash-mountains-canon-del-pato-paron-punta-olimpica-chavin.html' | relative_url }})).
