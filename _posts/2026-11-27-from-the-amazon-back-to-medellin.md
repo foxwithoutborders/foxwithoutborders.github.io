@@ -16,7 +16,7 @@ whole, but they didn't have a lot of taste.
 ## A closed border
 
 Heavy rainfall in northern Peru had caused floods, and on the way to the border I rode through
-previously flooded areas. Since my bike had got under water, I was travelling with another
+regions that were flooded at that moment. Since my bike had got under water, I was travelling with another
 traveller, a Colombian rider.
 
 We went to the border at Macará. The Peruvian staff let us through, telling us we had to ask
