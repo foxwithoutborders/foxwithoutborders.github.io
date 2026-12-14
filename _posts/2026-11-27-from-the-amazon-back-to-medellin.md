@@ -92,8 +92,8 @@ plankton, though, Rincón del Mar is mostly a touristy beach resort.
 The next day I went to Puerto Escondido, which is really a quiet village. In the park next to
 the place I stayed I saw some animals, but they didn't seem wild to me: I rather had the
 impression that many of them lived there because they were being fed, so I wasn't really
-impressed. By then my diarrhoea from the boat trip had started improving, after I took
-tinidazole.
+impressed. After an AI chat assistant suggested it, I took tinidazole, and the diarrhoea I had had
+since leaving Nauta started improving.
 
 ![A howler monkey in the park in Puerto Escondido]({{ '/assets/images/colombia/howler-monkey-puerto-escondido.jpg' | relative_url }})
 
