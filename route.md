@@ -15,3 +15,12 @@ The line is drawn from the locations of my photos and the towns I passed, joined
 lines. It shows the route, not an exact GPS track, and it gives no distances.
 
 Country outlines: [Natural Earth](https://www.naturalearthdata.com/) (public domain).
+
+## The stories in travel order
+
+To read the trip from the beginning, start at the top. Each story also ends with a link to
+the next one.
+
+{% assign stories = site.posts | reverse %}
+{% for p in stories %}{{ forloop.index }}. {{ p.date | date: "%B %Y" }} · [{{ p.title }}]({{ p.url | relative_url }})
+{% endfor %}
