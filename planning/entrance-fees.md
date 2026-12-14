@@ -34,3 +34,8 @@ source before you go.
   museums of the Belén complex.
 - **Own experience (Kuntur Wasi, near San Pablo, September 2026):** two separate tickets:
   12 soles for the museum, 5 soles for the site.
+- **Own experience (Pañamarca, near Casma, September 2026):** 5 soles. The board at the
+  ticket office gave Tuesday to Sunday 8:30–12:00 and 13:00–17:30, with a lunch break I
+  didn't find anywhere online. The ticket office, with free parking, is at -9.20216,
+  -78.37609; Google Maps had no pin for it and I saw no signposts. The gravel road from
+  Capellanía was easy to ride.
