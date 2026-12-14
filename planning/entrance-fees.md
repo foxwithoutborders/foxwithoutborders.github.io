@@ -52,3 +52,7 @@ source before you go.
 - **Own experience (Palpa and Nazca, September 2026):** the Mirador de Llipata at Palpa is
   free. The Mirador de las Líneas tower near Nazca cost roughly 6 soles; most geoglyphs can
   be seen for free, and the tower didn't give a much better view.
+- **Own experience (Cusco region, September 2026):** most sites in the Valle Sagrado and
+  around Cusco are covered only by the Boleto Turístico. I took the integral one: 130 soles,
+  16 entries, valid for 10 days. At Pisac it isn't sold at the gate of the archaeological
+  park but at the park's ticket office down in the town.

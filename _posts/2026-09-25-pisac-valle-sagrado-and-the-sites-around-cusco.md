@@ -1,83 +1,74 @@
 ---
 layout: post
-title: "Based in Pisac: the Valle Sagrado and the sites around Cusco"
+title: "Pisac and the Valle Sagrado: Moray, Pikillaqta, Saqsaywaman"
 date: 2026-09-25
-description: "Five days based in Pisac, Peru, by motorcycle: the Boleto Turístico, Pisac, Ollantaytambo, Moray, Chinchero, Pikillaqta, Tipón, Saqsaywaman and chicha, Sep 2026."
+description: "Five days based in Pisac by motorcycle: the Boleto Turístico sites of the Valle Sagrado and around Cusco, from Ollantaytambo and Moray to Pikillaqta and Saqsaywaman."
 ---
 
 ## A base in Pisac
 
-For the whole time I was in the region I stayed at a hospedaje in Pisac, a relaxing
-farmhouse with a shared kitchen that was kept clean. Listings are not always accurate,
-and this was one example: the listed free parking turned out to be a cow field behind
-the house, with a broken gate. Still, contrary to other regions of Peru, I believe this
-part of Pisac to be quite safe.
+For my whole time in the region I stayed at a hospedaje in Pisac, a relaxing farmhouse
+with a clean shared kitchen. The listing promised free parking; it turned out to be a cow
+field behind the house, with a broken gate
+([finding a bed]({{ '/planning/finding-a-bed/' | relative_url }})).
 
-In Cusco I also tried to find a replacement for the USB charging socket that the police had
+In Cusco I also looked for a new USB charging socket to replace the one the police had
 broken south of Lima. It only got fixed much later, in Buenos Aires.
 
 ## The Boleto Turístico
 
-Most sites in the region are only covered by the Boleto Turístico. I took the integral
-one for 130 soles, with 16 entries, valid for 10 days. It is not sold at the gate of the
-Pisac archaeological park but at the park's ticket office down in the town, so I had to
-ride back down to buy it.
+Most sites in the region can only be visited with the Boleto Turístico. It isn't sold at
+the gate of the Pisac archaeological park but at the park's ticket office down in the town,
+so I had to ride back down to buy it
+([entrance fees]({{ '/planning/entrance-fees/' | relative_url }})).
 
 ## Pisac
 
-At Pisac I saw the Intiwatana and Pisaqa, but I don't really get the point why people make
-such a fuss about it.
+At Pisac I saw the Intiwatana and Pisaqa, but I don't really see why people make such a
+fuss about it.
 
 ![The curved terraces of Pisac above the valley]({{ '/assets/images/peru/pisac-terraces.jpg' | relative_url }})
 
-![A stone room with niches at Pisac]({{ '/assets/images/peru/pisac-stone-room.jpg' | relative_url }})
-
 ## Ollantaytambo
 
-Ollantaytambo was nice but very touristy. The road leading there is currently under
-construction around the town, so I had to reach the opposite end of the town on a dusty
-gravel road before heading back into the village.
+Ollantaytambo was nice but very touristy. The road around the town was under construction,
+so I had to ride to the far end of town on a dusty gravel road and then come back into the
+village.
 
 ![Fitted stone blocks at Ollantaytambo]({{ '/assets/images/peru/ollantaytambo-blocks.jpg' | relative_url }})
 
-![The town of Ollantaytambo seen from the site]({{ '/assets/images/peru/ollantaytambo-town.jpg' | relative_url }})
-
 ## Moray
 
-Moray was nice, as it was somehow different from the other sites in the region. Although
-I walked around it for some time, I had the impression that you get most of it within 10
+I liked Moray because it was somehow different from the other sites in the region. I
+walked around it for a while, but I had the impression that you see most of it in ten
 minutes.
 
 ![The circular terraces of Moray]({{ '/assets/images/peru/moray-terraces.jpg' | relative_url }})
 
 ## Chinchero
 
-Chinchero was slightly disappointing. Unfortunately, there were wrong pictures of the site
-on Google Maps, which gave me hope to see more than just terraces.
+Chinchero was a little disappointing. Google Maps showed photos that weren't of this site,
+which made me hope to see more than just terraces.
 
 ![Terraces at Chinchero]({{ '/assets/images/peru/chinchero-terraces.jpg' | relative_url }})
 
 ## Pikillaqta, Rumicolca and Tipón
 
-Pikillaqta was definitely a different experience, as it isn't Inca but, I believe, Wari,
-and it also looked slightly different from the other sites. Rumicolca fitted well with it,
-as the two are right next to each other. Tipón was a nice sight, but compared to what I
-had seen in the previous days, not so impressive anymore.
+Pikillaqta was a real change, as it isn't Inca but, I believe, Wari, and it also looks a
+little different from the other sites. Rumicolca, right next to it, goes well with it.
+Tipón was nice, but after what I had seen in the previous days it no longer impressed me
+much.
 
 ![A walled street at Pikillaqta]({{ '/assets/images/peru/pikillaqta-street.jpg' | relative_url }})
 
 ![The gateway of Rumicolca]({{ '/assets/images/peru/rumicolca-gateway.jpg' | relative_url }})
 
-![A water channel at Tipón]({{ '/assets/images/peru/tipon-fountain.jpg' | relative_url }})
-
 ## Tambomachay, Puka Pukara, Q'enqo and Saqsaywaman
 
 These four sites lie one after the other on the road from Pisac to Cusco. Q'enqo,
-Tambomachay and Puka Pukara were just worth it because they were on my road anyway.
-Saqsaywaman was a good experience, as it likely came closest to what I would have seen if
-I had gone to Machu Picchu.
-
-![Tambomachay]({{ '/assets/images/peru/tambomachay.jpg' | relative_url }})
+Tambomachay and Puka Pukara were only worth it because they were on my way anyway.
+Saqsaywaman was a good experience, as it probably came closest to what I would have seen
+at Machu Picchu.
 
 ![The carved passage at Q'enqo]({{ '/assets/images/peru/qenqo-passage.jpg' | relative_url }})
 
@@ -85,8 +76,8 @@ I had gone to Machu Picchu.
 
 ## Chicha
 
-I also enjoyed chicha, both the normal one and con frutilla, with strawberry. But I don't
-understand how people claim they got drunk from it, as that's basically impossible given
-the low alcohol content.
+I also enjoyed chicha, both the plain one and chicha de frutilla, with strawberry. But I
+don't understand how people claim to have got drunk on it: with so little alcohol, that's
+basically impossible.
 
 After these days I left Pisac and headed south.
