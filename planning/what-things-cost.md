@@ -17,8 +17,6 @@ servicing and repair pages.
 ## Colombia
 
 ### Beds {#colombia-beds}
-- **Own experience (Colombia, July 2026):** a room cost me about 18 to 30 USD a night,
-  which was most of my daily spending.
 - **Own experience (July–August 2026):** rooms for me alone that I booked on Booking.com,
   in hostels and small hotels: 38,000 to 60,000 COP a night (Medellín, Bucaramanga,
   Sogamoso, Tierradentro, San Agustín, Pasto).
