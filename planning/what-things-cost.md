@@ -22,6 +22,9 @@ servicing and repair pages.
 - **Own experience (July–August 2026):** rooms for me alone that I booked on Booking.com,
   in hostels and small hotels: 38,000 to 60,000 COP a night (Medellín, Bucaramanga,
   Sogamoso, Tierradentro, San Agustín, Pasto).
+- **Own experience (August 2026):** on Airbnb, for me alone: a small apartment in Bogotá,
+  258,185 COP for three nights; a cottage on a finca near Ulloa, about 19 USD a night for
+  a week.
 
 ### Food and drink {#colombia-food}
 - **Own experience (Berlín, Santander, 20 July 2026):** menú del día in a small local
@@ -70,6 +73,8 @@ servicing and repair pages.
 - **Own experience (August–November 2026):** rooms for me alone that I booked on
   Booking.com, in hostels and small hotels, priced in US dollars: 9 to 13 USD a night
   (Chachapoyas, Cajamarca, Huanchaco, Caraz, Nazca, Pisac, Iquitos).
+- **Own experience (Lima, September 2026):** a private room on Airbnb for a week, for me
+  alone: about 20 USD a night.
 - **Own experience (Yurimaguas, November 2026):** a double room for me alone in a
   guesthouse: 50 to 60 soles a night.
 - **Own experience (Suyo, November 2026):** two single rooms for one night, for another
@@ -167,6 +172,10 @@ servicing and repair pages.
 - **Own experience (October 2026):** rooms, cabins and apartments for two people that we
   booked on Booking.com were priced in US dollars: 35 to 49 USD a night (Cachi, Santa
   María, Chilecito, La Falda, San Pedro, Bahía Blanca, Puerto Madryn).
+- **Own experience (Buenos Aires, October 2026):** a studio for two people on Airbnb for
+  eight nights: about 66 USD a night.
+- **Own experience (Ushuaia, October–November 2026):** an apartment on Airbnb for me alone
+  for five nights: about 27 USD a night.
 
 ### Food and drink {#argentina-food}
 - **Own experience (Buenos Aires, October 2026):** a meal for two at a noodle bar:
