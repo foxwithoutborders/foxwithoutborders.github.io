@@ -50,3 +50,9 @@ Each item says what kind of evidence it is. Rules change: check the source befor
 ## Getting around Bogotá
 - **Own experience (August 2026):** TransMilenio and the city buses need a TuLlave card. I
   bought mine at the ticket window of a TransMilenio station.
+
+## Stories from Colombia
+
+The trip reports that pass through Colombia, in travel order.
+
+{% include country-stories.html country="colombia" %}

@@ -3,6 +3,7 @@ layout: post
 title: "Pisac to Arica: a night in the mud and the border into Chile"
 date: 2026-09-30
 description: "Pisac to Arica by motorcycle: across the puna past Arequipa, a beach camp gone wrong in rain and mud, the Chacalluta border and the Chinchorro of Colón 10."
+countries: [peru, chile]
 ---
 
 ## Leaving the high Andes

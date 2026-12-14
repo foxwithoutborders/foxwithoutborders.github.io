@@ -6,6 +6,7 @@ description: "Over the Toche road into Colombia's coffee region: a forest camp, 
 redirect_from:
   - /2026/08/04/over-toche-to-a-week-near-ulloa.html
   - /2026/08/08/over-the-paramo-to-murillo.html
+countries: [colombia]
 ---
 
 ## Over Toche

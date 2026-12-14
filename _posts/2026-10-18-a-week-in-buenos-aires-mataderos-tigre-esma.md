@@ -5,6 +5,7 @@ date: 2026-10-18
 description: "A week in Buenos Aires (Mataderos, La Boca, Tigre, ESMA), then by motorcycle to Punta Ninfas, the whales near Puerto Madryn and the Bosque Petrificado Sarmiento."
 redirect_from:
   - /2026/10/25/buenos-aires-to-sarmiento-seals-whales-petrified-forest.html
+countries: [argentina]
 ---
 
 ## A week to plan and recover

@@ -3,6 +3,7 @@ layout: post
 title: "Medellín: buying a motorcycle as a foreigner, and first rides"
 date: 2026-07-13
 description: "Start of a motorcycle trip through Latin America: buying a Suzuki V-Strom 250 SX in Medellín, Colombia, paying in cash, first rides and first days in the city."
+countries: [colombia]
 ---
 
 The journey started in Medellín, with a city to explore and a bike I didn't know yet.

@@ -5,6 +5,7 @@ date: 2026-09-21
 description: "South from Lima by motorcycle: a police stop, Cahuachi, Chauchilla, the Palpa and Nazca geoglyphs, then vicuñas on the PE-30A high puna towards Cusco."
 redirect_from:
   - /2026/09/24/pe-30a-puquio-izcahuaca-vicunas-on-the-puna.html
+countries: [peru]
 ---
 
 ## A police stop on the Panamericana Sur

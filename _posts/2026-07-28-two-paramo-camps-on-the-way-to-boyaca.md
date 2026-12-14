@@ -6,6 +6,7 @@ description: "Bucaramanga to Bogotá by motorcycle: wild camps at Laguna El Sala
 redirect_from:
   - /2026/07/29/over-the-paramo-to-charala-and-a-rock-art-hunt.html
   - /2026/07/31/from-sogamoso-to-bogota-the-long-way.html
+countries: [colombia]
 ---
 
 ## Laguna El Salado

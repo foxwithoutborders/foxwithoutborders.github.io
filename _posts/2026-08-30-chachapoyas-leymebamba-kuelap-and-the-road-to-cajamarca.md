@@ -5,6 +5,7 @@ date: 2026-08-30
 description: "Northern Peru by motorcycle: the Leymebamba mummies, Silic and Kuélap near Chachapoyas, the cliff road down to Balsas, then Cajamarca and Kuntur Wasi."
 redirect_from:
   - /2026/09/02/cajamarca-cheese-and-kuntur-wasi.html
+countries: [peru]
 ---
 
 ## Up into the cloud forest

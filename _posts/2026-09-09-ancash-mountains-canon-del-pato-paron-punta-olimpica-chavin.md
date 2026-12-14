@@ -6,6 +6,7 @@ description: "Peru by motorcycle: Cañón del Pato, Laguna Parón, a dog bite, P
 redirect_from:
   - /2026/09/13/norte-chico-vichama-caral-old-panamericana.html
   - /2026/09/14/a-week-in-lima-textiles-larco-and-the-lum.html
+countries: [peru]
 ---
 
 ## The Cañón del Pato

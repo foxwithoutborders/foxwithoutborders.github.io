@@ -3,6 +3,7 @@ layout: post
 title: "Amazon to Medellín: floods, a closed border and glowing plankton"
 date: 2026-11-27
 description: "Back north from the Amazon by motorcycle: a broken chain, floods, Ecuador's election border closure, glowing plankton on the Caribbean, and the sale in Medellín."
+countries: [peru, ecuador, colombia]
 ---
 
 ## Picking up the bike

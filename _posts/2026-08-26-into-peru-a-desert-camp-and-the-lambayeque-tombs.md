@@ -3,6 +3,7 @@ layout: post
 title: "Into Peru: a desert camp and the royal tombs of Lambayeque"
 date: 2026-08-26
 description: "Into Peru at Huaquillas, a camp near South America's westernmost point, almost out of fuel in the desert, and the royal tombs and adobe pyramids of Lambayeque."
+countries: [ecuador, peru]
 ---
 
 ## Across the border

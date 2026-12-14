@@ -3,6 +3,7 @@ layout: post
 title: "Cachi to Buenos Aires via the Quebrada de las Flechas"
 date: 2026-10-12
 description: "By motorcycle with a friend from Cachi through the Quebrada de las Flechas on Ruta 40, then a change of plan and long straight highways to Buenos Aires."
+countries: [argentina]
 ---
 
 ## Quebrada de las Flechas

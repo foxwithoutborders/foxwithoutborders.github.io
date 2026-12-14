@@ -149,3 +149,9 @@ Each item says what kind of evidence it is. Rules change: check the source befor
 - **Own experience (September 2026):** the Lima bus card was pointless for me. Most buses I
   took did not accept it, and I could use it only once or twice, on a covered line downtown
   ([the story]({{ '/2026/09/09/ancash-mountains-canon-del-pato-paron-punta-olimpica-chavin.html' | relative_url }})).
+
+## Stories from Peru
+
+The trip reports that pass through Peru, in travel order.
+
+{% include country-stories.html country="peru" %}
