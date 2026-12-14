@@ -15,6 +15,7 @@ plugins:
   - jekyll-feed
 
 header_pages:
+  - route.md
   - countries/index.md
   - planning/index.md
   - about.md

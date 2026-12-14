@@ -10,3 +10,7 @@ prepared, what the paperwork at each border really required, what things cost, a
 felt like to be there.
 
 Coming first: notes from a finished motorcycle journey through Latin America.
+
+[![Map of the motorcycle route from Medellín to Ushuaia and back]({{ '/assets/images/route/route-map-small.jpg' | relative_url }})]({{ '/route/' | relative_url }})
+
+[See the route in detail]({{ '/route/' | relative_url }})
