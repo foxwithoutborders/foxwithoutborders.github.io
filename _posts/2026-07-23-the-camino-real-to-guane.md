@@ -5,6 +5,7 @@ date: 2026-07-23
 description: "Five days based in Bucaramanga, Colombia: the stone Camino Real from Barichara to Guane, a waterfall hike near Charta, the Casa de Bolívar and Girón."
 redirect_from:
   - /2026/07/25/last-days-around-bucaramanga.html
+countries: [colombia]
 ---
 
 On 21 July the bike had its first service, at 1,000 km, at the Suzuki dealer in

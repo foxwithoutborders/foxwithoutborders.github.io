@@ -1,0 +1,14 @@
+{%- comment -%}
+Lists the stories that take place (partly) in one country, oldest first.
+Each post says which countries it covers in its front matter, e.g. countries: [peru, chile].
+Use on a country page: {% include country-stories.html country="peru" %}
+{%- endcomment -%}
+{%- assign wanted = include.country -%}
+{%- assign stories = site.posts | where_exp: "p", "p.countries contains wanted" | reverse -%}
+{%- if stories.size > 0 %}
+<ul class="country-stories">
+{%- for p in stories %}
+  <li>{{ p.date | date: "%B %Y" }} · <a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></li>
+{%- endfor %}
+</ul>
+{%- endif %}

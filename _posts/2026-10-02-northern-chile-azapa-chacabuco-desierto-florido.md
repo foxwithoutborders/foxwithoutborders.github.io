@@ -3,6 +3,7 @@ layout: post
 title: "Northern Chile: Azapa's mummies, Chacabuco and the desierto florido"
 date: 2026-10-02
 description: "Northern Chile by motorcycle: the Chinchorro mummies at Azapa, roadworks on Ruta 5, starry desert camps, Chacabuco and the flowering Atacama desert."
+countries: [chile]
 ---
 
 ## Museo San Miguel de Azapa

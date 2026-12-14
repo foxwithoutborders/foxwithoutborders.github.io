@@ -3,6 +3,7 @@ layout: post
 title: "Into Ecuador: the Rumichaca border and a week in Quito"
 date: 2026-08-19
 description: "Into Ecuador at Rumichaca by motorcycle, then a week in Quito: museums, a crash on Guagua Pichincha, street food, Cochasquí and Quitsato, August 2026."
+countries: [colombia, ecuador]
 ---
 
 ## Across the border

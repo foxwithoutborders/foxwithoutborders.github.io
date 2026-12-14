@@ -3,6 +3,7 @@ layout: post
 title: "Calama to Cachi: Chuquicamata, Atacama stars and Paso de Jama"
 date: 2026-10-07
 description: "Chile into Argentina by motorcycle with a friend: the Chuquicamata mine, stargazing in San Pedro de Atacama, Paso de Jama, Salinas Grandes and the Abra del Acay."
+countries: [chile, argentina]
 ---
 
 ## Pampa Unión

@@ -3,6 +3,7 @@ layout: post
 title: "Out of Medellín: a first camp, a first fall and Santurbán"
 date: 2026-07-20
 description: "Leaving Medellín on a new motorcycle: a tent stuck at a pickup point, a camp at the Guatapé reservoir, a first fall near Zapatoca and the Páramo de Santurbán."
+countries: [colombia]
 ---
 
 ## Fitting out the bike

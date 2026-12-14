@@ -3,6 +3,7 @@ layout: post
 title: "Bogotá: the Museo del Oro, the Museo Nacional and a city without street food"
 date: 2026-08-02
 description: "Two days in Bogotá: the Museo del Oro (worth it), the Museo Nacional (less so), why there were no street food stalls, and a day lost to the 3,000 km service."
+countries: [colombia]
 ---
 
 On Sunday 2 August I took TransMilenio downtown. Every bus of line 6, the one Google Maps

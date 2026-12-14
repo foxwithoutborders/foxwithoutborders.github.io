@@ -72,3 +72,9 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   windshield and a broken mirror as a walk-in, in about 45 minutes, for 35 USD. More on
   [repairs on the road]({{ '/planning/repairs-on-the-road/' | relative_url }}).
 
+
+## Stories from Ecuador
+
+The trip reports that pass through Ecuador, in travel order.
+
+{% include country-stories.html country="ecuador" %}

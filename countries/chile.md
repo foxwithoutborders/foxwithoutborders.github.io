@@ -112,3 +112,9 @@ Each item says what kind of evidence it is. Rules change: check the source befor
 - **Own experience (November 2026):** the coastal Ruta 1 north to Iquique was fully open for
   motorcycles, and refuelling was easy with some planning
   ([the story]({{ '/2026/11/12/santiago-to-yurimaguas.html' | relative_url }})).
+
+## Stories from Chile
+
+The trip reports that pass through Chile, in travel order.
+
+{% include country-stories.html country="chile" %}

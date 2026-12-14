@@ -3,6 +3,7 @@ layout: post
 title: "Sarmiento to Ushuaia: Tierra del Fuego and Ruta J"
 date: 2026-10-29
 description: "Riding alone from Sarmiento to the end of the road: a camp in puma country, the ferry into Tierra del Fuego, Ushuaia, Laguna Turquesa and Ruta J."
+countries: [argentina, chile]
 ---
 
 ## South along the Atlantic

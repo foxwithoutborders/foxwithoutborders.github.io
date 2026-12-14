@@ -3,6 +3,7 @@ layout: post
 title: "Santiago to Yurimaguas: wild camps north and into the Amazon"
 date: 2026-11-12
 description: "From Santiago's Museum of Memory up the coasts of Chile and Peru in wild camps, a frozen night in the Andes, then down to Yurimaguas and a slow boat."
+countries: [chile, peru]
 ---
 
 ## Santiago and the Museum of Memory

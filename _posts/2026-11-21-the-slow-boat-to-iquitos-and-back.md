@@ -3,6 +3,7 @@ layout: post
 title: "Slow boat to Iquitos and back: manatees and a poison frog"
 date: 2026-11-21
 description: "Three days in a hammock on a cargo boat from Yurimaguas to Iquitos, rescued animals at Pilpintuwasi and CREA, the Allpahuayo-Mishana forest and the fast boat back."
+countries: [peru]
 ---
 
 ## Three days in a hammock

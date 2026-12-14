@@ -3,6 +3,7 @@ layout: post
 title: "San Agustín, Isnos, the Trampolín de la Muerte and Pasto"
 date: 2026-08-15
 description: "By motorcycle to San Agustín and Isnos for the stone statues, over the Trampolín de la Muerte road to Pasto, and the Museo del Oro in Pasto, Colombia."
+countries: [colombia]
 ---
 
 ## Into San Agustín

@@ -3,6 +3,7 @@ layout: post
 title: "Ushuaia to Santiago: penguins, a crash and the Carretera Austral"
 date: 2026-11-04
 description: "Riding north from Ushuaia: Monte León's penguins, Cueva de las Manos, a crash before Paso Roballos, the Carretera Austral and its ferries, and sea lions on the coast."
+countries: [argentina, chile]
 ---
 
 ## Back across the Strait of Magellan

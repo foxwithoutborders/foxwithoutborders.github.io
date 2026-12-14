@@ -3,6 +3,7 @@ layout: post
 title: "Pisac and the Valle Sagrado: Moray, Pikillaqta, Saqsaywaman"
 date: 2026-09-25
 description: "Five days based in Pisac by motorcycle: the Boleto Turístico sites of the Valle Sagrado and around Cusco, from Ollantaytambo and Moray to Pikillaqta and Saqsaywaman."
+countries: [peru]
 ---
 
 ## A base in Pisac

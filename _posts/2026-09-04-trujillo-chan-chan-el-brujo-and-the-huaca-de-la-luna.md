@@ -5,6 +5,7 @@ date: 2026-09-04
 description: "Peru's north coast by motorcycle: Chan Chan and the painted walls of El Brujo and the Huaca de la Luna near Trujillo, then Pañamarca, Cerro Sechín and Chankillo."
 redirect_from:
   - /2026/09/07/ancash-coast-chankillo-panamarca-cerro-sechin.html
+countries: [peru]
 ---
 
 ## Huanchaco

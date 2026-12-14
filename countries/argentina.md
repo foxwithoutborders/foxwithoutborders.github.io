@@ -73,3 +73,9 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   12:00 on the start date. The first version had my plate wrong (a digit 1 instead of the
   letter I); she corrected it within the hour when I asked, so check every document
   against your registration.
+
+## Stories from Argentina
+
+The trip reports that pass through Argentina, in travel order.
+
+{% include country-stories.html country="argentina" %}
