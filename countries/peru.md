@@ -79,11 +79,12 @@ Each item says what kind of evidence it is. Rules change: check the source befor
 - **Own experience (September 2026):** riding through the Punta Olímpica tunnel road
   (Carhuaz–Chacas) with only photo stops needed no Huascarán national park ticket.
 
-## Yurimaguas: leaving the motorcycle and the slow boat to Iquitos
+## Yurimaguas and Iquitos: leaving the motorcycle and the boats
 
 - **Own experience (November 2026):** the guesthouse where I stayed offered to keep the
   motorcycle for 10 soles a night, with the luggage free. In the end I left the motorcycle
-  with a mechanic while I was in Iquitos ([the story]({{ '/2026/11/12/santiago-to-yurimaguas.html' | relative_url }})).
+  with a mechanic while I was in Iquitos, and my luggage at the guesthouse, and took only a
+  small bag ([the story]({{ '/2026/11/12/santiago-to-yurimaguas.html' | relative_url }})).
 - **Quote (November 2026):** the slow cargo boat from the La Boca landing to Iquitos cost
   100 soles, including three meals a day, paid on board once the boat had left. Bring your
   own hammock with ropes, and your own plate, cup and spoon.
@@ -91,7 +92,26 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   about three hours later than the captain had said (see the story). You can sleep in your
   hammock on board the night before.
 - **Own experience (November 2026):** at least once a day the boat stopped at a village long
-  enough to go to a small shop.
+  enough to go to a small shop. There is mobile signal only when the boat approaches a
+  village. There were charging plugs on board that occasionally had no
+  electricity; many travellers used them for phones, loudspeakers and other devices. In Nauta the boat stopped for about 3 hours to unload. My boat left Yurimaguas on
+  21 November around 10:00 and arrived at Puerto Masusa in Iquitos on 24 November around
+  10:00. I drank only about 4–5 litres of water on the whole trip, as the wind on the river
+  is cooler than in the forest ([the story]({{ '/2026/11/21/the-slow-boat-to-iquitos-and-back.html' | relative_url }})).
+- **Own experience (November 2026):** other travellers took their motorcycles on board to
+  continue towards Manaus. The bikes were squeezed in between cargo and trucks, and in Nauta
+  porters charged 50 soles to carry a 250 cc bike up the steep, muddy riverbank. I wouldn't
+  take a big, heavy bike.
+- **Quote (November 2026):** the fast boats back to Yurimaguas leave only from Nauta, not from
+  Iquitos: daily at 16:00, 200 soles, seats only. I bought the ticket in advance in Iquitos at
+  Multiservicios Noah, Calle Pevas 200 (on Google Maps "Edu Express"), and exchanged the
+  receipt for the ticket with my passport at the port in Nauta. I was asked to come at 14:00;
+  boarding went on until the boat left, exactly at 16:00. The trip is scheduled for
+  19 hours; mine took 22, including 2 hours stuck on a sandbank. At San Regis (around 18:00)
+  and Lagunas (around 8:00) villagers sell food and drinks on board.
+- **Quote (November 2026):** shared cars from Iquitos to Nauta leave from Calle Elías Aguirre,
+  block 15, opposite the Sachachorro market: 15 soles, the same price wherever you get off,
+  for example at CREA.
 
 ## Getting around in Lima
 
