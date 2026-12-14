@@ -13,6 +13,8 @@ source before you go.
   foreigners: 75,000 COP
   ([ICANH, Resolución 1702 de 2025](https://www.icanh.gov.co/wp-content/uploads/2025/12/1.9-Actualizacion-tarifas-IPC-San-Agustin-Idolos-y-Tierradentro_VB26.11.25-1.pdf)).
   I bought it in August 2026.
+- **Own experience (Rincón del Mar, December 2026):** boat tour to see the bioluminescent
+  plankton, organised by my hotel: 60,000 COP.
 
 ## Ecuador
 - **Own experience (Quitsato, August 2026):** guided visit of the solar clock on the
