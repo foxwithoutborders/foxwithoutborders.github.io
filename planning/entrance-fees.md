@@ -39,3 +39,13 @@ source before you go.
   didn't find anywhere online. The ticket office, with free parking, is at -9.20216,
   -78.37609; Google Maps had no pin for it and I saw no signposts. The gravel road from
   Capellanía was easy to ride.
+- **Own experience (Laguna Parón, September 2026):** 5 soles, paid at the gate.
+- **Own experience (Chavín de Huántar, September 2026):** 20 soles at the gate.
+- **Own experience (Vichama, near Végueta, September 2026):** 11 soles. A guide comes on top;
+  I shared one with Peruvian visitors and paid half.
+- **Own experience (Caral, September 2026):** the guide is extra here too; I shared one with
+  Peruvian visitors.
+- **Own experience (Lima, September 2026):** Museo Nacional de Arqueología, Antropología e
+  Historia del Perú: free, I believe because of construction work. Museo Larco: 50 soles.
+  Lugar de la Memoria (LUM): free; at the entrance you write your name and ID number in a
+  book.
