@@ -56,6 +56,9 @@ source before you go.
   around Cusco are covered only by the Boleto Turístico. I took the integral one: 130 soles,
   16 entries, valid for 10 days. At Pisac it isn't sold at the gate of the archaeological
   park but at the park's ticket office down in the town.
+- **Own experience (near Iquitos, November 2026):** CREA, the manatee rescue centre on the
+  road to Nauta: 20 soles. Allpahuayo-Mishana national reserve: 30 soles; a guide isn't
+  mandatory and is paid by tip (I gave 20 soles for two hours).
 
 ## Chile
 - **Own experience (Chuquicamata, October 2026):** the Codelco tour of the mine was free. I
