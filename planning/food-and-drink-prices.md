@@ -17,3 +17,6 @@ use them as a rough guide only.
   overpriced for a drink.
 - **Own experience (Villa de Leyva, 31 July 2026):** menú del día in a small restaurant
   (soup or fruit, then a main, here trout): 22,000 COP.
+
+## Peru
+- **Own experience (Cajamarca, September 2026):** vegetarian set menu in the centre: 9 soles.
