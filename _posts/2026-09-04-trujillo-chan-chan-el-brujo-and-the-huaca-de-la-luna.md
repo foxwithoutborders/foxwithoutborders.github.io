@@ -74,7 +74,7 @@ fortress was open, but I didn't have enough daylight left to reach it.
 
 The next morning I rode to Pañamarca. Google Maps had no pin for the ticket office and I
 saw no signposts on the way; the gravel road from the village of Capellanía was easy on the
-bike ([entrance fees]({{ '/planning/entrance-fees/' | relative_url }})).
+bike ([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees)).
 
 The staff told me that all the paintings had been covered over again. Walking through the
 ruins I honestly wasn't overwhelmed: I saw only walls, which don't tell much about this

@@ -82,7 +82,7 @@ remote.
 
 On the same day I stopped at Quitsato, a solar clock on the equator. The guided visit
 took about 30 minutes, and the explanations stayed superficial. Not good value
-([entrance fees]({{ '/planning/entrance-fees/' | relative_url }})).
+([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#ecuador-entrance-fees)).
 
 ## A Sunday in the city
 

@@ -24,7 +24,7 @@ lights and follow them.
 ## Laguna Parón
 
 The next day I rode up to Laguna Parón
-([entrance fees]({{ '/planning/entrance-fees/' | relative_url }})). From the viewpoint I
+([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees)). From the viewpoint I
 walked along the shore path, with a little scrambling now and then where old landslides
 cover it. I gave up at about -8.98493, -77.65714, where the path got so steep and narrow
 that I was afraid of falling down the slope. The walk was worth it, but to reach the end
@@ -77,7 +77,7 @@ next to it. It's a good base: the Vichama site is about ten minutes away on foot
 is around an hour's ride.
 
 Vichama was a little disappointing. A guide is extra; I shared one with some Peruvian
-tourists ([entrance fees]({{ '/planning/entrance-fees/' | relative_url }})). The guide
+tourists ([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees)). The guide
 explained interesting things, but in rather elaborate Spanish, so I missed many of the points. And
 the only part of the site really worth seeing was the one building with all the reliefs.
 
