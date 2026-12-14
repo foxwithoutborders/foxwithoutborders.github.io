@@ -16,6 +16,14 @@ would decide on the way back north whether and where I would go there.
 
 ![Sunrise over the port, seen from our flat]({{ '/assets/images/argentina/buenos-aires-port-sunrise.jpg' | relative_url }})
 
+## Fixing the USB socket
+
+Buenos Aires was also where the USB charging socket that the police had broken in Peru
+finally got fixed. A shop in Calama hadn't found the fault; Proton Motos, a motorcycle
+electrics specialist, found that the socket itself was damaged and replaced it with a new
+one with three ports, for 140,000 ARS. I was worried they wouldn't finish before I had to
+leave at the weekend, but they made it, and I could leave Buenos Aires in time.
+
 ## The Mataderos Sunday fair
 
 The Sunday fair in Mataderos was partly a local fair, but in the centre also quite
