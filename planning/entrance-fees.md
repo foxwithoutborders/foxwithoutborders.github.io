@@ -56,3 +56,15 @@ source before you go.
   around Cusco are covered only by the Boleto Turístico. I took the integral one: 130 soles,
   16 entries, valid for 10 days. At Pisac it isn't sold at the gate of the archaeological
   park but at the park's ticket office down in the town.
+
+## Chile
+- **Own experience (Chuquicamata, October 2026):** the Codelco tour of the mine was free. I
+  wrote to Codelco's visits office (visitas@codelco.cl). Their reply said visits run on
+  Mondays and Thursdays at 11:30, that only private individuals can book, directly with them
+  by email, and that you must confirm by email the day before to keep your place. Adding a
+  second person later was no problem. We met at the visits office at Av. Granaderos 4025 in
+  Calama; there seemed to be parking next to it, but we left the bikes at our lodging and
+  took an Uber. They asked for our passports; we wore long sleeves and closed shoes anyway.
+  The tour went to the open pit, not the underground part.
+- **Own experience (San Pedro de Atacama, October 2026):** stargazing tour with SPACE:
+  90,000 CLP for two people.
