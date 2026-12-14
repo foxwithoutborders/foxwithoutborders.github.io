@@ -17,10 +17,10 @@ The ruins themselves were not exciting.
 ## A service in Calama
 
 I had changed my route on the way south, so I reached Calama at about 18,000 km instead of
-the 15,000 I had planned. On 8 October Pro Motos Castillo serviced the motorcycle. I had
-asked for the 15,000 km service together with the items due at 18,000 km, so that I
-wouldn't need to look for a mechanic in Patagonia while travelling with my friend. They
-did the service as required, although, as with every service, I can't see everything
+the 15,000 I had planned. On 8 October Pro Motos Castillo serviced the motorcycle. They did
+the 15,000 and 18,000 km services, and as a precaution the 21,000 km service as well, so
+that I wouldn't need to look for a mechanic in Patagonia while travelling with my friend. They
+did the work as required, although, as with every service, I can't see everything
 they really do. Their mechanic was also the only one on the whole trip willing to try to
 straighten my bent crash bar; he bent it back by hand.
 
