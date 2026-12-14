@@ -17,8 +17,14 @@ servicing and repair pages.
 ## Colombia
 
 ### Beds {#colombia-beds}
-- **Own experience (Colombia, July 2026):** a room cost me about 18 to 30 USD a night,
-  which was most of my daily spending.
+- **Own experience (July–August 2026):** rooms for me alone that I booked on Booking.com,
+  in hostels and small hotels: 38,000 to 60,000 COP a night (Medellín, Bucaramanga,
+  Sogamoso, Tierradentro, San Agustín, Pasto).
+- **Own experience (August 2026):** on Airbnb, for me alone: a small apartment in Bogotá,
+  258,185 COP for three nights; a cottage on a finca near Ulloa, about 19 USD a night for
+  a week.
+- **Own experience (Medellín, December 2026):** a private room on Airbnb for me alone, for
+  17 nights: about 16 USD a night.
 
 ### Food and drink {#colombia-food}
 - **Own experience (Berlín, Santander, 20 July 2026):** menú del día in a small local
@@ -45,6 +51,10 @@ servicing and repair pages.
 
 ## Ecuador
 
+### Beds {#ecuador-beds}
+- **Own experience (August 2026):** a hotel room for me alone in Quito: about 14 USD a
+  night; a small guesthouse in El Tambo, near Ingapirca: about 10 USD a night.
+
 ### Entrance fees and tours {#ecuador-entrance-fees}
 - **Own experience (Quitsato, August 2026):** guided visit of the solar clock on the
   equator, about 30 minutes: 5 USD. Not good value for me.
@@ -60,6 +70,11 @@ servicing and repair pages.
   soles, with the bike in a locked lot right next to it.
 - **Own experience (PE-30A, Peru, September 2026):** a private campsite in a small village
   between Nazca and the Cusco region: 10 soles a night.
+- **Own experience (August–November 2026):** rooms for me alone that I booked on
+  Booking.com, in hostels and small hotels, priced in US dollars: 9 to 13 USD a night
+  (Chachapoyas, Cajamarca, Huanchaco, Caraz, Nazca, Pisac, Iquitos).
+- **Own experience (Lima, September 2026):** a private room on Airbnb for a week, for me
+  alone: about 20 USD a night.
 - **Own experience (Yurimaguas, November 2026):** a double room for me alone in a
   guesthouse: 50 to 60 soles a night.
 - **Own experience (Suyo, November 2026):** two single rooms for one night, for another
@@ -124,6 +139,9 @@ servicing and repair pages.
 ### Beds {#chile-beds}
 - **Own experience (Arica, October 2026):** a double room for me alone: 29,453 CLP a
   night.
+- **Own experience (October 2026):** rooms for two people, booked on Booking.com:
+  54,567 CLP for one night in Canela Baja, about 29,750 CLP a night in Calama and
+  41,400 CLP a night in San Pedro de Atacama.
 - **Own experience (Santiago, 11–14 November 2026):** a single room in a bed and breakfast
   in Ñuñoa, with parking inside: 86,742 CLP for three nights. They didn't charge the 19%
   VAT, as I'm a foreign tourist.
@@ -149,6 +167,17 @@ servicing and repair pages.
   12,615 CLP for a withdrawal of 500,000 CLP.
 
 ## Argentina
+
+### Beds {#argentina-beds}
+- **Own experience (October 2026):** rooms, cabins and apartments for two people that we
+  booked on Booking.com were priced in US dollars: 35 to 49 USD a night (Cachi, Santa
+  María, Chilecito, La Falda, San Pedro, Bahía Blanca, Puerto Madryn).
+- **Own experience (Villa María, October 2026):** a room for two, paid to the owner directly:
+  65,000 ARS for one night.
+- **Own experience (Buenos Aires, October 2026):** a studio for two people on Airbnb for
+  eight nights: about 66 USD a night.
+- **Own experience (Ushuaia, October–November 2026):** an apartment on Airbnb for me alone
+  for five nights: about 27 USD a night.
 
 ### Food and drink {#argentina-food}
 - **Own experience (Buenos Aires, October 2026):** a meal for two at a noodle bar:
