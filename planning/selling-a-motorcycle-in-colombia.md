@@ -31,8 +31,10 @@ foreigner without a Colombian bank account. This is not legal advice. For the pu
   offered 10.0 million from the photos.
 - **Own experience (Medellín, December 2026):** I sold to Compraventa La 75, a dealer with
   good reviews on Google Maps. They had offered 11.3 million; on the day they inspected the
-  bike, found more scratches and an oil leak I didn't know about, and lowered the price to
-  11.1 million COP, exactly half of what I had paid in July.
+  bike and lowered the price to 11.1 million COP, exactly half of what I had paid in July.
+  I had disclosed all the scratches beforehand; the only new finding was an oil leak I
+  hadn't seen. They told me the scratches were actually the biggest issue for them when
+  reselling a bike.
 - **Own experience (2026):** I didn't try a private sale. With limited time before my
   departure, no Colombian bank account, and the risk of dishonest buyers, I preferred a
   dealer, knowing the price would be considerably lower.

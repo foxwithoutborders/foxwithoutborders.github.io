@@ -158,8 +158,9 @@ In Medellín I sold the motorcycle, at 38,445 km. I sent several dealers a descr
 condition with photos, including all the damage from the trip. The offers were between 10.0
 and 11.3 million pesos. I sold it on 10 December to Compraventa La 75, a dealer with good
 reviews on Google Maps. They had offered 11.3 million, but on the day they lowered it by
-200,000 pesos because of more scratches and an oil leak I hadn't known about. In the end I
-got 11.1 million pesos in cash, exactly half of the 22.2 million I had paid in July. A few
+200,000 pesos. I had disclosed the scratches before, but they found an oil leak I hadn't
+seen, and they told me the scratches were actually the biggest issue for them when
+reselling a bike. In the end I got 11.1 million pesos in cash, exactly half of the 22.2 million I had paid in July. A few
 days later the transfer to the new owner was registered.
 
 I was slightly disappointed that they didn't offer better prices. But finding a private buyer
