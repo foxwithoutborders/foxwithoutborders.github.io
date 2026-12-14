@@ -14,9 +14,7 @@ felt like to be there.
 
 From July to December 2026 I rode a small motorcycle, a Suzuki V-Strom 250 SX bought new in
 Medellín, through Colombia, Ecuador, Peru and Chile down to Ushuaia in Argentina, and back
-north to Medellín, where I
-[sold it]({{ '/planning/selling-a-motorcycle-in-colombia/' | relative_url }}). Most of the
-way I rode alone; for most of October a friend rode with me.
+north to Medellín, where I sold it. Most of the way I rode alone; for most of October a friend rode with me.
 
 - **Stories:** the journey as it happened, listed below, newest first.
 - **[Countries]({{ '/countries/' | relative_url }}):** borders, insurance, tolls and roads,
