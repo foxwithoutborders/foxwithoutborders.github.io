@@ -33,6 +33,11 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   vehicle and the passengers. I paid by card. The crossing took about an hour in total
   ([the story]({{ '/2026/09/30/from-pisac-to-arica.html' | relative_url }})).
 
+## Leaving Chile to Peru (Santa Rosa)
+
+- **Border report (November 2026):** see the [Peru page]({{ '/countries/peru/' | relative_url }})
+  for the crossing northbound, where both countries' controls are in the Peruvian building.
+
 ## Leaving Chile (Paso de Jama)
 
 - **Border report (October 2026):** I had lost the paper the PDI (Chile's border police)
@@ -85,3 +90,8 @@ Each item says what kind of evidence it is. Rules change: check the source befor
 - **Own experience (November 2026):** as in Buenos Aires, I used Waze to avoid the toll roads
   into and out of Santiago ([the story]({{ '/2026/11/04/ushuaia-to-santiago.html' | relative_url }})).
 
+## Ruta 1 along the coast to Iquique
+
+- **Own experience (November 2026):** the coastal Ruta 1 north to Iquique was fully open for
+  motorcycles, and refuelling was easy with some planning
+  ([the story]({{ '/2026/11/12/santiago-to-yurimaguas.html' | relative_url }})).

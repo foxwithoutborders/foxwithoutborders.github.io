@@ -14,6 +14,20 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   happens, including the exit stamp for Ecuador, and Peru's customs take the motorcycle
   in. It took about 45 minutes in total and was fine.
 
+## Border: Santa Rosa (from Chile)
+
+- **Border report (November 2026):** the Chilean exit and the Peruvian entry are done in the
+  same building at Santa Rosa. At Chilean passport control I was told that I first had to fill
+  in again the vehicle and passenger form I had filled in on entering Chile, but the officer
+  would only say "Peru Police". It took me quite a while to find out that the form was given
+  out in another office in the same building, which wasn't signposted as "Peru Police".
+  Otherwise the border was smooth and could have been done in about 30 minutes
+  ([the story]({{ '/2026/11/12/santiago-to-yurimaguas.html' | relative_url }})).
+  The official form, the "Relación de Pasajeros", has boxes for each control at Santa Rosa,
+  one of them for the P.N.P. (Peru's national police), which probably explains the answer.
+  Source: [SUNAT – Relación de Pasajeros (PDF)](https://bienvenidoalperu.sunat.gob.pe/pdf/relacion-pasajeros.pdf).
+  Checked 2026-12-13.
+
 ## Insurance (SOAT)
 
 - **Official rule:** a foreign vehicle temporarily admitted as a tourist vehicle must
@@ -64,6 +78,20 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   ([the story]({{ '/2026/09/09/ancash-mountains-canon-del-pato-paron-punta-olimpica-chavin.html' | relative_url }})).
 - **Own experience (September 2026):** riding through the Punta Olímpica tunnel road
   (Carhuaz–Chacas) with only photo stops needed no Huascarán national park ticket.
+
+## Yurimaguas: leaving the motorcycle and the slow boat to Iquitos
+
+- **Own experience (November 2026):** the guesthouse where I stayed offered to keep the
+  motorcycle for 10 soles a night, with the luggage free. In the end I left the motorcycle
+  with a mechanic while I was in Iquitos ([the story]({{ '/2026/11/12/santiago-to-yurimaguas.html' | relative_url }})).
+- **Quote (November 2026):** the slow cargo boat from the La Boca landing to Iquitos cost
+  100 soles, including three meals a day, paid on board once the boat had left. Bring your
+  own hammock with ropes, and your own plate, cup and spoon.
+- **Own experience (November 2026):** announced departure times are unreliable; my boat left
+  about three hours later than the captain had said (see the story). You can sleep in your
+  hammock on board the night before.
+- **Own experience (November 2026):** at least once a day the boat stopped at a village long
+  enough to go to a small shop.
 
 ## Getting around in Lima
 
