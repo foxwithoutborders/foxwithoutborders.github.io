@@ -25,6 +25,8 @@ servicing and repair pages.
 - **Own experience (August 2026):** on Airbnb, for me alone: a small apartment in Bogotá,
   258,185 COP for three nights; a cottage on a finca near Ulloa, about 19 USD a night for
   a week.
+- **Own experience (Medellín, December 2026):** a private room on Airbnb for me alone, for
+  17 nights: about 16 USD a night.
 
 ### Food and drink {#colombia-food}
 - **Own experience (Berlín, Santander, 20 July 2026):** menú del día in a small local
@@ -172,6 +174,8 @@ servicing and repair pages.
 - **Own experience (October 2026):** rooms, cabins and apartments for two people that we
   booked on Booking.com were priced in US dollars: 35 to 49 USD a night (Cachi, Santa
   María, Chilecito, La Falda, San Pedro, Bahía Blanca, Puerto Madryn).
+- **Own experience (Villa María, October 2026):** a room for two, paid to the owner directly:
+  65,000 ARS for one night.
 - **Own experience (Buenos Aires, October 2026):** a studio for two people on Airbnb for
   eight nights: about 66 USD a night.
 - **Own experience (Ushuaia, October–November 2026):** an apartment on Airbnb for me alone
