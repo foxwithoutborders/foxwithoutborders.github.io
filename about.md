@@ -2,6 +2,7 @@
 layout: page
 title: About
 permalink: /about/
+description: "Who Yvan Fox is, how the notes on this site are written and checked, and how you may reuse the text under CC BY 4.0."
 ---
 
 **Yvan Fox** travels overland, slowly and on a budget, for nature, a little culture and the
