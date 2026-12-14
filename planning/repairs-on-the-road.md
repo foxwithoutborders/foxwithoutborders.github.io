@@ -33,7 +33,7 @@ repair instructions.
   broke the sprocket cover. A village mechanic freed it and fitted a spare clip link.
 - **Own experience (Bagua Grande, Peru, November 2026):** the new chain was sold with 120
   links and cut to 114, the length my owner's manual gives for this bike. The chain cost
-  87.55 soles.
+  87.55 soles, and the workshop that fitted it asked 20 soles.
 
 ## Water in the engine
 - **Own experience (northern Peru, November 2026):** locals told me a flooded stream across
