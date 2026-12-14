@@ -1,19 +1,47 @@
 ---
 layout: post
-title: "A week near Ulloa, and an earthquake"
+title: "Coffee region: over Toche, a week near Ulloa and an earthquake"
 date: 2026-08-10
-description: "A week of day rides from a finca near Ulloa, Colombia: the cemetery of Marsella, Roldanillo, Pijao and the Páramo de Chilí, and an earthquake, August 2026."
+description: "Over the Toche road into Colombia's coffee region: a forest camp, day rides from a finca near Ulloa to Marsella, Murillo and the Páramo de Chilí, and a 7.4 earthquake."
+redirect_from:
+  - /2026/08/04/over-toche-to-a-week-near-ulloa.html
+  - /2026/08/08/over-the-paramo-to-murillo.html
 ---
 
-For a week I stayed on a finca near Ulloa and rode out on day trips, without luggage. The
-ride over the páramo to Murillo on 8 August has
-[its own story](/2026/08/08/over-the-paramo-to-murillo.html). These are the others.
+## Over Toche
+
+On the evening after the service in Bogotá I noticed some fluid dripping from the bike. I
+wiped it away, but by the next morning it was back, so before leaving I went back to the
+mechanic. He told me it was lubricant he had used on the cables, draining off. The shop
+had a good reputation, so I believed him, and a few days later it was dry.
+
+On 4 August I left Bogotá for the coffee region. At Cajamarca (Tolima) I left the main road
+and took the road over Toche towards Salento. Several locals had told me it was open. On
+the way up I saw quite a lot of wax palms.
+
+![Wax palms above the valley]({{ '/assets/images/colombia/toche-wax-palms.jpg' | relative_url }})
+
+The road was easy on my adventure bike. I camped at about 3,080 m, under old forest trees
+just off the road. It was very quiet, apart from the wind in the old trees at night. The
+evening was mild; the early morning slightly fresh. There was no phone signal and no water.
+
+![The tent and motorcycle under the forest trees]({{ '/assets/images/colombia/toche-forest-camp.jpg' | relative_url }})
+
+## Salento, Filandia and Ulloa
+
+The next morning I rode on to Salento. I passed through quickly, as it was awfully
+touristy and overpriced. Filandia was the same, just a little less. Ulloa still looked
+quite touristy, but better than the two before.
+
+In Ulloa I had lunch while I waited to check in at the place where I would spend the
+next week: a finca near the town, my first real break from moving every day. From there I
+rode out on day trips, without luggage.
 
 ## Marsella
 
 On Thursday, 6 August, I rode to Marsella because it was the shorter ride. It started
-raining as I entered the town. The Casa de la Cultura was not really impressive as a
-museum, but nice, as it shares its spaces with some community institutions.
+raining as I entered the town. As a museum the Casa de la Cultura was not very
+impressive, but I liked that it shares its rooms with community organisations.
 
 Instead of the botanical garden I went to the cemetery, which is built into the slope in
 terraces.
@@ -33,19 +61,44 @@ into rivers.
 
 ![Niches with JEP and CTI markings]({{ '/assets/images/colombia/marsella-cemetery-niches.jpg' | relative_url }})
 
-![Coffee farms on the way back from Marsella]({{ '/assets/images/colombia/marsella-coffee-farm.jpg' | relative_url }})
-
 I stopped at a big supermarket in Pereira to stock up on things the village shops don't
 have. An employee helped me find Queso Paipa, the aged cheese I had been looking for. At
 the finca I made lulo juice, and the uchuvas were tasty.
 
 ## Roldanillo
 
-On Friday I rode to Roldanillo for the Museo Rayo, an art museum. It was kind of
-interesting, but I'm not sure it was worth the entrance and the long ride. The murals I
-found near the stadium were not very impressive either. Before riding back I tasted two
-red wines at the shop of a local winery and bought some. They were okay, but not
-impressive.
+On Friday I rode to Roldanillo for the Museo Rayo, an art museum. It was somewhat
+interesting, but I'm not sure it was worth the entrance fee and the long ride. The murals
+I found near the stadium didn't impress me either. Before riding back I tasted two red
+wines at the shop of a local winery and bought some: okay, but nothing special.
+
+## Over the páramo to Murillo
+
+I had hoped to find a free way up to the Valle de las Tumbas on the Nevado del Ruiz.
+There isn't one: the valley lies inside the Parque Nacional Natural Los Nevados, and the
+only way in is through the park's entrance at Brisas, where an entrance fee is charged
+([Parques Nacionales](https://old.parquesnacionales.gov.co/portal/wp-content/uploads/2016/09/Additional-information-for-visitors.pdf),
+[entrance fees](https://old.parquesnacionales.gov.co/portal/es/entrance-fees/), checked
+12 December 2026). So on Saturday, 8 August, I rode the public road past the park instead,
+over the páramo from the Manizales side down to Murillo in Tolima.
+
+![The páramo below the Nevado del Ruiz]({{ '/assets/images/colombia/nevados-paramo-wide.jpg' | relative_url }})
+
+![The road through a slope full of frailejones]({{ '/assets/images/colombia/nevados-road-frailejones.jpg' | relative_url }})
+
+It was a very scenic ride, probably the most scenic I had ridden so far in Colombia. The
+road climbed to about 4,100 m.
+
+Murillo's main square had plenty of food stalls, restaurants and cafés. People here drink
+aguapanela con queso: hot panela water with cheese in it. I ordered a chocolate caliente
+con queso and got a huge cup of chocolate, with cheese and bread on the side. The
+chocolate itself was very watery, not what I had expected.
+
+![Chocolate caliente with cheese and bread]({{ '/assets/images/colombia/murillo-chocolate-con-queso.jpg' | relative_url }})
+
+Clouds covered the peaks the whole morning, so I took the same way back and rode to Ulloa
+the same afternoon. I didn't stop in Santa Rosa de Cabal: I already had enough chorizo,
+and it probably tastes the same wherever you eat it.
 
 ## Pijao and the Páramo de Chilí
 
@@ -55,12 +108,11 @@ between Quindío and Tolima.
 
 ![The páramo near the Paso de la Vaca, with the motorcycle on the track]({{ '/assets/images/colombia/chili-paramo-panorama.jpg' | relative_url }})
 
-The last 10 km were rather an enduro trail. I had to climb most of it in first gear, and
-even so the engine died five times. About 20 km into the way back I crashed:
-the loose scree made the front wheel jump. The right mirror broke and now moves loosely
-on its axis. That section close to the páramo was probably one of the worst roads I have
-ridden in Latin America, but the ride was totally fun, even though it was far more
-technical than I expected.
+The last 10 km were more of an enduro trail. I had to climb most of it in first gear, and
+even so the engine died five times. About 20 km into the way back I crashed: the loose
+scree made the front wheel jump. The right mirror broke and from then on turned loosely on
+its mount. That stretch near the páramo was probably one of the worst roads I rode in
+Latin America, and far more technical than I expected, but great fun.
 
 That evening I cooked a trout soup.
 
@@ -75,37 +127,32 @@ I had planned to visit the Museo del Oro Quimbaya in Armenia that day, and I sti
 there. The museum was closed. So was every Suzuki shop I tried: I had hoped to get the
 broken right mirror replaced, but after the earthquake everything was shut.
 
-Around these days, on a hard trocha between Ulloa and Armenia, I rode too fast for the
+Around these days, on a rough trocha between Ulloa and Armenia, I rode too fast for the
 road. A bump made the bike jump, and I crashed into the mud slope beside the track. The
-windshield was bent backwards. For the way back I took the paved road that looked better,
-and it turned out to be worse, because of the landslides.
+windshield was bent backwards. For the way back I took the paved road, which looked
+better, and it turned out to be worse, because of the landslides.
 
 ![A landslide on the road back from Armenia]({{ '/assets/images/colombia/quake-landslide-traffic.jpg' | relative_url }})
 
-In Alcalá I saw the church broken, together with several other buildings.
+In Alcalá the church and several other buildings were damaged.
 
-![A damaged shopfront in Alcalá]({{ '/assets/images/colombia/alcala-cracked-shopfront.jpg' | relative_url }})
+![Inside the church in Alcalá: the roof is gone and the floor is covered in debris]({{ '/assets/images/colombia/alcala-church-inside.jpg' | relative_url }})
 
-![The church in Alcalá]({{ '/assets/images/colombia/alcala-church-front.jpg' | relative_url }})
-
-![Inside the church: the roof is gone and the floor is covered in debris]({{ '/assets/images/colombia/alcala-church-inside.jpg' | relative_url }})
-
-On my last evening at the finca the water stopped in the
-middle of my laundry, so I ran the machine on spin only and hung everything up.
+On my last evening at the finca the water stopped in the middle of my laundry, so I ran
+the machine on spin only and hung everything up.
 
 ## The dogs
 
-The dogs in the region seem to stroll from one finca to the next. They are very nice when
-they want some food. One came by and I gave him a raw egg. Apparently it was good enough:
-I never saw him again.
+The dogs in the region seem to wander from one finca to the next. They are very friendly
+when they want food. One came by and I gave him a raw egg. Apparently that was good
+enough: I never saw him again.
 
 ## Leaving on the Nevados road
 
 On Wednesday, 12 August, I left for the south. After the earthquake the only way out was
-the Nevados road again. With some stupid planning, there was also a cycling race on that
-road the same day. It was the only open road for private cars to enter and leave the
-region, so there was lots of traffic. Once the police finally opened the road for the
-cars, everything got worse: the cyclists and the cars of their support teams were having
-picnics on this narrow road, with lots of traffic coming from both sides. It was the worst
-traffic chaos I saw on the whole trip. Not in a city, as one would expect, but in a
-nature reserve.
+the Nevados road again, and on the same day, of all days, a cycling race was held on it.
+It was the only open road for private cars into and out of the region, so traffic was
+heavy. Once the police finally let the cars through, everything got worse: the cyclists
+and the cars of their support teams were having picnics on this narrow road, with traffic
+coming from both sides. It was the worst traffic chaos I saw on the whole trip, not in a
+city, as you would expect, but in a nature reserve.
