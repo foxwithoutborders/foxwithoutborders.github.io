@@ -42,8 +42,8 @@ Grande itself was not exciting.
 The day after, a stream was running across the road because of the floods. I wanted to check
 it first, but locals told me it was fine and I could pass, so I rode on. Close to the other
 shore the water suddenly got really deep. I should have stopped, but I went on, and shortly
-before the shore the water lifted the bike and I lost the ground under my feet. Some people
-helped me get the motorcycle ashore. They expected money, so I gave them 20 soles, and they
+before the shore the water lifted the motorcycle and its wheels lost contact with the
+ground instantly. Some people helped me get the motorcycle ashore. They expected money, so I gave them 20 soles, and they
 told me that was more than enough.
 
 While I waited for my things to dry, I noticed that the engine wouldn't start, and I thought
