@@ -7,7 +7,7 @@ description: "Start of a motorcycle trip through Latin America: buying a Suzuki 
 
 The journey started in Medellín, with a city to explore and a bike I didn't know yet.
 
-## Buying the bike
+## Choosing the bike
 
 My plan had been a Royal Enfield Himalayan 450 with tubeless wheels. It looked like the
 best match for the trip: fuel injection for the high Andes, and tubeless tyres that I could
@@ -21,9 +21,11 @@ be registered in his name
 
 So I looked for what I could buy straight away with fuel injection and factory tubeless
 tyres, and ended up with a Suzuki V-Strom 250 SX. At the Suzuki dealer in Envigado,
-E.V. Motos, someone on the staff, not the salesman who later sold me the bike, told me it
-had no USB socket and maybe only four gears. Both were wrong: it has a USB socket and six
-gears. On 4 July the dealer found a bike for me, and I signed.
+E.V. Motos, not everything the staff told me about the bike turned out to be true
+([buying a motorcycle in Colombia]({{ '/planning/buying-a-motorcycle-in-colombia/' | relative_url }})).
+On 4 July the dealer found a bike for me, and I signed.
+
+## Paying in cash
 
 Paying turned out to be harder than choosing. Every transfer I tried to the dealer's
 Colombian account failed, so I paid in cash, withdrawn bit by bit from ATMs with three
@@ -34,6 +36,8 @@ the bag: all there. Then I carried the cash on public transport to the dealer in
 Envigado. That is probably exactly what people in Medellín would avoid. But
 after my first days in the city I felt safer than I had expected from abroad. I paid on
 6 July.
+
+## The first ride
 
 On 9 July I collected the bike with its new plate. The first ride, back through Medellín's
 streets to my Airbnb, was stressful. I had no phone mount yet, so I struggled to find my
@@ -48,6 +52,8 @@ fixing it took a correction at the RUNT office on 10 July and a new card from th
 office in Sabaneta on 11 July. Annoying, because it was avoidable, but the staff in
 Sabaneta were very nice and helpful.
 
+## Looking back on the choice
+
 Looking back, giving up the Himalayan was not a bad swap. The Suzuki is lighter: about
 167 kg ready to ride
 ([suzukicycles.org, from Suzuki's brochure](https://www.suzukicycles.org/V-Strom/V-Strom-250SX.shtml)),
@@ -60,7 +66,7 @@ Patagonia. For part of the way through Chile and Argentina a friend rode with me
 Himalayan, and it struggled much less on those climbs and in the wind
 ([power at altitude and in wind]({{ '/planning/power-at-altitude-and-in-wind/' | relative_url }})).
 
-## Getting to know the city
+## Getting to know Medellín
 
 ![A colourful street-art wall in Comuna 13]({{ '/assets/images/colombia/medellin-comuna-13-mural.jpg' | relative_url }})
 
@@ -78,6 +84,8 @@ I had only just got my licence, in a place that is basically flat.
 
 ![Mirador El Cielo, looking over Medellín]({{ '/assets/images/colombia/medellin-mirador-el-cielo.jpg' | relative_url }})
 
+## Santa Fe de Antioquia
+
 On 11 July I took the bike out of the city for the first time, to Santa Fe de Antioquia,
 mainly to get used to it. On the way I stopped on the old suspension bridge over the Cauca.
 
@@ -88,6 +96,8 @@ I'd need to read up on Antioquia's independence to really understand it. I skipp
 filigree jewellery shops: they're there to sell.
 
 ![The fountain on the main square of Santa Fe de Antioquia]({{ '/assets/images/colombia/santa-fe-de-antioquia-fountain.jpg' | relative_url }})
+
+## The memory museum and La Romera
 
 On the Sunday I spent the afternoon at the Museo Casa de la Memoria, Medellín's memory
 museum. It also explains a lot about how the city grew, and it is

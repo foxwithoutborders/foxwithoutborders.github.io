@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Out of Medellín: a first wild camp, a first fall and the Páramo de Santurbán"
+title: "Out of Medellín: a first camp, a first fall and Santurbán"
 date: 2026-07-20
-description: "Leaving Medellín on a new motorcycle: a tent stuck at a closed pickup point, a camp at the Guatapé reservoir, a first fall near Zapatoca and a day ride up the Páramo de Santurbán."
+description: "Leaving Medellín on a new motorcycle: a tent stuck at a pickup point, a camp at the Guatapé reservoir, a first fall near Zapatoca and the Páramo de Santurbán."
 ---
 
 ## Fitting out the bike
