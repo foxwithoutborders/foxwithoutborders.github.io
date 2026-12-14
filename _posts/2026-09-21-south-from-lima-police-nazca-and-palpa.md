@@ -1,78 +1,94 @@
 ---
 layout: post
-title: "South from Lima: a police stop, Nazca and Palpa"
+title: "Lima to the Cusco region: Nazca, Palpa and the PE-30A"
 date: 2026-09-21
-description: "Lima to Nazca by motorcycle: a police stop, Cahuachi, the Museo Antonini, Chauchilla, Chichictara and the Palpa and Nazca geoglyphs, Sep 2026."
+description: "South from Lima by motorcycle: a police stop, Cahuachi, Chauchilla, the Palpa and Nazca geoglyphs, then vicuñas on the PE-30A high puna towards Cusco."
+redirect_from:
+  - /2026/09/24/pe-30a-puquio-izcahuaca-vicunas-on-the-puna.html
 ---
 
-## The police on the Panamericana Sur
+## A police stop on the Panamericana Sur
 
-I rode from Lima to Nazca in one day. South of Lima, the Panamericana has several 60 km/h
-stretches across the desert, while the highway otherwise allows 100 km/h for motorcycles,
-and the police put speed radars on them. I was caught speeding on one of them, as basically
-most people do in Peru, just not at this place, as the locals know the police are there.
+I rode from Lima to Nazca in one day. South of Lima the Panamericana crosses the desert
+with several 60 km/h stretches, and the police put speed radars on them. I was caught on
+one of them. Speeding is what most people in Peru do anyway; the locals just know where
+the police wait.
 
 I said I would pay the official fine at the Banco de la Nación. The officers didn't like
-that, and one of them broke the USB charging socket on my motorcycle. Then one of his
-colleagues offered to drop the fine, which was quite expensive, if I paid them roughly a
-third of it in cash.
-
-These were the only police I saw on the way, and the only ones who stopped me. But on
-iOverlander I found afterwards several entries from other travellers with similar
-experiences, on the highway from the exit of Lima south to roughly Ica.
+that, and one of them broke the USB charging socket on my bike. Then one of his colleagues
+offered to drop the fine, which was quite high, if I paid them roughly a third of it in
+cash. These were the only police I saw on the way, and the only ones who stopped me
+([Peru page]({{ '/countries/peru/' | relative_url }}#roads)).
 
 ## A tip from fellow travellers
 
-In Nazca I stayed in a hospedaje, where I met some Argentinians. They gave me the WhatsApp
-channel of Chile's Unidad de Pasos Fronterizos, which sends daily updates on which passes
-between Chile and Argentina are open or closed. That turned out to be really helpful
-later on the trip: there was heavy snowfall on some passes, and I had to change my
-original plan to cross by the Paso San Francisco and take the Paso de Jama instead.
+In Nazca I stayed in a hospedaje, where I met some Argentinians. They told me about a
+WhatsApp channel from Chile with daily news on which passes to Argentina are open. It
+turned out to be really useful later, when snow closed my planned crossing
+([Chile page]({{ '/countries/chile/' | relative_url }})).
 
 ## Cahuachi
 
-Cahuachi was nice, as it was well maintained, but it's basically only walls. Getting
-there was a nice ride on a desert gravel road.
+Getting to Cahuachi was a nice ride on a desert gravel road. The site is well kept, but it
+is basically only walls.
 
 ![The main pyramid at Cahuachi]({{ '/assets/images/peru/nazca-cahuachi.jpg' | relative_url }})
 
 ## Museo Antonini
 
-The Museo Antonini was also nice, although it didn't show me many new things, as it was
-mostly similar to what I had seen before. They gave me a folder with English translations
-of the Spanish panels, but I didn't read it all, as it was quite a lot.
-
-![An antara, a panpipe of cane tubes wrapped in coloured thread, at the Museo Antonini]({{ '/assets/images/peru/nazca-antonini-antara.jpg' | relative_url }})
+The Museo Antonini was nice too, although it showed me little that I hadn't seen before.
+They gave me a folder with English translations of the Spanish panels, but it was so much
+text that I didn't read it all.
 
 ![An Early Nasca double-spout bottle with faces, and a small plate with an animal head, at the Museo Antonini]({{ '/assets/images/peru/nazca-antonini-nasca-bottle.jpg' | relative_url }})
 
 ## Chauchilla
 
-The Chauchilla cemetery was rather a depressing visit, seeing how much looters destroyed.
+The Chauchilla cemetery was a rather depressing visit: you see how much the looters
+destroyed.
 
 ![Mummies and pottery in a tomb at Chauchilla]({{ '/assets/images/peru/nazca-chauchilla-tomb.jpg' | relative_url }})
 
 ## Petroglifos de Chichictara
 
-From the road, take the path that climbs to the right of the ravine, not the one going
-up the ravine itself. There's no signage, and with only that one unmarked path it is very
-difficult to tell which petroglyphs are really ancient and which were added later by
-people imitating them. For me it was a rather poor and disappointing experience and not
-worth the journey. The road there is decently paved but single-lane, and you have to honk
-regularly in the curves to avoid head-on collisions with oncoming traffic.
+The road to Chichictara is decently paved but single-lane, and I had to honk regularly in
+the curves so as not to meet oncoming traffic head-on. At the site, take the path that
+climbs to the right of the ravine, not the one up the ravine itself. There are no signs,
+and with only that one unmarked path it is very hard to tell which petroglyphs are really
+ancient and which were added later by imitators. For me it was a poor, disappointing visit
+and not worth the trip.
 
 ![A petroglyph at Chichictara]({{ '/assets/images/peru/palpa-chichictara-petroglyph.jpg' | relative_url }})
 
 ## The geoglyphs of Palpa and Nazca
 
-At Palpa, the Mirador de Llipata is free and looks onto geoglyphs on the hillsides.
+At Palpa, the Mirador de Llipata looks onto geoglyphs on the hillsides.
 
 ![Geoglyphs on a hillside seen from the Mirador de Llipata]({{ '/assets/images/peru/palpa-llipata-geoglyphs.jpg' | relative_url }})
 
-Most geoglyphs can actually be seen for free. Near Nazca I nevertheless went up the paid
-Mirador de las Líneas tower, for roughly 6 soles, but was rather disappointed, as it didn't
-give a particularly better view.
-
-![Geoglyphs on a hillside between Palpa and Nazca, seen for free]({{ '/assets/images/peru/nazca-geoglyphs-hillside.jpg' | relative_url }})
+Most geoglyphs can be seen for free. Near Nazca I still went up the paid Mirador de las
+Líneas tower, and was rather disappointed: the view wasn't much better
+([entrance fees]({{ '/planning/entrance-fees/' | relative_url }})).
 
 ![Geoglyphs on a hill near Nazca, seen for free at sunset]({{ '/assets/images/peru/nazca-free-viewpoint-geoglyphs.jpg' | relative_url }})
+
+## Up the PE-30A
+
+From Nazca I took the PE-30A up into the mountains, heading for the Cusco region. The Pampa
+Galeras reserve had nothing to see from the road; the animals are spread along the whole
+corridor, not just in the reserve.
+
+The stretch between Puquio and Izcahuaca was a real surprise, and one of the most scenic
+rides of my whole trip through Latin America: high-altitude nature, with plenty of vicuñas
+and llamas, and sheep too. The road was very good, with only a few potholes, but plan your
+fuel ([Peru page]({{ '/countries/peru/' | relative_url }}#fuel)). I would recommend it to any
+rider travelling through Peru.
+
+![A vicuña beside the road]({{ '/assets/images/peru/pe30a-vicuna.jpg' | relative_url }})
+
+![Vicuñas at a pond, with snowy peaks behind]({{ '/assets/images/peru/pe30a-vicunas-pond-peaks.jpg' | relative_url }})
+
+![Alpacas crossing the road in a village]({{ '/assets/images/peru/pe30a-alpacas-village.jpg' | relative_url }})
+
+That night I stayed at a private campsite in a small village, and the next morning I rode
+on to the Cusco region, where I would spend a few days.

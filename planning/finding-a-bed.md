@@ -12,6 +12,8 @@ This is my experience, not a rulebook.
   which was most of my daily spending.
 - **Own experience (Végueta, Peru, September 2026):** a small room in a guesthouse for 40
   soles, with the bike in a locked lot right next to it.
+- **Own experience (PE-30A, Peru, September 2026):** a private campsite in a small village
+  between Nazca and the Cusco region: 10 soles a night.
 
 ## A base for a week
 - **Own experience (Colombia, August 2026):** for a week's break I searched Airbnb with
