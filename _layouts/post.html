@@ -1,0 +1,41 @@
+---
+layout: default
+---
+{%- comment -%} Copy of minima 2.5.1 _layouts/post.html with previous/next links added. {%- endcomment -%}
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+
+  <header class="post-header">
+    <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
+    <p class="post-meta">
+      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
+        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+        {{ page.date | date: date_format }}
+      </time>
+      {%- if page.author -%}
+        • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ page.author }}</span></span>
+      {%- endif -%}</p>
+  </header>
+
+  <div class="post-content e-content" itemprop="articleBody">
+    {{ content }}
+  </div>
+
+  <nav class="post-nav" aria-label="Stories in order">
+    <hr>
+    <p>
+      {%- if page.previous %}
+      ← Previous: <a href="{{ page.previous.url | relative_url }}">{{ page.previous.title | escape }}</a><br>
+      {%- endif %}
+      {%- if page.next %}
+      Next: <a href="{{ page.next.url | relative_url }}">{{ page.next.title | escape }}</a> →<br>
+      {%- endif %}
+      <a href="{{ '/route/' | relative_url }}">The whole route and all stories in order</a>
+    </p>
+  </nav>
+
+  {%- if site.disqus.shortname -%}
+    {%- include disqus_comments.html -%}
+  {%- endif -%}
+
+  <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
+</article>
