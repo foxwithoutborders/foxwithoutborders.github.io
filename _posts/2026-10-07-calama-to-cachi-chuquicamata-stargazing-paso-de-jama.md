@@ -63,6 +63,10 @@ Latin America. I could see flamingos at this altitude, vicuñas again and all th
 But it was very cold. For the road, the border crossing and how I got the insurance for
 Argentina, see the [Argentina page]({{ '/countries/argentina/' | relative_url }}).
 
+On the long climbs at this altitude my motorcycle lacked power. My friend, on a bigger
+motorcycle, struggled much less
+([more on power]({{ '/planning/power-at-altitude-and-in-wind/' | relative_url }})).
+
 ![Vicuñas beside the road to Paso de Jama]({{ '/assets/images/chile/jama-vicunas.jpg' | relative_url }})
 
 ![A volcano above the altiplano]({{ '/assets/images/chile/jama-volcano-vicunas.jpg' | relative_url }})

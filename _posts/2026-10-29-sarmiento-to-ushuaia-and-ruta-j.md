@@ -66,6 +66,16 @@ in terms of museums, so it was either this one or none for me.
 
 ![A corridor of the old prison]({{ '/assets/images/argentina/presidio-corridor.jpg' | relative_url }})
 
+## A service in Ushuaia
+
+At about 24,500 km the motorcycle had its 24,000 and 27,000 km services together at
+Ushuaia Motos. The chain was getting rusty, which was normal for the distance I had ridden
+with it, so the mechanic replaced it; the new one had a clip link. After I picked the bike
+up, the engine stalled at idle, so I had to bring it back, and they fitted a new spark plug,
+which fixed it. That was pretty annoying: even though Ushuaia is a small town, I struggled
+to get from the mechanic to my Airbnb and back again. The clip link of the new chain would
+fail later on the way north.
+
 ## Laguna Turquesa
 
 The walk up to Laguna Turquesa was nice and short, with some nice views, and certainly not
