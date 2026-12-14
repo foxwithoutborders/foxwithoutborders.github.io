@@ -98,6 +98,8 @@ anymore after so much time in the pampa, in Patagonia and on the Chilean and Per
 wore all my clothes in a sleeping bag that is apparently comfortable down to 0°C, and finally I
 covered my feet with my synthetic down jacket, so I could at least sleep a little.
 
+That night was also when the left mirror of my motorcycle broke, likely because of the cold.
+
 ![Frost on my tent in the morning]({{ '/assets/images/peru/frozen-camp-in-the-puna.jpg' | relative_url }})
 
 ## Down to the Amazon

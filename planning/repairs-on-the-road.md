@@ -25,3 +25,23 @@ repair instructions.
 - **Own experience (Calama, Chile, October 2026):** the only mechanic who was willing to try
   straightening it was in Calama. He bent it with his own strength, so it didn't get back
   to its original shape.
+
+## The chain's clip link
+- **Own experience (northern Peru, November 2026):** the chain fitted in Ushuaia was joined
+  with a clip link. Some 9,000 km later the clip link, much more rusted than the rest of the
+  chain, came off. The chain jammed between the front sprocket and the engine and partly
+  broke the sprocket cover. A village mechanic freed it and fitted a spare clip link.
+- **Own experience (Bagua Grande, Peru, November 2026):** the new chain was sold with 120
+  links and cut to 114, the length my owner's manual gives for this bike.
+
+## Water in the engine
+- **Own experience (northern Peru, November 2026):** locals told me a flooded stream across
+  the road was fine to cross. Close to the far shore it suddenly got deep, the water lifted
+  the bike, and it went under. I should have stopped.
+- **Own experience (2026):** afterwards the engine wouldn't start. Helpers lifted the bike to
+  a 90° angle to get the water out of the air filter box, and it started again.
+- **Own experience (2026):** water had got into the engine oil, which looked milky in the
+  sight glass. With a mechanic I drained it, ran the engine for about 10 minutes on cheap
+  oil, drained again and refilled with proper motorcycle oil. The oil filter was only
+  cleaned with petrol. The glass was clear the next day, and the bike ran fine for the rest
+  of the trip.
