@@ -65,9 +65,9 @@ useful and what wasn't.
 - **Own experience (2026):** the small tool kit that came with the bike, under the seat
   (which I kept forgetting I had:
   [Servicing the bike in Colombia]({{ '/planning/servicing-the-bike-in-colombia/' | relative_url }}#know-your-tool-kit)),
-  and a few extra tools bought in Medellín, kept in the small space under the rear seat.
-  Also a puncture kit and a mini pump
-  ([Buying gear]({{ '/planning/buying-gear/' | relative_url }}#puncture-kit)).
+  and a puncture kit and mini pump bought in Medellín
+  ([Buying gear]({{ '/planning/buying-gear/' | relative_url }}#puncture-kit)), kept in the
+  small space under the rear seat.
 - **Own experience (2026):** I carried no spare parts except the two oil filters I bought
   in Calama ([Servicing the bike in Chile]({{ '/planning/servicing-the-bike-in-chile/' | relative_url }}#carry-spare-oil-filters)).
 - **Own experience (2026):** I only bought chain lubricant in Ushuaia. Once I had stopped
@@ -77,11 +77,25 @@ useful and what wasn't.
 - **Own experience (2026):** cheap duct tape, bought on the way, for small fixes such as a
   loose mirror.
 
+## Charging
+
+- **Own experience (2026):** spare USB cables and a small power bank. I charged the phones
+  from wall sockets, the bike's USB socket or the power bank. The phone with my offline maps,
+  a Fairphone, had to stay plugged into the bike's USB socket while riding, or the battery
+  didn't last long.
+
 ## Small things worth bringing
 
 - **Own experience (2026):** a small tripod. It was very useful for long-exposure photos of
   the night sky.
 - **Own experience (2026):** an e-reader. I wouldn't have wanted to travel without it.
+- **Own experience (2026):** a small rechargeable headlamp, mostly for light inside the tent.
+  Worn outside at night, in many places it drew swarms of flying insects.
+- **Own experience (2026):** a small bicycle lock, to lock the duffel to the bike when riding
+  through cities, or to leave my helmet with the bike.
+- **Own experience (2026):** no first-aid kit and no water bottle. I bought medicine locally
+  when I needed it, which was fairly cheap and mostly without a prescription, and bottled
+  water from shops along the road.
 
 ## What I didn't use
 
@@ -93,6 +107,10 @@ useful and what wasn't.
 - **Own experience (2026):** beach shoes. I threw them away early on to make space in the
   duffel, and I didn't miss them later.
 - **Own experience (2026):** elastic exercise bands. Never used.
+- **Own experience (2026):** a reflective vest, bought in Medellín. I never wore it: apart
+  from about five riders in Colombia in the evening, I saw no motorcyclist wearing one.
+- **Own experience (2026):** a fuel can, bought when leaving San Pedro de Atacama. I soon got
+  rid of it ([Fuel range]({{ '/planning/fuel-range/' | relative_url }}#do-you-need-a-fuel-can)).
 
 ## Next time
 
