@@ -51,8 +51,8 @@ Prices are what I was quoted or paid at the time.
   insertion tool, plugs and cement) and a bicycle mini pump with a Schrader valve fitting.
 
 ## Having things delivered
-- **Own experience (Medellín, July 2026):** I ordered my tent online, for 1,099,999 COP
-  paid by card. The courier,
+- **Own experience (Medellín, July 2026):** I ordered my tent online, for 1,099,999 COP.
+  The courier,
   Coordinadora, delivered it to one of its small pickup points in a shop, which stayed
   closed all afternoon. Coordinadora's head office gave me the parcel against my passport, and the staff there advised having
   parcels sent to the head office rather than to a small pickup point.

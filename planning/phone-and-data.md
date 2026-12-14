@@ -30,9 +30,9 @@ not a rulebook.
   fixed it at once. After a border, check the access point first.
 
 ## What data cost
-- **Own experience (July–November 2026):** Airalo eSIM data for Latin America cost me
-  16 USD the first time (July) and then 22 USD each time I topped up (August, September and
-  twice in November). In late September I also bought a Nomad eSIM for 29 USD.
+- **Own experience (2026):** I used rather little mobile data: when I needed more, I used
+  the wifi where I stayed. So the 5 GB for 30 days offers were enough for me. An Airalo
+  eSIM for Latin America cost 16 to 22 USD a time; a Nomad eSIM 29 USD.
 
 ## Download before remote places
 - **Own experience (Tierradentro, August 2026):** at San Andrés de Pisimbalá there was
