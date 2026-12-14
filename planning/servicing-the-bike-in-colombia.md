@@ -16,8 +16,8 @@ warranty booklet.
 - **Own experience (2026):** the warranty booklet sets a service every 3,000 km, starting
   with one at 1,000 km, and each is stamped on a coupon. At the 1,000 km service the labour
   was free and I paid 140,700 COP for oil and filter (Bucaramanga, July 2026). At the
-  3,000 km service I paid the same for oil and filter plus 45,000 COP for labour (Bogotá,
-  August 2026).
+  3,000 km service I paid the same for oil and filter plus 45,000 COP for labour (Raging
+  Moto, Suzuki Calle 72, Bogotá, August 2026).
 
 ## Finding a shop that can do it
 - **Own experience (2026):** not every shop with a Suzuki sign can do and stamp a coupon
