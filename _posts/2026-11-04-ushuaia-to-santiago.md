@@ -48,7 +48,8 @@ it was), and the guide was very informative.
 The road up to Paso Roballos and down again was all gravel. On the way up, my rear wheel
 skidded twice. I reduced my speed after the first time, but it happened again, the bike
 started bouncing badly from left to right, and I finally lost control and had quite a crash.
-Fortunately, my riding clothes protected me from heavy injuries.
+Fortunately, my riding clothes protected me from heavy injuries, and apart from a couple of
+new scratches the motorcycle wasn't really damaged.
 
 ![The gravel road towards Paso Roballos]({{ '/assets/images/argentina/road-to-paso-roballos.jpg' | relative_url }})
 

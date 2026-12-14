@@ -39,3 +39,13 @@ Colombia see [servicing the bike in Colombia]({{ '/planning/servicing-the-bike-i
   old at the 12,000 km service, so I had everything else done but left the oil and oil
   filter. The next oil change then came at about 14,000 km, and over the following
   services I needed one oil change less.
+
+## Leaving the bike with a mechanic
+- **Own experience (Yurimaguas, November 2026):** I left the motorcycle with Moto Repuestos NR
+  for a week while I was in Iquitos and asked for a service. The mechanic changed the oil
+  (Motul 7100) and topped up the rear brake fluid. He didn't replace the oil filter, saying
+  he had none in stock, and only admitted it when I found it missing on the bill. He didn't
+  replace the broken mirror, and he didn't check the chain, although I had asked him to
+  because of a rattle; I believe this was one of the reasons the chain broke shortly
+  afterwards. He asked 150 soles for labour instead of the 120 we had agreed, saying the
+  difference was a shine spray; I paid 130.
