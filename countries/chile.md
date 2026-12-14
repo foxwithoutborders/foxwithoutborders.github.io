@@ -33,6 +33,13 @@ Each item says what kind of evidence it is. Rules change: check the source befor
   vehicle and the passengers. I paid by card. The crossing took about an hour in total
   ([the story]({{ '/2026/09/30/from-pisac-to-arica.html' | relative_url }})).
 
+## Roadworks on Ruta 5 south of Arica
+
+- **Own experience (October 2026):** roadworks on Ruta 5 south of Arica made me wait for
+  hours: traffic was only let through at 17:00. When I came back north later I had to wait
+  for hours there again
+  ([the story]({{ '/2026/10/02/northern-chile-azapa-chacabuco-desierto-florido.html' | relative_url }})).
+
 ## Leaving Chile to Peru (Santa Rosa)
 
 - **Border report (November 2026):** see the [Peru page]({{ '/countries/peru/' | relative_url }})
