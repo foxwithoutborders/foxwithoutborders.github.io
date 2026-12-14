@@ -18,6 +18,9 @@ warranty booklet.
   was free and I paid 140,700 COP for oil and filter (Bucaramanga, July 2026). At the
   3,000 km service I paid the same for oil and filter plus 45,000 COP for labour (Raging
   Moto, Suzuki Calle 72, Bogotá, August 2026).
+- **Unverified:** as I understood it, the warranty only covered the bike in Colombia, so it
+  ended once I left the country. In my view it mattered mostly for resale: a bike still
+  under warranty and always serviced in Colombia would have sold better.
 
 ## Finding a shop that can do it
 - **Own experience (2026):** not every shop with a Suzuki sign can do and stamp a coupon
@@ -40,7 +43,7 @@ warranty booklet.
   service. It was the only one on the whole trip that did.
 
 ## Small repairs without an appointment
-- **Own experience (Neiva, August 2026):** a Suzuki dealer replaced both mirrors as a walk-in,
+- **Own experience (Neiva, August 2026):** the Suzuki dealer Moto Sport replaced both mirrors as a walk-in,
   in about 15 minutes, for about 28,100 COP each. It worked because they had the genuine
   parts in stock and a free moment; a part that has to be ordered can take days.
 - **Own experience (Armenia, August 2026):** on the day of the earthquake of 10 August every
