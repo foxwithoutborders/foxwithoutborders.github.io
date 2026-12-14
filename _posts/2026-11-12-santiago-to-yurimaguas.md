@@ -18,6 +18,19 @@ is trying to forget the crimes committed by the regime, while still seeing the o
 anticommunist arguments as a justification for the military coup. I find that strange, as it
 is totally antidemocratic: Allende could simply have lost the next elections, without any coup.
 
+## Tyres and a service in Santiago
+
+The motorcycle needed new tyres, the front one above all. The tyre hunt was exhausting: I
+didn't imagine that in such a big city, with so many shops, it could be so difficult to find
+a suitable tyre. In the end I bought the front and the rear in different shops.
+
+For the 30,000 km service I went for the first time to a rather small shop, and it turned
+out to be possibly a good choice: the whole staff were Colombian, like the motorcycle. The
+mechanic sent me videos of the work on WhatsApp, as is common practice. It took a day
+longer than planned, but he would likely have kept working into the night if I hadn't told
+him I would come back the following day. He also refitted the bent crash bar, which had
+started to rattle against the oil cooler, and the rattle stopped.
+
 ## North along the coast in three days
 
 I had already seen this part of Chile on the way south, so my plan was to ride to the Peruvian

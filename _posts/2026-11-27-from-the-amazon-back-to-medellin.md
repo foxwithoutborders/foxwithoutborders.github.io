@@ -5,9 +5,19 @@ date: 2026-11-27
 description: "Floods and beetles in northern Peru, Ecuador's election border closure, a 28-hour ride to the Caribbean, swimming in glowing plankton, and the loop closed in Medellín."
 ---
 
+## Picking up the motorcycle
+
+Back in Yurimaguas I picked up the motorcycle from the mechanic. He had had basically a week,
+but he hadn't really done the job as I had asked. He changed the oil but not the oil filter,
+saying he didn't have one in stock, and only admitted it when I found it missing on the bill.
+He hadn't replaced the broken mirror. He hadn't checked the chain, although I had asked him
+to because of a rattle; I believe this would later be one of the reasons the chain broke.
+And he tried to charge me 150 soles instead of the 120 we had agreed, saying the difference
+was for a shine spray on the bike; I paid 130. I felt quite disappointed.
+
 ## Insects for lunch
 
-Back in Yurimaguas I picked up the motorcycle and headed north. At a random food stall next to
+Then I headed north. At a random food stall next to
 the road I ordered palm-weevil larvae and toasted ants, with some mashed plantain. I ate them
 whole, but they didn't have a lot of taste.
 
