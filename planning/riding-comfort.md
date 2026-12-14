@@ -2,7 +2,7 @@
 layout: page
 title: Riding comfort
 permalink: /planning/riding-comfort/
-description: "What helped my back and neck on long motorcycle days in 2026: resting the backpack on the luggage, riding unloaded from a base, and posture."
+description: "What helped my back and neck on long motorcycle days in 2026: resting the small bag on the duffel, riding unloaded from a base, and posture."
 group: "Riding"
 ---
 
@@ -12,7 +12,7 @@ advice.
 ## Take the backpack's weight off your back
 - **Own experience (Colombia, 2026):** after long days with luggage my back hurt badly,
   even with a break about every 90 minutes. What helped a lot: I strapped my big duffel bag
-  to the rack with Rok straps and let my small backpack rest on the duffel bag instead of
+  to the rack with Rok straps and let my small dry-bag backpack rest on the duffel bag instead of
   hanging from my shoulders. That took most of the weight off my back.
 - **Own experience (2026):** riding a day without luggage, from a base where I could leave
   it, made a big difference.
