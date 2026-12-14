@@ -2,7 +2,7 @@
 layout: page
 title: What things cost
 permalink: /planning/what-things-cost/
-description: "Prices I paid on a 2026 motorcycle trip through Colombia, Ecuador, Peru, Chile and Argentina: beds, meals and entrance fees by country, with date."
+description: "Prices I paid on a 2026 motorcycle trip through Colombia, Ecuador, Peru, Chile and Argentina: beds, meals, entrance fees and cash machine fees, by country."
 redirect_from:
   - /planning/food-and-drink-prices/
   - /planning/entrance-fees/
@@ -37,11 +37,20 @@ servicing and repair pages.
 - **Own experience (Rincón del Mar, December 2026):** boat tour to see the bioluminescent
   plankton, organised by my hotel: 60,000 COP.
 
+### Cash machines {#colombia-cash}
+- **Own experience (2026):** a cash machine fee of 52,522 COP for a withdrawal of
+  1,800,000 COP, and 65,980 COP for 2,000,000 COP. See also
+  [paying for a vehicle in cash]({{ '/planning/paying-for-a-vehicle-in-cash/' | relative_url }}).
+
 ## Ecuador
 
 ### Entrance fees and tours {#ecuador-entrance-fees}
 - **Own experience (Quitsato, August 2026):** guided visit of the solar clock on the
   equator, about 30 minutes: 5 USD. Not good value for me.
+
+### Cash machines {#ecuador-cash}
+- **Own experience (Quito, August 2026):** a cash machine fee of 7.41 USD for a withdrawal
+  of 100 USD.
 
 ## Peru
 
@@ -50,9 +59,17 @@ servicing and repair pages.
   soles, with the bike in a locked lot right next to it.
 - **Own experience (PE-30A, Peru, September 2026):** a private campsite in a small village
   between Nazca and the Cusco region: 10 soles a night.
+- **Own experience (Yurimaguas, November 2026):** a double room for me alone in a
+  guesthouse: 50 to 60 soles a night.
+- **Own experience (Suyo, November 2026):** two single rooms for one night, for another
+  traveller and me: 157.50 soles together.
 
 ### Food and drink {#peru-food}
 - **Own experience (Cajamarca, September 2026):** vegetarian set menu in the centre: 9 soles.
+- **Own experience (Iquitos, November 2026):** two pisco sours in a restaurant:
+  41.80 soles.
+- **Own experience (Suyo, November 2026):** a meal for two in a rather expensive seafood
+  restaurant: 107.12 soles.
 
 ### Entrance fees and tours {#peru-entrance-fees}
 - **Own experience (Museo Leymebamba, August 2026):** 30 soles, the same for Peruvians and
@@ -96,7 +113,23 @@ servicing and repair pages.
   road to Nauta: 20 soles. Allpahuayo-Mishana national reserve: 30 soles; a guide isn't
   mandatory and is paid by tip (I gave 20 soles for two hours).
 
+### Cash machines {#peru-cash}
+- **Own experience (August–December 2026):** most cash machines I used charged 10.76 soles
+  for a withdrawal of 400 soles, among them at the Aguas Verdes border, in Lima and in
+  Calca. Some charged nothing: in Cajamarca, Trujillo, Yurimaguas and Máncora.
+
 ## Chile
+
+### Beds {#chile-beds}
+- **Own experience (Arica, October 2026):** a double room for me alone: 29,453 CLP a
+  night.
+- **Own experience (Santiago, 11–14 November 2026):** a single room in a bed and breakfast
+  in Ñuñoa, with parking inside: 86,742 CLP for three nights. They didn't charge the 19%
+  VAT, as I'm a foreign tourist.
+
+### Food and drink {#chile-food}
+- **Own experience (San Pedro de Atacama, October 2026):** a meal for two in a
+  restaurant: 54,923 CLP.
 
 ### Entrance fees and tours {#chile-entrance-fees}
 - **Own experience (Chuquicamata, October 2026):** the Codelco tour of the mine was free. I
@@ -109,3 +142,22 @@ servicing and repair pages.
   The tour went to the open pit, not the underground part.
 - **Own experience (San Pedro de Atacama, October 2026):** stargazing tour with SPACE:
   90,000 CLP for two people.
+
+### Cash machines {#chile-cash}
+- **Own experience (Arica, October 2026):** a Banco del Estado cash machine charged
+  12,615 CLP for a withdrawal of 500,000 CLP.
+
+## Argentina
+
+### Food and drink {#argentina-food}
+- **Own experience (Buenos Aires, October 2026):** a meal for two at a noodle bar:
+  53,800 ARS.
+
+### Entrance fees and tours {#argentina-entrance-fees}
+- **Own experience (Cueva de las Manos, November 2026):** the guided visit cost
+  40,000 ARS, by card only: they didn't take cash.
+
+### Cash machines {#argentina-cash}
+- **Own experience (October 2026):** Banco Nación cash machines in Buenos Aires charged
+  28,068 ARS for a withdrawal of 400,000 ARS and 30,505 ARS for 480,000 ARS; one in the
+  northwest charged 20,730 ARS for 200,000 ARS.

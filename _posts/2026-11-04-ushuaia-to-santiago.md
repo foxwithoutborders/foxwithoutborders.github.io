@@ -30,8 +30,9 @@ its front feet.
 
 ## Cueva de las Manos
 
-The visit to the Cueva de las Manos was guided and not expensive (I don't remember how
-much), and the guide explained a lot.
+The visit to the Cueva de las Manos was guided and not expensive
+([what it cost]({{ '/planning/what-things-cost/' | relative_url }}#argentina-entrance-fees)),
+and the guide explained a lot.
 
 ![Hands at the Cueva de las Manos]({{ '/assets/images/argentina/cueva-de-las-manos-hands.jpg' | relative_url }})
 
