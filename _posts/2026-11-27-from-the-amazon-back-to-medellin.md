@@ -143,3 +143,27 @@ since leaving Nauta started improving.
 
 The following day I rode straight back to Medellín, as I had already seen Santa Fe de
 Antioquia before.
+
+## The end of the ride
+
+I was happy to finally arrive in Medellín. Since leaving southern Peru on the way south, the
+journey had included so many long-distance rides. I got used to them, but still, after the
+first hundred kilometres of a long day my bottom hurt. I had to take many breaks and lift
+myself off the saddle again and again, which takes considerable effort from the legs, just
+to get some relief from the pain while riding.
+
+## Selling the motorcycle
+
+In Medellín I sold the motorcycle, at 38,445 km. I sent several dealers a description of its
+condition with photos, including all the damage from the trip. The offers were between 10.0
+and 11.3 million pesos. I sold it on 10 December to Compraventa La 75, a dealer with good
+reviews on Google Maps. They had offered 11.3 million, but on the day they lowered it by
+200,000 pesos because of more scratches and an oil leak I hadn't known about. In the end I
+got 11.1 million pesos in cash, exactly half of the 22.2 million I had paid in July. A few
+days later the transfer to the new owner was registered.
+
+I was slightly disappointed that they didn't offer better prices. But finding a private buyer
+would have been a hassle in the limited time before my departure, and I would have taken
+considerable risks with buyers who aren't honest. So I preferred to sell to a dealer with
+good reviews, even though the price was considerably lower. More practical details are in
+[selling a motorcycle in Colombia]({{ '/planning/selling-a-motorcycle-in-colombia/' | relative_url }}).
