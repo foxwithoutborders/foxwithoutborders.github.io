@@ -15,3 +15,5 @@ use them as a rough guide only.
   (soup, salad, main, dessert and a drink): 17,000 COP.
 - **Own experience (Girón, 25 July 2026):** a limonada de coco in a café: 17,000 COP,
   overpriced for a drink.
+- **Own experience (Villa de Leyva, 31 July 2026):** menú del día in a small restaurant
+  (soup or fruit, then a main, here trout): 22,000 COP.
