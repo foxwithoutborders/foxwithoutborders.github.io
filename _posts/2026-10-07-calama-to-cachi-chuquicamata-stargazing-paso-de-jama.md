@@ -14,6 +14,19 @@ of the saltpeter industry, it was a free town that belonged to no company, lived
 ([Kalazich, *Estudios Atacameños*, 2024](https://estudiosatacamenos.ucn.cl/index.php/estudios-atacamenos/article/download/6150/4552/40365)).
 The ruins themselves were not exciting.
 
+## A service in Calama
+
+I had changed my route on the way south, so I reached Calama at about 18,000 km instead of
+the 15,000 I had planned. On 8 October Pro Motos Castillo serviced the motorcycle. They did
+the 15,000 and 18,000 km services, and as a precaution the 21,000 km service as well, so
+that I wouldn't need to look for a mechanic in Patagonia while travelling with my friend. They
+did the work as required, although, as with every service, I can't see everything
+they really do. Their mechanic was also the only one on the whole trip willing to try to
+straighten my bent crash bar; he bent it back by hand.
+
+I also bought two spare oil filters there. They turned out to be useful: I believe many
+shops in Argentina and Chile were not used to this model.
+
 ## Chuquicamata
 
 The open pit was the most impressive part of the Codelco tour. Unfortunately the tour
