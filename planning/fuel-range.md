@@ -33,3 +33,13 @@ figures from fill-ups, not the manufacturer's.
 - **Own experience (Peru, August 2026):** when I was close to empty, slowing down to about
   50 km/h on a windy desert highway got me to the next station
   ([the story]({{ '/2026/08/26/into-peru-a-desert-camp-and-the-lambayeque-tombs.html' | relative_url }})).
+
+## Do you need a fuel can?
+- **Own experience (2026):** I bought a fuel can when leaving San Pedro de Atacama. I had no
+  way to fix it to the bike, so it had to go inside my duffel bag, which became really
+  annoying, and I soon got rid of it. With some planning there was always a petrol station
+  within range.
+- **Own experience (2026):** the only road I didn't ride for lack of a fuel can was the long
+  stretch of Ruta 40 south of Perito Moreno in Argentina with few petrol stations. For the same
+  reason I rode back north from Ushuaia along the Atlantic coast, where there were more
+  stations.

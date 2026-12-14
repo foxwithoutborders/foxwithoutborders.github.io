@@ -3,7 +3,7 @@ layout: page
 title: Buying gear
 permalink: /planning/buying-gear/
 group: "On the road"
-description: "Riding gear and accessories for a motorcycle trip, bought in Medellín and Lima in 2026: crash bar, phone mount, helmet, gloves and tent, with prices."
+description: "Riding gear and accessories for a motorcycle trip, bought in Medellín and Lima in 2026: crash bar, phone mount, helmet, gloves, rain jacket and tent, priced."
 redirect_from:
   - /planning/buying-gear-in-colombia/
 ---
@@ -41,9 +41,9 @@ Prices are what I was quoted or paid at the time.
 - **Own experience (2026):** later in the trip a weak part of this helmet broke. I don't
   think it is of good quality.
 
-## Gloves
-- **Own experience (Medellín, July 2026):** a pair of gloves from a shop in El Poblado:
-  638,000 COP.
+## Gloves and rain jacket
+- **Own experience (Medellín, July 2026):** a pair of gloves and a Rev'it Cyclone rain
+  jacket from a shop in El Poblado, together 638,000 COP.
 - **Own experience (Lima, September 2026):** before heading south I bought warm, waterproof
   gloves for the Andes and Patagonia at Motoviajeros Perú in Chorrillos: 129 USD.
 
