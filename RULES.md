@@ -51,6 +51,11 @@ These rules apply to everyone who changes this repository: the owner, Claude, Ch
 
 ## 6. Several assistants and projects
 - Before changing a file, fetch the latest `main`. Change only what the task needs.
+- Before starting, check the open pull requests. If one already changes the same page or
+  topic, don't open a second one on it; tell the owner instead.
+- Right before every follow-up push to a pull request branch, check whether that pull request
+  has already been merged. If it has, start a new branch from the latest `main` and open a new
+  pull request: commits pushed to a merged branch never reach the site.
 - Don't rewrite or reformat pages written by someone else unless asked.
 - If two sources disagree, keep both with their dates and say so, rather than silently choosing.
 
