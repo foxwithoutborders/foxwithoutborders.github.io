@@ -50,6 +50,8 @@ These rules apply to everyone who changes this repository: the owner, Claude, Ch
   go themselves. Stories may describe feelings and scenes, but facts in them must still be true.
 
 ## 6. Several assistants and projects
+- Read [TRACKER.md](TRACKER.md) before starting: current state, owner's decisions, open items.
+  Update it in the same pull request when you change the structure or finish an open item.
 - Before changing a file, fetch the latest `main`. Change only what the task needs.
 - Don't rewrite or reformat pages written by someone else unless asked.
 - If two sources disagree, keep both with their dates and say so, rather than silently choosing.
