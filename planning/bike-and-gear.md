@@ -21,7 +21,7 @@ useful and what wasn't.
 
 ## Two bags
 
-- **Own experience (2026):** all my luggage was in two bags: a big duffel bag strapped to
+- **Own experience (2026):** all my luggage was in two bags: a 70-litre duffel bag (Patagonia Black Hole) strapped to
   the rack, and a small dry-bag backpack resting on top of it (why that helped my back:
   [Riding comfort]({{ '/planning/riding-comfort/' | relative_url }})). I never weighed them;
   my guess is about 20 kg for the duffel and 4 kg for the small bag on average.
@@ -29,6 +29,10 @@ useful and what wasn't.
   phones and other valuables stayed dry in it, and I could take it with me whenever I left
   the bike: in a shop, a restaurant or a toilet, on short walks and sometimes in museums.
   The duffel held nothing of great value, so it could stay strapped to the bike.
+- **Own experience (2026):** the duffel kept the water out when my bike went under water in a
+  flooded stream in northern Peru
+  ([the story]({{ '/2026/11/27/from-the-amazon-back-to-medellin.html' | relative_url }}#under-water)),
+  probably only because the bike was pulled out quickly. In heavy rain, some water did leak in.
 
 ## Riding and rain gear
 
