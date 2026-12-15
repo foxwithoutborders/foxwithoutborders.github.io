@@ -12,7 +12,8 @@ redirect_from:
 Prices I paid or checked on the road in 2026, by country, with place and date. Prices change
 quickly and entrance fees change every year: use them as a rough guide, and check the
 official source before you go. What the bike cost to service and repair is on the
-servicing and repair pages.
+servicing and repair pages. What an average day cost, everything included, is on
+[What a day cost]({{ '/planning/what-a-day-cost/' | relative_url }}).
 
 ## Colombia
 
