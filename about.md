@@ -2,7 +2,7 @@
 layout: page
 title: About
 permalink: /about/
-description: "Who Yvan Fox is, how the notes on this site are written and checked, and how you may reuse the text under CC BY 4.0."
+description: "Who Yvan Fox is, how the notes on this site are written and checked, how you may reuse the text under CC BY 4.0, and how to get in touch."
 ---
 
 **Yvan Fox** travels overland, slowly and on a budget, for nature, a little culture and the
@@ -33,3 +33,29 @@ Frontières / Doctors Without Borders or any other organisation.
   share and adapt it, also commercially, as long as you credit "Fox Without Borders / Yvan Fox"
   with a link to this site.
 - **Photos and videos** are © Yvan Fox, all rights reserved. Please ask before using them.
+
+## Contact
+
+Questions that other travellers might also have are best asked in my threads on
+[Horizons Unlimited](https://www.horizonsunlimited.com/hubb/ride-tales/medell-n-ushuaia-back-250-a-106984)
+or [ADVrider](https://www.advrider.com/f/threads/medell%C3%ADn-to-ushuaia-and-back-on-a-v-strom-250-sx-jul%E2%80%93dec-2026.1871369/),
+so the answer helps others too. For anything else, use this form:
+
+<form action="https://formspree.io/f/mnpvvzor" method="POST">
+  <p>
+    <label for="contact-name">Your name</label><br>
+    <input type="text" id="contact-name" name="name" required style="width: 100%; max-width: 30em;">
+  </p>
+  <p>
+    <label for="contact-email">Your email (so I can reply)</label><br>
+    <input type="email" id="contact-email" name="email" required style="width: 100%; max-width: 30em;">
+  </p>
+  <p>
+    <label for="contact-message">Message</label><br>
+    <textarea id="contact-message" name="message" rows="7" required style="width: 100%; max-width: 40em;"></textarea>
+  </p>
+  <input type="text" name="_gotcha" style="display: none;" tabindex="-1" autocomplete="off">
+  <p><button type="submit">Send</button></p>
+</form>
+
+The form is run by Formspree, which passes your message on to me by email.
