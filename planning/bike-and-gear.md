@@ -29,6 +29,10 @@ useful and what wasn't.
   phones and other valuables stayed dry in it, and I could take it with me whenever I left
   the bike: in a shop, a restaurant or a toilet, on short walks and sometimes in museums.
   The duffel held nothing of great value, so it could stay strapped to the bike.
+- **Own experience (2026):** the duffel kept the water out when my bike went under water in a
+  flooded stream in northern Peru
+  ([the story]({{ '/2026/11/27/from-the-amazon-back-to-medellin.html' | relative_url }}#under-water)),
+  probably only because the bike was pulled out quickly. In heavy rain, some water did leak in.
 
 ## Riding and rain gear
 
