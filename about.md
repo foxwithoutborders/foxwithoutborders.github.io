@@ -41,7 +41,7 @@ Questions that other travellers might also have are best asked in my threads on
 or [ADVrider](https://www.advrider.com/f/threads/medell%C3%ADn-to-ushuaia-and-back-on-a-v-strom-250-sx-jul%E2%80%93dec-2026.1871369/),
 so the answer helps others too. For anything else, use this form:
 
-<form action="https://formspree.io/f/mnpvvzor" method="POST">
+<form id="contact-form" action="https://formspree.io/f/mnpvvzor" method="POST">
   <p>
     <label for="contact-name">Your name</label><br>
     <input type="text" id="contact-name" name="name" required style="width: 100%; max-width: 30em;">
@@ -56,6 +56,38 @@ so the answer helps others too. For anything else, use this form:
   </p>
   <input type="text" name="_gotcha" style="display: none;" tabindex="-1" autocomplete="off">
   <p><button type="submit">Send</button></p>
+  <p id="contact-status" role="status"></p>
 </form>
+
+<script>
+  // Send the form without leaving the page, then empty it (Formspree AJAX, all plans).
+  // Without JavaScript the form still works the normal way.
+  (function () {
+    var form = document.getElementById("contact-form");
+    var status = document.getElementById("contact-status");
+    var button = form.querySelector("button[type=submit]");
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      button.disabled = true;
+      status.textContent = "Sending…";
+      fetch(form.action, {
+        method: "POST",
+        body: new FormData(form),
+        headers: { "Accept": "application/json" }
+      }).then(function (response) {
+        if (response.ok) {
+          form.reset();
+          status.textContent = "Thank you, your message has been sent.";
+        } else {
+          status.textContent = "Sorry, the message could not be sent. Please try again later.";
+        }
+      }).catch(function () {
+        status.textContent = "Sorry, the message could not be sent. Please check your connection and try again.";
+      }).then(function () {
+        button.disabled = false;
+      });
+    });
+  })();
+</script>
 
 The form is run by Formspree, which passes your message on to me by email.
