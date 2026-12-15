@@ -21,12 +21,15 @@ figures from fill-ups, not the manufacturer's.
 
 | Riding | About km per litre | About km until the warning (9.6 litres) |
 |---|---|---|
-| Steady 90–95 km/h | 46–48 | 440–460 |
+| Steady 90–95 km/h, riding down from Paso de Jama | 46–48 | 440–460 |
 | Mountain roads | 37–40 | 355–385 |
 | Desert, mixed riding | 33 | 315 |
 | About 100 km/h in strong wind | 25 | 240 |
 | 120 km/h | 19–21 | 180–200 |
 
+- **Own experience (Argentina, October 2026):** the 90–95 km/h tank was ridden coming down
+  from Paso de Jama, so much of it was downhill. That flatters the figure; it is not what
+  the bike does at that speed on level road.
 - **Own experience (2026):** the strong-wind figure comes from one measured fill-up of
   9.64 litres; the others are my estimates from fill-ups. The last column is simply 9.6
   litres times the consumption.
