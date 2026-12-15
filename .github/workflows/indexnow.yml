@@ -1,22 +1,43 @@
 # Tells search engines that use IndexNow (for example Bing) which pages the site has,
-# each time GitHub Pages has published a new version of the site.
+# each time a change is merged into main and GitHub Pages has published it.
+# (A workflow_run trigger on "pages build and deployment" did not fire, so this
+# starts on push and waits for the Pages build of the same commit.)
 name: IndexNow
 on:
-  workflow_run:
-    workflows: ["pages build and deployment"]
-    types: [completed]
+  push:
+    branches: [main]
   workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: indexnow
+  cancel-in-progress: true
 jobs:
   submit:
-    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     steps:
+      - name: Wait until GitHub Pages has published this commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 40); do
+            state=$(gh api "repos/${{ github.repository }}/actions/runs?head_sha=${{ github.sha }}&per_page=20" \
+              --jq '[.workflow_runs[] | select(.name == "pages build and deployment")][0] | "\(.status) \(.conclusion)"')
+            echo "Pages build: ${state:-not started yet}"
+            case "$state" in
+              "completed success") exit 0 ;;
+              completed*) echo "Pages build did not succeed"; exit 1 ;;
+            esac
+            sleep 15
+          done
+          echo "Pages build not finished after 10 minutes"; exit 1
       - name: Submit all URLs from the sitemap
         env:
           HOST: foxwithoutborders.github.io
           KEY: 921879b76d394c00a33389d3acc10954
         run: |
-          sleep 60
+          sleep 30
           curl -fsS "https://$HOST/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g' > urls.txt
           echo "$(wc -l < urls.txt) URLs"
           python3 - <<'PY'
