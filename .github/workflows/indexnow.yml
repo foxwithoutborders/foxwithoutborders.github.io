@@ -1,0 +1,33 @@
+# Tells search engines that use IndexNow (for example Bing) which pages the site has,
+# each time GitHub Pages has published a new version of the site.
+name: IndexNow
+on:
+  workflow_run:
+    workflows: ["pages build and deployment"]
+    types: [completed]
+  workflow_dispatch:
+jobs:
+  submit:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Submit all URLs from the sitemap
+        env:
+          HOST: foxwithoutborders.github.io
+          KEY: 921879b76d394c00a33389d3acc10954
+        run: |
+          sleep 60
+          curl -fsS "https://$HOST/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g' > urls.txt
+          echo "$(wc -l < urls.txt) URLs"
+          python3 - <<'PY'
+          import json, os
+          urls = [u.strip() for u in open("urls.txt") if u.strip()]
+          host, key = os.environ["HOST"], os.environ["KEY"]
+          json.dump({"host": host, "key": key,
+                     "keyLocation": f"https://{host}/{key}.txt",
+                     "urlList": urls}, open("body.json", "w"))
+          PY
+          code=$(curl -sS -o resp.txt -w '%{http_code}' -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" --data @body.json)
+          echo "IndexNow answered $code"; cat resp.txt
+          case "$code" in 200|202) ;; *) exit 1 ;; esac
