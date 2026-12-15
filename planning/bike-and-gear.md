@@ -21,7 +21,7 @@ useful and what wasn't.
 
 ## Two bags
 
-- **Own experience (2026):** all my luggage was in two bags: a big duffel bag strapped to
+- **Own experience (2026):** all my luggage was in two bags: a 70-litre duffel bag (Patagonia Black Hole) strapped to
   the rack, and a small dry-bag backpack resting on top of it (why that helped my back:
   [Riding comfort]({{ '/planning/riding-comfort/' | relative_url }})). I never weighed them;
   my guess is about 20 kg for the duffel and 4 kg for the small bag on average.
