@@ -3,7 +3,7 @@ layout: page
 title: The bike and what I carried
 permalink: /planning/bike-and-gear/
 group: "On the road"
-description: "What I rode and carried on a 2026 motorcycle trip through South America: two bags, riding and rain gear, camping kit, tools, and what I'd leave at home."
+description: "What I rode and carried on a 2026 motorcycle trip through South America: two bags, riding gear and layers, camping kit, tools, and what I'd leave at home."
 ---
 
 What I rode and carried from July to December 2026, and how it worked out. Prices are on
@@ -41,6 +41,26 @@ useful and what wasn't.
   trip the foot covers were mostly torn.
 - **Own experience (2026):** off the bike and on short rides I wore Asics trail running
   shoes. By the end the glue holding the soles had failed and the soles were coming off.
+
+## Layers
+
+- **Own experience (2026):** from the skin out, on top: a merino wool base layer, a
+  T-shirt, a long-sleeved shirt, a long-sleeved synthetic top, the riding jacket and the
+  rain jacket, with a synthetic neck tube (the kind many riders wear against dust, sun and
+  cold). On the legs: underwear, long synthetic underwear, the riding jeans and the rain
+  trousers.
+- **Own experience (2026):** most days I left out the merino top and the long underwear;
+  I only needed them in the cold, which for days on end was only in Patagonia. On high
+  passes I could have used more layers too, but as those rides were fairly short I often
+  didn't bother.
+- **Own experience (2026):** I also wore the rain jacket, sometimes with the rain
+  trousers, against strong wind, especially from Calama southwards, where it got colder.
+  North of Calama the rain was mostly no problem while riding: the windscreen kept much of
+  it off, it was warm and rarely heavy, and I dried quickly as I rode on.
+- **Own experience (2026):** I think layering worked very well. I kept the rain gear in the
+  small dry bag, so I never had to search for it while standing in the rain. The only thing
+  I'd change is a warmer outer layer: even with every layer on, riding down through
+  Patagonia was still chilly, though that was a minor issue.
 
 ## Sleeping
 
