@@ -91,3 +91,7 @@ so the answer helps others too. For anything else, use this form:
 </script>
 
 The form is run by Formspree, which passes your message on to me by email.
+
+## Visitor statistics
+
+The site counts visits with [GoatCounter](https://www.goatcounter.com/), which doesn't use cookies.
