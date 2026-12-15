@@ -1,6 +1,6 @@
 ---
 layout: home
-title: Home
+title: Overland by motorcycle in Latin America
 description: "A free notebook of overland travel: a 2026 motorcycle loop from Medellín to Ushuaia and back, with stories, border notes, costs and planning."
 ---
 
