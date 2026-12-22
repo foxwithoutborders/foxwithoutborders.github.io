@@ -22,5 +22,5 @@ To read the trip from the beginning, start at the top. Each story also ends with
 the next one.
 
 {% assign stories = site.posts | reverse %}
-{% for p in stories %}{{ forloop.index }}. {{ p.date | date: "%B %Y" }} · [{{ p.title }}]({{ p.url | relative_url }})
+{% for p in stories %}{{ forloop.index }}. [{{ p.title }}]({{ p.url | relative_url }}) ({{ p.date | date: "%B %Y" }})
 {% endfor %}
