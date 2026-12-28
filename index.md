@@ -22,6 +22,6 @@ north to Medellín, where I sold it. Most of the way I rode alone; for most of O
 - **[Planning]({{ '/planning/' | relative_url }}):** buying and selling the bike, servicing,
   riding, and what things cost.
 
-[![Map of the motorcycle route from Medellín to Ushuaia and back]({{ '/assets/images/route/route-map-small.jpg' | relative_url }})]({{ '/route/' | relative_url }})
+[![Map of the motorcycle route from Medellín to Ushuaia and back]({{ '/assets/images/route/route-map.jpg' | relative_url }})]({{ '/route/' | relative_url }})
 
 [See the route in detail]({{ '/route/' | relative_url }})
