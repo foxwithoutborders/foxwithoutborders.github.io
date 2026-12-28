@@ -22,9 +22,8 @@ it later). Otherwise it was a nice night.
 The next day, on the way to La Plata, I passed through Neiva. By then the left mirror had
 also come loose, in another small crash on a trocha, and several falls had bent the crash
 bar inward, closer to the plastic engine cover. At the Suzuki dealer I walked in and asked
-whether they had time. They did, had both genuine mirrors in stock and fitted them while I
-waited
-([servicing the bike in Colombia]({{ '/planning/servicing-the-bike-in-colombia/' | relative_url }})).
+whether they had time. They did, had both genuine mirrors in stock and [fitted them while I
+waited]({{ '/planning/servicing-the-bike-in-colombia/' | relative_url }}).
 I felt well treated there as a foreigner without fluent Spanish.
 
 Then I stopped for lunch in La Plata. I ordered mamona without knowing what it
@@ -43,8 +42,7 @@ I reached my hostel in San Andrés de Pisimbalá at 3 pm, too late to start on t
 that day. There was almost no mobile data, so in the evening I read the park's official
 guide that I had downloaded. It had only very little about the individual tombs.
 
-The next morning I bought the two-day ticket
-([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#colombia-entrance-fees)). At the ticket office they told me that Alto del Aguacate, one of
+The next morning I bought [the two-day ticket]({{ '/planning/what-things-cost/' | relative_url }}#colombia-entrance-fees). At the ticket office they told me that Alto del Aguacate, one of
 the tomb sites, was closed that day because of the presence of armed groups in the
 region.
 

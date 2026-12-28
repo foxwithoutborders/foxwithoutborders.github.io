@@ -42,15 +42,13 @@ border in the early morning sun.
 I had bought the Chilean SOAPEX insurance online before the border. At Chacalluta the
 staff didn't process my passport at first, and it took me a while to understand why: I
 first had to buy a form in a building nearby, where the border staff were having lunch.
-The crossing itself was quick, but the form stretched it to about an hour
-([Chile page]({{ '/countries/chile/' | relative_url }})).
+The crossing itself was quick, but [the form stretched it to about an hour]({{ '/countries/chile/' | relative_url }}).
 
 ## Arica
 
 In Arica the clock is two hours ahead of Peru. In the afternoon I still made it to the
 Museo de Sitio Colón 10, a nice small museum where you see the Chinchorro remains exactly
-where they were found. The museum I visited the next day, though, turned out to be
-exceptional, with a very good insight into the Chinchorro culture
-([the next story]({{ '/2026/10/02/northern-chile-azapa-chacabuco-desierto-florido.html' | relative_url }})).
+where they were found. [The museum I visited the next day]({{ '/2026/10/02/northern-chile-azapa-chacabuco-desierto-florido.html' | relative_url }}), though, turned out to be
+exceptional, with a very good insight into the Chinchorro culture.
 
 {% include photo.html src="chile/arica-colon-10-chinchorro" alt="Chinchorro remains at the Museo de Sitio Colón 10" %}

@@ -9,19 +9,17 @@ countries: [peru]
 ## A base in Pisac
 
 For my whole time in the region I stayed at a hospedaje in Pisac, a relaxing farmhouse
-with a clean shared kitchen. The listing promised free parking; it turned out to be a cow
-field behind the house, with a broken gate
-([finding a bed]({{ '/planning/finding-a-bed/' | relative_url }})).
+with a clean shared kitchen. The listing promised [free parking]({{ '/planning/finding-a-bed/' | relative_url }}); it turned out to be a cow
+field behind the house, with a broken gate.
 
 In Cusco I also looked for a new USB charging socket to replace the one the police had
 broken south of Lima. It only got fixed much later, in Buenos Aires.
 
 ## The Boleto Turístico
 
-Most sites in the region can only be visited with the Boleto Turístico. It isn't sold at
+Most sites in the region can only be visited with [the Boleto Turístico]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees). It isn't sold at
 the gate of the Pisac archaeological park but at the park's ticket office down in the town,
-so I had to ride back down to buy it
-([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees)).
+so I had to ride back down to buy it.
 
 ## Pisac
 

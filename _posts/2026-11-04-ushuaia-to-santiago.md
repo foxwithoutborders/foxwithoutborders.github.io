@@ -31,8 +31,7 @@ its front feet.
 
 ## Cueva de las Manos
 
-The visit to the Cueva de las Manos was guided and not expensive
-([what it cost]({{ '/planning/what-things-cost/' | relative_url }}#argentina-entrance-fees)),
+The visit to the Cueva de las Manos was guided and [not expensive]({{ '/planning/what-things-cost/' | relative_url }}#argentina-entrance-fees),
 and the guide explained a lot.
 
 {% include photo.html src="argentina/cueva-de-las-manos-hands" alt="Hands at the Cueva de las Manos" %}
@@ -47,8 +46,7 @@ bike wasn't really damaged.
 
 {% include photo.html src="argentina/road-to-paso-roballos" alt="The gravel road towards Paso Roballos" %}
 
-I reached the border late and nearly had to spend the night between the two posts
-([Chile page]({{ '/countries/chile/' | relative_url }}#paso-roballos-from-argentina)). In the
+I [reached the border late]({{ '/countries/chile/' | relative_url }}#paso-roballos-from-argentina) and nearly had to spend the night between the two posts. In the
 end I got through, but I couldn't make it to Cochrane that night, which turned out well, as
 I could camp in this beautiful region.
 
@@ -70,8 +68,7 @@ before, when they lost control of it; a truck was pulling it out.
 
 {% include photo.html src="chile/lago-general-carrera" alt="Lago General Carrera" %}
 
-At the end I took the bimodal ferry from Caleta Gonzalo through the night
-([Chile page]({{ '/countries/chile/' | relative_url }}#the-bimodal-ferry-from-caleta-gonzalo)),
+At the end I took [the bimodal ferry from Caleta Gonzalo]({{ '/countries/chile/' | relative_url }}#the-bimodal-ferry-from-caleta-gonzalo) through the night,
 and the next morning the next ferry, from Caleta Puelche to La Arena.
 
 {% include photo.html src="chile/bimodal-ferry-night" alt="On the ferry at dusk" %}
@@ -90,5 +87,5 @@ idea: in the end it got scared and swam off again, exhausted as it was.
 
 {% include photo.html src="chile/young-sea-lion" alt="The young sea lion on the beach" %}
 
-From there I rode on to Santiago, where I again used Waze to avoid the toll roads into the
-city ([Chile page]({{ '/countries/chile/' | relative_url }}#tolls-around-santiago)).
+From there I rode on to Santiago, where I again used Waze to [avoid the toll roads into the
+city]({{ '/countries/chile/' | relative_url }}#tolls-around-santiago).

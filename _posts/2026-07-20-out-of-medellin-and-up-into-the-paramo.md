@@ -10,9 +10,8 @@ countries: [colombia]
 
 Before leaving Medellín I fitted the bike out. On 15 July I bought a phone mount; the shop
 adjusted it to the width of my phone and I fitted it myself. On 16 July FullMoto El Poblado
-fitted a crash bar, at the price and in the time they had promised the day before. They
-explained that they had to wait for the engine to cool down before bolting the bar on
-([gear notes]({{ '/planning/buying-gear/' | relative_url }})).
+[fitted a crash bar]({{ '/planning/buying-gear/' | relative_url }}), at the price and in the time they had promised the day before. They
+explained that they had to wait for the engine to cool down before bolting the bar on.
 
 ## The tent parcel
 
@@ -57,9 +56,8 @@ turned, the engine didn't catch, and rolling downhill in gear didn't help either
 really worried. I know almost nothing about mechanics, and down in the valley there was no
 mobile data. So I let the bike roll to the bottom of the valley and walked back up until I
 had a signal. There I asked the AI assistant I used as a travel guide. It explained that
-the bike has a tip-over sensor that cuts the engine after a fall, and that switching the
-ignition off and on again resets it. That turned out to be right
-([when the bike won't start]({{ '/planning/when-the-bike-wont-start/' | relative_url }})).
+the bike has a [tip-over sensor]({{ '/planning/when-the-bike-wont-start/' | relative_url }}) that cuts the engine after a fall, and that switching the
+ignition off and on again resets it. That turned out to be right.
 
 The fall also showed me that I had to improve my riding, and to keep away from the inside
 of steep gravel bends when riding downhill.

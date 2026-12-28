@@ -30,10 +30,9 @@ about the human remains at the entrance.
 {% include photo.html src="peru/leymebamba-mummy-room" alt="The mummies behind glass" %}
 
 The panels are in Spanish only, but the labels of the individual objects are in Spanish,
-English and German. Staff at the entrance said photos were allowed. I paid cash, and
+English and German. Staff at the entrance said photos were allowed. [I paid cash]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees), and
 change was a real problem: in the end I paid the exact amount so the staff didn't have to
-look for coins in their own pockets
-([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees)). Leymebamba is a small
+look for coins in their own pockets. Leymebamba is a small
 village, but there are places to eat, so arriving at lunchtime is no problem.
 
 ## Silic, before its opening
@@ -51,8 +50,7 @@ still pending, and that the site would be run separately from Kuélap although i
 
 ## Kuélap
 
-I had bought the Kuélap ticket online in advance, for a fixed date and time slot
-([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees)). On Tuesday I left my
+I had bought [the Kuélap ticket]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees) online in advance, for a fixed date and time slot. On Tuesday I left my
 luggage at the guesthouse and rode to Nuevo Tingo with an empty bike. From there a bus and
 a cable car take you up.
 
@@ -91,8 +89,8 @@ didn't make it.
 
 {% include photo.html src="peru/maranon-at-balsas" alt="The Marañón at Balsas" %}
 
-From the Balsas bridge onwards the road gets better, and I rode that part at night without
-any problems ([Peru page]({{ '/countries/peru/' | relative_url }})). I reached Cajamarca
+From the Balsas bridge onwards the road gets better, and [I rode that part at night]({{ '/countries/peru/' | relative_url }}) without
+any problems. I reached Cajamarca
 late and exhausted.
 
 ## Cajamarca: cheese, finally

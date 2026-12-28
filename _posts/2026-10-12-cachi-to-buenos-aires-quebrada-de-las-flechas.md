@@ -43,13 +43,11 @@ now and then I felt I might fall asleep from boredom.
 
 On the way we stayed in hospedajes. In the ones with a kitchen I could finally cook my own
 dinners again, which was really nice: Argentina has good olives, cheese and other
-Italian-style food. One place turned out to be quite different from its listing
-([Argentina page]({{ '/countries/argentina/' | relative_url }}#finding-a-bed)).
+Italian-style food. One place turned out to be [quite different from its listing]({{ '/countries/argentina/' | relative_url }}#finding-a-bed).
 
 ## Arriving in Buenos Aires
 
-Into Buenos Aires we had to avoid the toll roads
-([Argentina page]({{ '/countries/argentina/' | relative_url }}#tolls-around-buenos-aires)).
+Into Buenos Aires we had to [avoid the toll roads]({{ '/countries/argentina/' | relative_url }}#tolls-around-buenos-aires).
 I was happy to reach the port, where our rented flat had a nice view over the industrial
 harbour. Next to it, at the long-distance bus terminal, monk parakeets sat on the railings.
 

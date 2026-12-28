@@ -18,17 +18,15 @@ The ruins themselves were not exciting.
 ## A service in Calama
 
 I had changed my route on the way south, so I reached Calama at about 18,000 km instead of
-the 15,000 I had planned. On 8 October a local shop serviced the bike, with the 21,000 km
+the 15,000 I had planned. On 8 October a local shop [serviced the bike]({{ '/planning/servicing-the-bike-in-chile/' | relative_url }}), with the 21,000 km
 service done in advance so that I wouldn't need a mechanic in Patagonia while riding with
 my friend. Their mechanic was also the only one on the whole trip willing to try to
 straighten my bent crash bar: he bent it back by hand. I bought two spare oil filters there
-too, which turned out to be useful further south
-([servicing the bike in Chile]({{ '/planning/servicing-the-bike-in-chile/' | relative_url }})).
+too, which turned out to be useful further south.
 
 ## Chuquicamata
 
-The open pit was the most impressive part of the Codelco tour
-([how to book]({{ '/planning/what-things-cost/' | relative_url }}#chile-entrance-fees)). Unfortunately the tour
+The open pit was the most impressive part of [the Codelco tour]({{ '/planning/what-things-cost/' | relative_url }}#chile-entrance-fees). Unfortunately the tour
 didn't include the underground part of the mine, which might have been more interesting.
 The tour was varied and enjoyable, but it said little about how the ore is mined and
 processed.
@@ -56,9 +54,8 @@ this altitude, vicuñas again, and volcanoes all around. But it was very cold. F
 the border and how I got insurance for Argentina, see the
 [Argentina page]({{ '/countries/argentina/' | relative_url }}).
 
-On the long climbs at this altitude my bike lacked power. My friend, on a bigger
-motorcycle, struggled much less
-([power at altitude]({{ '/planning/power-at-altitude-and-in-wind/' | relative_url }})).
+On the long climbs at this altitude [my bike lacked power]({{ '/planning/power-at-altitude-and-in-wind/' | relative_url }}). My friend, on a bigger
+motorcycle, struggled much less.
 
 {% include photo.html src="chile/jama-flamingos" alt="Flamingos in a high-altitude lagoon" %}
 

@@ -9,9 +9,8 @@ countries: [peru, ecuador, colombia]
 ## Picking up the bike
 
 Back in Yurimaguas I picked up the bike from the mechanic. He had had a whole week, but
-hadn't really done what I had asked: no new oil filter, no new mirror, no check of the
-rattling chain, and a higher bill than agreed. I was quite disappointed
-([servicing the bike in Peru]({{ '/planning/servicing-the-bike-in-peru/' | relative_url }})).
+[hadn't really done what I had asked]({{ '/planning/servicing-the-bike-in-peru/' | relative_url }}): no new oil filter, no new mirror, no check of the
+rattling chain, and a higher bill than agreed. I was quite disappointed.
 
 ## Insects for lunch
 
@@ -22,9 +21,8 @@ toasted ants, with some mashed plantain. I ate them whole, but they didn't taste
 
 ## A broken chain
 
-The next day, on the road towards Pedro Ruiz near El Asentadero, the rusted clip link of the
-chain came off, and the chain jammed and partly broke the sprocket cover
-([repairs on the road]({{ '/planning/repairs-on-the-road/' | relative_url }})). A local family
+The next day, on the road towards Pedro Ruiz near El Asentadero, [the rusted clip link of the
+chain came off]({{ '/planning/repairs-on-the-road/' | relative_url }}), and the chain jammed and partly broke the sprocket cover. A local family
 stopped their car and said they would fetch the mechanic from the village. Pushing the bike
 up the steep hill to the village, a couple of hundred metres away, turned out to be quite a
 workout: it took me roughly two hours, and might have taken longer if the mechanic hadn't
@@ -51,9 +49,8 @@ they tipped the bike up to 90° to get all the water out, which was the right mo
 started again. Unfortunately I had given my last 20 soles to the first helpers, so this group
 left a little disappointed, without any money.
 
-Water had also got into the engine oil, which turned milky. With a mechanic I changed it
-twice, and the bike then ran fine until the end of my journey
-([repairs on the road]({{ '/planning/repairs-on-the-road/' | relative_url }}#water-in-the-engine)).
+Water had also [got into the engine oil]({{ '/planning/repairs-on-the-road/' | relative_url }}#water-in-the-engine), which turned milky. With a mechanic I changed it
+twice, and the bike then ran fine until the end of my journey.
 
 My phone had stopped working after its time under water, so I couldn't use my offline maps
 any more, and I followed the Colombian rider to the border. He told me later that he was also
@@ -64,9 +61,8 @@ happy not to travel alone, so we rode together for a few days.
 Heavy rain in northern Peru had caused floods, and on the way to the border I rode through
 regions that were under water at that moment.
 
-At the border at Macará the Ecuadorians told us to come back in two days, as the borders were
-closed for elections
-([Ecuador page]({{ '/countries/ecuador/' | relative_url }})). So we spent the evening and the
+At the border at Macará the Ecuadorians told us to come back in two days, as [the borders were
+closed for elections]({{ '/countries/ecuador/' | relative_url }}). So we spent the evening and the
 next day waiting in Suyo, a village near the border. The first night after the heavy rain,
 the whole hotel was practically covered in beetles. I had never seen so many beetles.
 
@@ -80,8 +76,7 @@ which was fast.
 ## Across Ecuador in two days
 
 We took the fastest highway, as we wanted to cross Ecuador in two days. Soon after the border
-we were stopped by corrupt police officers who were clearly targeting foreigners
-([Ecuador page]({{ '/countries/ecuador/' | relative_url }}#police)).
+we were stopped by [corrupt police officers]({{ '/countries/ecuador/' | relative_url }}#police) who were clearly targeting foreigners.
 
 We reached Ambato in the rain and had a nice meal of hot chocolate and bread with cheese
 inside. Later we had a hot milk drink with corn and cinnamon that tasted just like the rice
@@ -112,8 +107,8 @@ Rincón del Mar some 28 hours after leaving Chachagüí.
 
 In Rincón del Mar I enjoyed the day on the beach with a drink: lulo with gin, basil and lime.
 
-In the evening I went on the boat tour to see the bioluminescent plankton, which my hotel
-organised ([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#colombia-entrance-fees)). It was unique:
+In the evening I went on [the boat tour]({{ '/planning/what-things-cost/' | relative_url }}#colombia-entrance-fees) to see the bioluminescent plankton, which my hotel
+organised. It was unique:
 when you swim in it, your whole body starts to shine in the dark, as the movement in the
 water makes the plankton light up. Unfortunately you need a very good camera to capture it,
 and many others on the boat were also disappointed with their pictures.

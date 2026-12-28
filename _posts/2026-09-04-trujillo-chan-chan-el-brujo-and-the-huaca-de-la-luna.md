@@ -18,11 +18,11 @@ with another traveller.
 
 ## A service in Trujillo
 
-On 4 September the motorcycle had its 10,000 km service at an authorised Suzuki shop in
+On 4 September the motorcycle had [its 10,000 km service]({{ '/planning/servicing-the-bike-in-peru/' | relative_url }}) at an authorised Suzuki shop in
 Trujillo. I dropped it off in the morning and had it back the same evening. They offered a
 long list of extra work, including new brake and fork fluids on a bike only two months old,
 and I left with the impression that some Peruvian shops like to sell services that aren't
-needed ([servicing the bike in Peru]({{ '/planning/servicing-the-bike-in-peru/' | relative_url }})).
+needed.
 
 ## Chan Chan and El Dragón
 
@@ -73,9 +73,9 @@ fortress was open, but I didn't have enough daylight left to reach it.
 
 ## Pañamarca
 
-The next morning I rode to Pañamarca. Google Maps had no pin for the ticket office and I
+The next morning I rode to Pañamarca. Google Maps had no pin for [the ticket office]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees) and I
 saw no signposts on the way; the gravel road from the village of Capellanía was easy on the
-bike ([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees)).
+bike.
 
 The staff told me that all the paintings had been covered over again. Walking through the
 ruins I honestly wasn't overwhelmed: I saw only walls, which don't tell much about this

@@ -8,14 +8,12 @@ redirect_from:
 countries: [colombia]
 ---
 
-On 21 July the bike had its first service, at 1,000 km, at the Suzuki dealer in
-Bucaramanga, a free coupon service except for oil and filter
-([servicing the bike in Colombia]({{ '/planning/servicing-the-bike-in-colombia/' | relative_url }})).
+On 21 July the bike had [its first service]({{ '/planning/servicing-the-bike-in-colombia/' | relative_url }}), at 1,000 km, at the Suzuki dealer in
+Bucaramanga, a free coupon service except for oil and filter.
 For a while it had sometimes been hard to start, mostly with a cold engine. The senior
 mechanic blamed a loose spark plug cap, which sounded like nonsense to me. Then a young
-mechanic showed me the real cause: I was opening the throttle slightly while pressing the
-starter. With the throttle closed it started at once. I was glad he told me the truth
-([when the bike won't start]({{ '/planning/when-the-bike-wont-start/' | relative_url }})).
+mechanic showed me [the real cause]({{ '/planning/when-the-bike-wont-start/' | relative_url }}): I was opening the throttle slightly while pressing the
+starter. With the throttle closed it started at once. I was glad he told me the truth.
 
 ## Barichara and the Camino Real to Guane
 
