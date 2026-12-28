@@ -20,11 +20,13 @@ $base-font-size: 17px;
 .site-nav { line-height: 74px; }
 h1, h2, h3, .page-heading, .post-title { font-weight: 700; letter-spacing: 0; }
 .post-content h2 { font-size: 26px; }
-.page-content p a, .page-content li a, .page-content td a {
-  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
-}
-.page-content li strong a { text-decoration: none; }
-a:hover { color: darken($brand-color, 10%); }
+/* Links keep the teal after a visit (minima darkened visited links to almost black). */
+a:visited { color: $brand-color; }
+.site-title:visited { color: #1d1d1d; }
+.site-nav .page-link:visited { color: $text-color; }
+/* No underline in lists, tables, menus and boxes; only links inside running text are underlined. */
+.page-content p a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: darken($brand-color, 10%); text-decoration: underline; }
 
 /* Home page */
 .hero img { width: 100%; height: auto; border-radius: 6px; display: block; }
