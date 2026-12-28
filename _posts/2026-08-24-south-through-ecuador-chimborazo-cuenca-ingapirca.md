@@ -47,10 +47,9 @@ had broken again, the handlebar was still bent from the crash on Guagua Pichinch
 windshield was still bent back from
 [the crash near Armenia]({{ '/2026/08/10/a-week-near-ulloa-and-an-earthquake.html' | relative_url }}).
 
-They had no Suzuki mirror in stock, so instead of making me wait for one they fitted a
-Honda mirror that fitted. They bent the handlebar back into line cold and bent the
-windshield back into place, two mechanics in about 45 minutes
-([repairs on the road]({{ '/planning/repairs-on-the-road/' | relative_url }})). The
+They had no Suzuki mirror in stock, so instead of making me wait for one they [fitted a
+Honda mirror]({{ '/planning/repairs-on-the-road/' | relative_url }}) that fitted. They bent the handlebar back into line cold and bent the
+windshield back into place, two mechanics in about 45 minutes. The
 mechanic spoke fluent English, clearly enjoyed the work and knew adventure bikes well. I
 left feeling good: for once, someone had looked for a practical fix instead of just
 telling me to replace the part.

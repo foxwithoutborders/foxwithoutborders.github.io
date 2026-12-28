@@ -70,12 +70,11 @@ a hotel in Pasto.
 
 ## Pasto: the last coupon service and the Museo del Oro
 
-In Pasto the bike was due for its 6,000 km service, the last free one in the warranty
+In Pasto the bike was due for [its 6,000 km service]({{ '/planning/servicing-the-bike-in-colombia/' | relative_url }}), the last free one in the warranty
 booklet. Finding the right shop cost me time, as one of the dealer addresses in the
 booklet was wrong. The branch I found took the bike without an appointment, messaged me
 before replacing the worn front brake pads, and explained everything patiently so that I
-could follow with my basic Spanish
-([servicing the bike in Colombia]({{ '/planning/servicing-the-bike-in-colombia/' | relative_url }})).
+could follow with my basic Spanish.
 
 I also visited the Museo del Oro Nariño. It was good, with many explanations in
 English. Contrary to its name, it was only half about gold; it showed a lot more about

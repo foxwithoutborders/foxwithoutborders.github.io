@@ -19,8 +19,7 @@ see after the first one.
 
 ## Waiting for hours at the roadworks
 
-South of Arica, roadworks on Ruta 5 made me wait for hours, for the first time on this trip
-([Chile page]({{ '/countries/chile/' | relative_url }}#roadworks-on-ruta-5-south-of-arica)).
+South of Arica, [roadworks on Ruta 5]({{ '/countries/chile/' | relative_url }}#roadworks-on-ruta-5-south-of-arica) made me wait for hours, for the first time on this trip.
 Unfortunately the same happened again when I came back north later.
 
 That night I camped near the Pintados geoglyphs, which I didn't visit. There I met an

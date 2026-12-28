@@ -24,8 +24,7 @@ lights and follow them.
 
 ## Laguna Parón
 
-The next day I rode up to Laguna Parón
-([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees)). From the viewpoint I
+The next day I rode up to [Laguna Parón]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees). From the viewpoint I
 walked along the shore path, with a little scrambling now and then where old landslides
 cover it. I gave up at about -8.98493, -77.65714, where the path got so steep and narrow
 that I was afraid of falling down the slope. The walk was worth it, but to reach the end
@@ -77,8 +76,8 @@ I stayed one night in Végueta, in a small guesthouse with the bike in a locked 
 next to it. It's a good base: the Vichama site is about ten minutes away on foot, and Caral
 is around an hour's ride.
 
-Vichama was a little disappointing. A guide is extra; I shared one with some Peruvian
-tourists ([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees)). The guide
+Vichama was a little disappointing. [A guide is extra]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees); I shared one with some Peruvian
+tourists. The guide
 explained interesting things, but in rather elaborate Spanish, so I missed many of the points. And
 the only part of the site really worth seeing was the one building with all the reliefs.
 
@@ -112,13 +111,11 @@ for a ceviche with chicha morada.
 
 In Lima I stayed a week in a rented apartment in Magdalena del Mar, with a kitchen and the
 bike behind a locked gate. The quinoa salad I made in that kitchen was probably the best
-meal of my whole journey through Latin America. Getting around the city by bus was harder
-([Peru page]({{ '/countries/peru/' | relative_url }}#getting-around-in-lima)).
+meal of my whole journey through Latin America. Getting around the city [by bus]({{ '/countries/peru/' | relative_url }}#getting-around-in-lima) was harder.
 
-During the week the bike had its 12,000 km service at a small family-run Suzuki shop in
+During the week the bike had [its 12,000 km service]({{ '/planning/servicing-the-bike-in-peru/' | relative_url }}) at a small family-run Suzuki shop in
 Pueblo Libre. Compared with Trujillo it was convincing: they did what the schedule asked
-for, including the air filter and spark plug that Trujillo hadn't had in stock
-([servicing the bike in Peru]({{ '/planning/servicing-the-bike-in-peru/' | relative_url }})).
+for, including the air filter and spark plug that Trujillo hadn't had in stock.
 
 ## The national museum
 

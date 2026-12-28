@@ -60,11 +60,10 @@ museums, so it was this one or none.
 
 {% include photo.html src="argentina/presidio-corridor" alt="A corridor of the old prison" %}
 
-The bike had a big service in Ushuaia, including a new chain. Afterwards the engine stalled
+The bike had [a big service in Ushuaia]({{ '/planning/servicing-the-bike-in-argentina/' | relative_url }}), including a new chain. Afterwards the engine stalled
 at idle and had to go back for a new spark plug, and even in such a small town, getting
 between the mechanic and my Airbnb was a hassle. The clip link of that new chain would fail
-much later, on the way north
-([servicing the bike in Argentina]({{ '/planning/servicing-the-bike-in-argentina/' | relative_url }})).
+much later, on the way north.
 
 ## Laguna Turquesa
 

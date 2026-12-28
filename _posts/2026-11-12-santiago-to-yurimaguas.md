@@ -24,11 +24,11 @@ The bike needed new tyres, the front one above all. The hunt was exhausting: I h
 imagined that in such a big city, with so many shops, a suitable tyre could be so hard to
 find. In the end I bought the front and the rear in different shops.
 
-For the 30,000 km service I tried a rather small shop for the first time, and it may well
+For [the 30,000 km service]({{ '/planning/servicing-the-bike-in-chile/' | relative_url }}) I tried a rather small shop for the first time, and it may well
 have been a good choice: the whole staff were Colombian, like the bike. It took a day longer
 than planned, but the mechanic would probably have worked into the night if I hadn't told
 him I'd come back the next day. He also stopped the bent crash bar rattling against the oil
-cooler ([servicing the bike in Chile]({{ '/planning/servicing-the-bike-in-chile/' | relative_url }})).
+cooler.
 
 ## North along the coast in three days
 
@@ -49,8 +49,7 @@ In Iquique I tried to buy a hammock for a boat trip I was planning further north
 couldn't find one, so I just rode on. South of Arica the road winds down a slope into a
 green valley.
 
-The border at Santa Rosa went quite well, apart from one form that cost me some time
-([Peru page]({{ '/countries/peru/' | relative_url }}#border-santa-rosa-from-chile)).
+[The border at Santa Rosa]({{ '/countries/peru/' | relative_url }}#border-santa-rosa-from-chile) went quite well, apart from one form that cost me some time.
 
 ## Why the Amazon
 
@@ -104,9 +103,8 @@ soon as possible. My last camp before Yurimaguas was just after leaving Tocache.
 {% include photo.html src="peru/camp-after-tocache" alt="My camp after Tocache" %}
 
 Yurimaguas is not a special town, but it is already in the Amazon lowlands, and I enjoyed
-seeing how different it was from the Peruvian coast and mountains I knew so far. I left the
-bike with a mechanic while I went to Iquitos
-([Peru page]({{ '/countries/peru/' | relative_url }}#yurimaguas-and-iquitos-leaving-the-motorcycle-and-the-boats)).
+seeing how different it was from the Peruvian coast and mountains I knew so far. [I left the
+bike with a mechanic]({{ '/countries/peru/' | relative_url }}#yurimaguas-and-iquitos-leaving-the-motorcycle-and-the-boats) while I went to Iquitos.
 
 ## Finding a boat
 

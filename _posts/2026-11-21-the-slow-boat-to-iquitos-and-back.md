@@ -45,8 +45,7 @@ one of seeing wild animals: none of the animals there can be released into the w
 them were kept as pets and lost much of their natural instinct; you can see from their
 behaviour how used to people they are.
 
-The next day I visited CREA, the manatee rescue centre on the road to Nauta
-([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees)). It was interesting, but
+The next day I visited [CREA]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees), the manatee rescue centre on the road to Nauta. It was interesting, but
 there were only a few manatees for visitors to see when I was there. They also have other
 animals, some of the same kinds as at Pilpintuwasi, which are there because people mistreated
 them.

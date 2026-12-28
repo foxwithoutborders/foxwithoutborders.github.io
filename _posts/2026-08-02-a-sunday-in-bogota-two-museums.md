@@ -47,11 +47,10 @@ sour and sweet, with a cinnamon flavour; the rice one lacked the sourness.
 
 ## A day for the 3,000 km service
 
-The next day was gone before it started. The bike was due for its 3,000 km service, and
+The next day was gone before it started. The bike was due for [its 3,000 km service]({{ '/planning/servicing-the-bike-in-colombia/' | relative_url }}), and
 the shop asked me to wash it first. That was probably fair, as it was really dirty from the
 gravel roads, but no other shop on the whole trip asked for it. I dropped the bike off at
-2 pm and collected it around 4 pm, and spent the day waiting
-([servicing the bike in Colombia]({{ '/planning/servicing-the-bike-in-colombia/' | relative_url }})).
+2 pm and collected it around 4 pm, and spent the day waiting.
 The mechanic was very helpful and tried to explain what he did.
 
 He also fixed my left mirror, which kept working loose. That one was really stupid of me:

@@ -21,10 +21,9 @@ the way back north whether and where to go.
 
 {% include photo.html src="argentina/buenos-aires-port-sunrise" alt="Sunrise over the port, seen from our flat" %}
 
-The USB charging socket that the police had broken in Peru finally got fixed here, by a
-specialist in motorcycle electrics. I was worried they wouldn't finish before I had to
-leave at the weekend, but they made it
-([servicing the bike in Argentina]({{ '/planning/servicing-the-bike-in-argentina/' | relative_url }})).
+The USB charging socket that the police had broken in Peru finally got fixed here, by [a
+specialist in motorcycle electrics]({{ '/planning/servicing-the-bike-in-argentina/' | relative_url }}). I was worried they wouldn't finish before I had to
+leave at the weekend, but they made it.
 
 ## The Mataderos Sunday fair
 
