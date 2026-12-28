@@ -34,15 +34,15 @@ Chinese tea with it but got a sweet cold tea that tasted like no iced tea I knew
 The Capilla del Hombre, Oswaldo Guayasamín's museum, didn't really impress me. The
 Museo Nacional was fairly small but interesting.
 
-![Quito from the hill of the Capilla del Hombre]({{ '/assets/images/ecuador/quito-panorama.jpg' | relative_url }})
+{% include photo.html src="ecuador/quito-panorama" alt="Quito from the hill of the Capilla del Hombre" %}
 
-![A fanged ceramic figure in the Museo Nacional]({{ '/assets/images/ecuador/muna-fanged-figure.jpg' | relative_url }})
+{% include photo.html src="ecuador/muna-fanged-figure" alt="A fanged ceramic figure in the Museo Nacional" %}
 
 ## Guagua Pichincha
 
 The next day I rode up Guagua Pichincha, the volcano above the city, to the refuge.
 
-![The motorcycle below Guagua Pichincha]({{ '/assets/images/ecuador/guagua-pichincha-panorama.jpg' | relative_url }})
+{% include photo.html src="ecuador/guagua-pichincha-panorama" alt="The motorcycle below Guagua Pichincha" %}
 
 I walked to the cave (the *gruta*) and then tried to traverse to Rucu Pichincha, but on the last
 kilometre the trail got so bad that I stopped early.
@@ -52,7 +52,7 @@ bushes in a páramo valley. There I realised that it was a kind of high-altitude
 my feet sank deep into the mud. Later on the trip I avoided hiking through páramo
 valleys.
 
-![Boggy páramo in the valley]({{ '/assets/images/ecuador/guagua-pichincha-bog.jpg' | relative_url }})
+{% include photo.html src="ecuador/guagua-pichincha-bog" alt="Boggy páramo in the valley" %}
 
 Riding down, I had another minor crash: the road was steep and full of sand and gravel.
 An experienced enduro rider helped me lift the bike again, and I met him later in Lloa,
@@ -65,7 +65,7 @@ longer lined up with the front wheel; I couldn't feel it while riding.
 
 I waited in Lloa to avoid Quito's rush hour.
 
-![The view from Lloa in the evening]({{ '/assets/images/ecuador/quito-from-above.jpg' | relative_url }})
+{% include photo.html src="ecuador/quito-from-above" alt="The view from Lloa in the evening" %}
 
 The enduro rider had recommended the food stalls at the Parque de la Vicentina, where
 you get plenty of typical Ecuadorian food. I had a yahuarlocro, a potato soup with
@@ -75,7 +75,7 @@ wine in Europe.
 
 ## Cochasquí and Quitsato
 
-![The pyramids of Cochasquí]({{ '/assets/images/ecuador/cochasqui-pyramids.jpg' | relative_url }})
+{% include photo.html src="ecuador/cochasqui-pyramids" alt="The pyramids of Cochasquí" %}
 
 Compared with the pyramids I would later see in Peru, Cochasquí was a minor site. Still,
 it was worth it, as there isn't much else to see in the area, although it is quite
@@ -95,7 +95,7 @@ In the afternoon I visited the Casa del Alabado. It was nice to see ceramics so 
 kept or restored, and the Valdivia ceramics in particular appealed to me with their
 geometric simplicity. Otherwise it is a place mostly for foreign tourists.
 
-![A stone figure at the Casa del Alabado]({{ '/assets/images/ecuador/alabado-stone-figure.jpg' | relative_url }})
+{% include photo.html src="ecuador/alabado-stone-figure" alt="A stone figure at the Casa del Alabado" %}
 
 Looking back, the street food in Ecuador, especially in Quito, was a highlight, while the archaeological museums showed things I would see much more of in
 Peru.

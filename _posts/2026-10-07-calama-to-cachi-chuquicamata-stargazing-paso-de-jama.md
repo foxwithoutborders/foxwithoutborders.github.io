@@ -33,7 +33,7 @@ didn't include the underground part of the mine, which might have been more inte
 The tour was varied and enjoyable, but it said little about how the ore is mined and
 processed.
 
-![The Chuquicamata open pit]({{ '/assets/images/chile/chuquicamata-pit.jpg' | relative_url }})
+{% include photo.html src="chile/chuquicamata-pit" alt="The Chuquicamata open pit" %}
 
 ## Stargazing in San Pedro de Atacama
 
@@ -43,7 +43,7 @@ glowing bubble, in another only part of a ring left by a supernova that was appa
 still expanding. At the end the professor answered our questions, and that set me off on
 days of my own reading about the universe and its future.
 
-![The Milky Way over San Pedro de Atacama]({{ '/assets/images/chile/space-milky-way.jpg' | relative_url }})
+{% include photo.html src="chile/space-milky-way" alt="The Milky Way over San Pedro de Atacama" %}
 
 At a very touristy restaurant in San Pedro de Atacama, the bill listed three drinks we
 never had. It was the only time on my whole trip through Latin America that I was clearly
@@ -60,9 +60,9 @@ On the long climbs at this altitude my bike lacked power. My friend, on a bigger
 motorcycle, struggled much less
 ([power at altitude]({{ '/planning/power-at-altitude-and-in-wind/' | relative_url }})).
 
-![Flamingos in a high-altitude lagoon]({{ '/assets/images/chile/jama-flamingos.jpg' | relative_url }})
+{% include photo.html src="chile/jama-flamingos" alt="Flamingos in a high-altitude lagoon" %}
 
-![Our two bikes beside a lagoon]({{ '/assets/images/chile/jama-two-bikes.jpg' | relative_url }})
+{% include photo.html src="chile/jama-two-bikes" alt="Our two bikes beside a lagoon" %}
 
 ## Salinas Grandes
 
@@ -70,7 +70,7 @@ The Salinas Grandes were a nice experience, but they were still muddy, so I coul
 on them. We camped beside them in an abandoned building that gave us some shelter from the
 wind. From here on, the road would be mostly gravel for around 500 km.
 
-![The Salinas Grandes in the evening]({{ '/assets/images/argentina/salinas-grandes-evening.jpg' | relative_url }})
+{% include photo.html src="argentina/salinas-grandes-evening" alt="The Salinas Grandes in the evening" %}
 
 ## Abra del Acay
 
@@ -79,10 +79,10 @@ sand while it was parked. The fox at the top was fun, and I later found him in t
 on Google Maps, so he is probably famous. He gets a bit pushy about food, though: when I
 unpacked some biscuits for him, he started biting my trousers.
 
-![The fox at the Abra del Acay]({{ '/assets/images/argentina/abra-del-acay-fox.jpg' | relative_url }})
+{% include photo.html src="argentina/abra-del-acay-fox" alt="The fox at the Abra del Acay" %}
 
-![Our bikes at the top of the Abra del Acay, 4,895 m]({{ '/assets/images/argentina/abra-del-acay-bikes.jpg' | relative_url }})
+{% include photo.html src="argentina/abra-del-acay-bikes" alt="Our bikes at the top of the Abra del Acay, 4,895 m" %}
 
 On the way down we passed llamas and cacti before we reached Cachi.
 
-![Llamas on the way down from the pass]({{ '/assets/images/argentina/llamas-ruta-40.jpg' | relative_url }})
+{% include photo.html src="argentina/llamas-ruta-40" alt="Llamas on the way down from the pass" %}

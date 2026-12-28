@@ -10,18 +10,18 @@ countries: [argentina]
 
 South of Cachi, Ruta 40 turns to gravel again.
 
-![Gravel on Ruta 40 south of Cachi]({{ '/assets/images/argentina/ruta-40-gravel-south-of-cachi.jpg' | relative_url }})
+{% include photo.html src="argentina/ruta-40-gravel-south-of-cachi" alt="Gravel on Ruta 40 south of Cachi" %}
 
 Riding through the rock formations of the Quebrada de las Flechas was very impressive, once
 again one of the most scenic stretches of my trip through Latin America. What struck me most
 was that I had never seen anything like it. It was so different from the usual red rock
 canyons and from the high-altitude landscapes I had enjoyed until then.
 
-![The Quebrada de las Flechas]({{ '/assets/images/argentina/quebrada-de-las-flechas-1.jpg' | relative_url }})
+{% include photo.html src="argentina/quebrada-de-las-flechas-1" alt="The Quebrada de las Flechas" %}
 
-![Tilted rock ridges in the Quebrada de las Flechas]({{ '/assets/images/argentina/quebrada-de-las-flechas-2.jpg' | relative_url }})
+{% include photo.html src="argentina/quebrada-de-las-flechas-2" alt="Tilted rock ridges in the Quebrada de las Flechas" %}
 
-![My friend crossing a bridge on Ruta 40]({{ '/assets/images/argentina/ruta-40-bridge.jpg' | relative_url }})
+{% include photo.html src="argentina/ruta-40-bridge" alt="My friend crossing a bridge on Ruta 40" %}
 
 From there we continued south on Ruta 40 to Chilecito.
 
@@ -53,4 +53,4 @@ Into Buenos Aires we had to avoid the toll roads
 I was happy to reach the port, where our rented flat had a nice view over the industrial
 harbour. Next to it, at the long-distance bus terminal, monk parakeets sat on the railings.
 
-![Parakeets at the Retiro bus terminal]({{ '/assets/images/argentina/buenos-aires-parakeets.jpg' | relative_url }})
+{% include photo.html src="argentina/buenos-aires-parakeets" alt="Parakeets at the Retiro bus terminal" %}

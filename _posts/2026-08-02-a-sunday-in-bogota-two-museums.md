@@ -15,11 +15,11 @@ The Museo del Oro was well worth it. I listened to the audio guide on my phone o
 museum's wifi, until after about two hours the page blocked me because it took me for a
 bot.
 
-![A gold shell in the Museo del Oro]({{ '/assets/images/colombia/museo-del-oro-shell.jpg' | relative_url }})
+{% include photo.html src="colombia/museo-del-oro-shell" alt="A gold shell in the Museo del Oro" %}
 
-![A gold mask]({{ '/assets/images/colombia/museo-del-oro-mask.jpg' | relative_url }})
+{% include photo.html src="colombia/museo-del-oro-mask" alt="A gold mask" %}
 
-![A seated ceramic figure]({{ '/assets/images/colombia/museo-del-oro-ceramic-figure.jpg' | relative_url }})
+{% include photo.html src="colombia/museo-del-oro-ceramic-figure" alt="A seated ceramic figure" %}
 
 ## The Museo Nacional
 
@@ -32,7 +32,7 @@ one teach me more.
 
 Then I walked through the centre, past a lot of murals.
 
-![A colourful mural reading "El arte no se calla"]({{ '/assets/images/colombia/bogota-mural-el-arte-no-se-calla.jpg' | relative_url }})
+{% include photo.html src="colombia/bogota-mural-el-arte-no-se-calla" alt='A colourful mural reading "El arte no se calla"' %}
 
 I walked almost all the way back to my flat and didn't see a single food stall. That
 evening I found out why: since April 2026 a city decree, Decreto 117 de 2026, prohibits

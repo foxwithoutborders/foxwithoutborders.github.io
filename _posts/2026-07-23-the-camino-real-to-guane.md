@@ -22,7 +22,7 @@ starter. With the throttle closed it started at once. I was glad he told me the 
 On 22 July I rode from Bucaramanga to Barichara, a colonial town of stone streets and
 white houses, and had an ordinary menú del día for lunch.
 
-![A stone-paved street with white houses in Barichara]({{ '/assets/images/colombia/barichara-street.jpg' | relative_url }})
+{% include photo.html src="colombia/barichara-street" alt="A stone-paved street with white houses in Barichara" %}
 
 From there I walked the Camino Real down to Guane. The path is older than its name: it
 follows an ancient route of the Guane people, and in the mid-19th century the German
@@ -32,7 +32,7 @@ merchant Geo von Lengerke had it rebuilt in stone for his trade
 Today it is a national monument
 ([ESAP](https://repositoriocdim.esap.edu.co/bitstreams/24e7f26a-2ad8-4672-a5f8-184c7b622e53/download)).
 
-![The stone path of the Camino Real descending into the canyon]({{ '/assets/images/colombia/camino-real-guane.jpg' | relative_url }})
+{% include photo.html src="colombia/camino-real-guane" alt="The stone path of the Camino Real descending into the canyon" %}
 
 The forecast had promised rain, but the weather was perfect. The walk itself was hard
 going: hot and very humid. In Guane I turned round, climbed the same path back up to
@@ -48,7 +48,7 @@ paella with vegan sausage, legume patties, a small coconut pudding and lemon pan
 Healthy rather than filling. The service was friendly and fast; only the spa-style
 background music I could have done without.
 
-![A vegan set lunch in Bucaramanga]({{ '/assets/images/colombia/bucaramanga-vegan-lunch.jpg' | relative_url }})
+{% include photo.html src="colombia/bucaramanga-vegan-lunch" alt="A vegan set lunch in Bucaramanga" %}
 
 ## Charta
 
@@ -57,7 +57,7 @@ waterfalls crossed private land, so I followed the road up the valley until a st
 across it, and turned back. It was cooler than the walk to Guane two days earlier, but I
 still sweated a lot.
 
-![A wooden suspension footbridge near Charta]({{ '/assets/images/colombia/charta-footbridge.jpg' | relative_url }})
+{% include photo.html src="colombia/charta-footbridge" alt="A wooden suspension footbridge near Charta" %}
 
 ## The Casa de Bolívar
 

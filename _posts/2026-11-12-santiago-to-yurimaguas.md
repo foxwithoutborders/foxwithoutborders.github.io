@@ -36,14 +36,14 @@ I had already seen this part of Chile on the way south, so my plan was to ride t
 border in three to four days, stopping only for food, sleep and fuel. I camped wild every
 night. The first night was on the coast near Caldera.
 
-![My camp on the coast near Caldera]({{ '/assets/images/chile/caldera-coast-camp.jpg' | relative_url }})
+{% include photo.html src="chile/caldera-coast-camp" alt="My camp on the coast near Caldera" %}
 
 The next day I rode Ruta 5 through the desert and then the coastal Ruta 1 towards Iquique.
 Ruta 1 was a nice coastal ride and definitely worth it, but I remember Ruta 5, right next to
 it, as the more special experience, although I no longer know why. The road and fuel on
 Ruta 1 are on the [Chile page]({{ '/countries/chile/' | relative_url }}#ruta-1-along-the-coast-to-iquique).
 
-![My camp on the Ruta 1 coast]({{ '/assets/images/chile/ruta-1-camp-night.jpg' | relative_url }})
+{% include photo.html src="chile/ruta-1-camp-night" alt="My camp on the Ruta 1 coast" %}
 
 In Iquique I tried to buy a hammock for a boat trip I was planning further north, but I
 couldn't find one, so I just rode on. South of Arica the road winds down a slope into a
@@ -68,9 +68,9 @@ meant a detour of roughly 600 km. I took the mountain route and rode that stretc
 The first night in Peru I camped on the coast north of Ilo. Then came the long ride up the
 Panamericana, which follows the whole coast.
 
-![My camp north of Ilo]({{ '/assets/images/peru/camp-north-of-ilo.jpg' | relative_url }})
+{% include photo.html src="peru/camp-north-of-ilo" alt="My camp north of Ilo" %}
 
-![The Panamericana along the southern coast]({{ '/assets/images/peru/panamericana-south-coast.jpg' | relative_url }})
+{% include photo.html src="peru/panamericana-south-coast" alt="The Panamericana along the southern coast" %}
 
 The next camp was just after leaving Nazca towards Ica.
 
@@ -82,7 +82,7 @@ but by now I was used to it.
 On the way up from Lima towards the Andes, before I reached my camp, the valley below me was
 full of clouds.
 
-![Clouds in the valley above Lima]({{ '/assets/images/peru/clouds-in-the-valley-above-lima.jpg' | relative_url }})
+{% include photo.html src="peru/clouds-in-the-valley-above-lima" alt="Clouds in the valley above Lima" %}
 
 I camped very close to a small lake that the map calls Laguna Mariac. It was probably the
 coldest night I spent in Latin America; in the morning the puddles were frozen. I was also
@@ -93,7 +93,7 @@ with my synthetic down jacket, so I could at least sleep a little.
 
 That night the left mirror of my bike broke, probably because of the cold.
 
-![Frost on my tent in the morning]({{ '/assets/images/peru/frozen-camp-in-the-puna.jpg' | relative_url }})
+{% include photo.html src="peru/frozen-camp-in-the-puna" alt="Frost on my tent in the morning" %}
 
 ## Down to the Amazon
 
@@ -101,7 +101,7 @@ I rode straight through Huánuco, Tingo María and Tarapoto, stopping only to re
 want to spend more time in the region than necessary, and I wanted to reach Yurimaguas as
 soon as possible. My last camp before Yurimaguas was just after leaving Tocache.
 
-![My camp after Tocache]({{ '/assets/images/peru/camp-after-tocache.jpg' | relative_url }})
+{% include photo.html src="peru/camp-after-tocache" alt="My camp after Tocache" %}
 
 Yurimaguas is not a special town, but it is already in the Amazon lowlands, and I enjoyed
 seeing how different it was from the Peruvian coast and mountains I knew so far. I left the

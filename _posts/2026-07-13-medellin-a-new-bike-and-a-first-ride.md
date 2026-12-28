@@ -69,7 +69,7 @@ Himalayan, and it struggled much less on those climbs and in the wind
 
 ## Getting to know Medellín
 
-![A colourful street-art wall in Comuna 13]({{ '/assets/images/colombia/medellin-comuna-13-mural.jpg' | relative_url }})
+{% include photo.html src="colombia/medellin-comuna-13-mural" alt="A colourful street-art wall in Comuna 13" %}
 
 Comuna 13 was the best start I could have had. I went with Zippy Tours. The guide spoke
 very openly and told us things you wouldn't easily learn otherwise, and kept us out of the
@@ -83,20 +83,20 @@ On 10 July I rode up to Mirador El Cielo. For me that was an experience in itsel
 never ridden a motorcycle up anything that steep. Medellín is full of hills like that, but
 I had only just got my licence, in a place that is basically flat.
 
-![Mirador El Cielo, looking over Medellín]({{ '/assets/images/colombia/medellin-mirador-el-cielo.jpg' | relative_url }})
+{% include photo.html src="colombia/medellin-mirador-el-cielo" alt="Mirador El Cielo, looking over Medellín" %}
 
 ## Santa Fe de Antioquia
 
 On 11 July I took the bike out of the city for the first time, to Santa Fe de Antioquia,
 mainly to get used to it. On the way I stopped on the old suspension bridge over the Cauca.
 
-![The motorcycle on the Puente de Occidente over the Río Cauca]({{ '/assets/images/colombia/puente-de-occidente-bike.jpg' | relative_url }})
+{% include photo.html src="colombia/puente-de-occidente-bike" alt="The motorcycle on the Puente de Occidente over the Río Cauca" %}
 
 The town was close to too touristy for my taste. The museum was good, though I felt
 I'd need to read up on Antioquia's independence to really understand it. I skipped the
 filigree jewellery shops: they're there to sell.
 
-![The fountain on the main square of Santa Fe de Antioquia]({{ '/assets/images/colombia/santa-fe-de-antioquia-fountain.jpg' | relative_url }})
+{% include photo.html src="colombia/santa-fe-de-antioquia-fountain" alt="The fountain on the main square of Santa Fe de Antioquia" %}
 
 ## The memory museum and La Romera
 
@@ -111,9 +111,9 @@ are well documented. Instead, on the holiday Monday, I took the metro and a bus 
 Ecológico La Romera above Sabaneta. The climb is very steep, and it was hot. A young hiker
 from New York who joined me had a hard time getting up.
 
-![Looking up a tall tree in Parque Ecológico La Romera]({{ '/assets/images/colombia/la-romera-tree.jpg' | relative_url }})
+{% include photo.html src="colombia/la-romera-tree" alt="Looking up a tall tree in Parque Ecológico La Romera" %}
 
 Then I planned the next weeks: about a month left in Colombia, the Caribbean ruled out
 because of the heat, and a first leg north-east towards Santander.
 
-![A delivery rider in Medellín carrying an oversized delivery box]({{ '/assets/images/colombia/medellin-delivery-rider.jpg' | relative_url }})
+{% include photo.html src="colombia/medellin-delivery-rider" alt="A delivery rider in Medellín carrying an oversized delivery box" %}

@@ -20,7 +20,7 @@ The tunnels, like the whole road, were very dusty. Behind trucks in a tunnel I c
 anything for the dust they raised, so I tried to stay just close enough to see their rear
 lights and follow them.
 
-![Waiting at a tunnel in the Cañón del Pato]({{ '/assets/images/peru/canon-del-pato-tunnel.jpg' | relative_url }})
+{% include photo.html src="peru/canon-del-pato-tunnel" alt="Waiting at a tunnel in the Cañón del Pato" %}
 
 ## Laguna Parón
 
@@ -31,7 +31,7 @@ cover it. I gave up at about -8.98493, -77.65714, where the path got so steep an
 that I was afraid of falling down the slope. The walk was worth it, but to reach the end
 of the lake you probably need better equipment and a group.
 
-![Laguna Parón with Artesonraju]({{ '/assets/images/peru/laguna-paron-artesonraju.jpg' | relative_url }})
+{% include photo.html src="peru/laguna-paron-artesonraju" alt="Laguna Parón with Artesonraju" %}
 
 ## A dog bite on the Parón road
 
@@ -57,7 +57,7 @@ From Carhuaz I rode over Punta Olímpica, through the tunnel to Chacas. It is a 
 ride through a region of snowy peaks and glaciers, which you don't see so easily in other
 parts of Peru.
 
-![Glaciers along the Punta Olímpica road]({{ '/assets/images/peru/punta-olimpica-glacier.jpg' | relative_url }})
+{% include photo.html src="peru/punta-olimpica-glacier" alt="Glaciers along the Punta Olímpica road" %}
 
 ## Chavín de Huántar
 
@@ -67,7 +67,7 @@ survive in only a few places, and the most interesting pieces could only be seen
 distance, which spoiled them for me. I skipped the museum in Chavín, as I had understood
 that the best Chavín pieces are in Lima.
 
-![A stone portal at Chavín]({{ '/assets/images/peru/chavin-portal.jpg' | relative_url }})
+{% include photo.html src="peru/chavin-portal" alt="A stone portal at Chavín" %}
 
 Then I rode south past Querococha, over the puna and back down to the coast.
 
@@ -82,7 +82,7 @@ tourists ([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#per
 explained interesting things, but in rather elaborate Spanish, so I missed many of the points. And
 the only part of the site really worth seeing was the one building with all the reliefs.
 
-![Reliefs of human figures at Vichama]({{ '/assets/images/peru/vichama-reliefs.jpg' | relative_url }})
+{% include photo.html src="peru/vichama-reliefs" alt="Reliefs of human figures at Vichama" %}
 
 ## Caral
 
@@ -95,7 +95,7 @@ land traffickers
 ([La República interview, May 2025](https://larepublica.pe/sociedad/2025/05/04/ruth-shady-el-impacto-de-una-bala-es-terrible-yo-se-lo-que-significa-ese-dolor-hnews-286860),
 checked 13 December 2026).
 
-![The main pyramid at Caral]({{ '/assets/images/peru/caral-pyramid.jpg' | relative_url }})
+{% include photo.html src="peru/caral-pyramid" alt="The main pyramid at Caral" %}
 
 I skipped Áspero, the third site of the Caral group: it would have meant riding quite a
 way back, and after Caral it probably wouldn't have overwhelmed me.
@@ -106,7 +106,7 @@ The next day I took the old Panamericana towards Lima. It wasn't especially exci
 mostly runs along the shore below big sand hills. Before entering Lima I stopped in Ancón
 for a ceviche with chicha morada.
 
-![The bike on the old Panamericana below the sand cliffs]({{ '/assets/images/peru/old-panamericana-bike.jpg' | relative_url }})
+{% include photo.html src="peru/old-panamericana-bike" alt="The bike on the old Panamericana below the sand cliffs" %}
 
 ## A week in Lima
 
@@ -128,14 +128,14 @@ introduction to Peruvian history, including the struggle for independence. Here 
 saw the Estela Raimondi, the carved Chavín stone I had missed at Chavín. The textiles were
 the surprise, among them a Nasca cotton cloth embroidered with feathers.
 
-![The Estela Raimondi at the national museum]({{ '/assets/images/peru/lima-museo-nacional-estela-raimondi.jpg' | relative_url }})
+{% include photo.html src="peru/lima-museo-nacional-estela-raimondi" alt="The Estela Raimondi at the national museum" %}
 
 ## Mateo Salado
 
 Mateo Salado, an adobe pyramid complex in the middle of the city, took me about 45 minutes.
 It didn't do much for me, as I had already seen so many ruins before reaching Lima.
 
-![Mateo Salado with the city behind it]({{ '/assets/images/peru/lima-mateo-salado.jpg' | relative_url }})
+{% include photo.html src="peru/lima-mateo-salado" alt="Mateo Salado with the city behind it" %}
 
 ## Museo Larco
 
@@ -144,7 +144,7 @@ through the storerooms quickly, as they were mostly repetitive. The erotic secti
 somewhat disappointing: it explained the cultural background well, but I had expected more
 variety.
 
-![Two Salinar bottles showing a man and a woman; the label says one depicts a sexual act linked to fertility]({{ '/assets/images/peru/lima-larco-salinar-couple.jpg' | relative_url }})
+{% include photo.html src="peru/lima-larco-salinar-couple" alt="Two Salinar bottles showing a man and a woman; the label says one depicts a sexual act linked to fertility" %}
 
 ## Lugar de la Memoria (LUM)
 
@@ -161,4 +161,4 @@ textiles were made. The labels are in Spanish, English and Japanese, but sometim
 little about origin and date. If textiles interest you, see them in Lima: I hardly saw
 anything like them anywhere else on my journey from Colombia.
 
-![A textile with a stepped pattern at the Museo Amano]({{ '/assets/images/peru/lima-amano-stepped-textile.jpg' | relative_url }})
+{% include photo.html src="peru/lima-amano-stepped-textile" alt="A textile with a stepped pattern at the Museo Amano" %}

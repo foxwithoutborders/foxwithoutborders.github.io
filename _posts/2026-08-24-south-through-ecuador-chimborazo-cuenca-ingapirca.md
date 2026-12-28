@@ -12,9 +12,9 @@ From Quito I rode south on the road that passes Chimborazo. It was a nice ride,
 although in the upper section I rode into the clouds, and that stretch had lots of
 potholes.
 
-![Chimborazo in the clouds]({{ '/assets/images/ecuador/el-arenal-chimborazo-clouds.jpg' | relative_url }})
+{% include photo.html src="ecuador/el-arenal-chimborazo-clouds" alt="Chimborazo in the clouds" %}
 
-![The road and Chimborazo]({{ '/assets/images/ecuador/el-arenal-panorama.jpg' | relative_url }})
+{% include photo.html src="ecuador/el-arenal-panorama" alt="The road and Chimborazo" %}
 
 At this altitude on the Pacific slope of the Andes, I was surprised to spend much of the
 ride in what seemed to be cloud, with light but steady rain. I stayed
@@ -28,15 +28,15 @@ were only in Spanish.
 One display claimed to show axes made of bronze, which would mean they had metal tools
 before the Spanish arrived.
 
-![Axes in a display case]({{ '/assets/images/ecuador/pumapungo-axes.jpg' | relative_url }})
+{% include photo.html src="ecuador/pumapungo-axes" alt="Axes in a display case" %}
 
 The most unusual things there were the shrunken heads.
 
-![A shrunken head with feathers]({{ '/assets/images/ecuador/pumapungo-shrunken-head.jpg' | relative_url }})
+{% include photo.html src="ecuador/pumapungo-shrunken-head" alt="A shrunken head with feathers" %}
 
 Behind the museum are the ruins and terraces of the old site.
 
-![Terraces behind the museum]({{ '/assets/images/ecuador/pumapungo-terraces.jpg' | relative_url }})
+{% include photo.html src="ecuador/pumapungo-terraces" alt="Terraces behind the museum" %}
 
 ## A mechanic in Cuenca
 
@@ -61,7 +61,7 @@ Cojitambo was a nice walk up the hill, but again a ruin, and I would see plenty 
 in that style later in Peru. A tourism text had described mortar between the stones; I
 couldn't see any on these walls.
 
-![The view from Cojitambo, with a rainbow]({{ '/assets/images/ecuador/cojitambo-view-rainbow.jpg' | relative_url }})
+{% include photo.html src="ecuador/cojitambo-view-rainbow" alt="The view from Cojitambo, with a rainbow" %}
 
 Around 6 pm I tried the Complejo Arqueológico Coyoctor. The site is signposted, but a
 gate was closed, with a small unattended office behind it. No opening hours were shown,
@@ -72,8 +72,8 @@ given me the impression that it was open land.
 
 Ingapirca was nice for a short visit, as my guesthouse was close by anyway.
 
-![The Ingapirca site from above]({{ '/assets/images/ecuador/ingapirca-site.jpg' | relative_url }})
+{% include photo.html src="ecuador/ingapirca-site" alt="The Ingapirca site from above" %}
 
-![The oval platform at Ingapirca]({{ '/assets/images/ecuador/ingapirca-oval-temple.jpg' | relative_url }})
+{% include photo.html src="ecuador/ingapirca-oval-temple" alt="The oval platform at Ingapirca" %}
 
 From there I rode on to the border with Peru; that is the next story.
