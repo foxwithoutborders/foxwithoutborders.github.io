@@ -4,6 +4,8 @@ title: When the bike won't start
 permalink: /planning/when-the-bike-wont-start/
 description: "Starting problems with a fuel-injected Suzuki V-Strom 250 SX: the tip-over sensor after a fall, and why not to touch the throttle while starting."
 group: "Keeping the bike running"
+order: 6
+summary: "The tip-over sensor after a fall, and the throttle while starting."
 ---
 
 Starting problems I had with a fuel-injected Suzuki V-Strom 250 SX, and what solved them.

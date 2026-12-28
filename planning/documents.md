@@ -3,7 +3,9 @@ layout: page
 title: Documents
 permalink: /planning/documents/
 description: "Documents on a 2026 motorcycle trip from Colombia to Argentina and back: riding on a foreign licence with an International Driving Permit."
-group: "On the road"
+group: "Before you go"
+order: 1
+summary: "Riding on a foreign licence with an International Driving Permit."
 ---
 
 Notes on the personal and vehicle documents used on the road.

@@ -3,7 +3,9 @@ layout: page
 title: Buying a motorcycle in Colombia
 permalink: /planning/buying-a-motorcycle-in-colombia/
 description: "Buying and registering a new motorcycle in Colombia as a foreign tourist in 2026: RUNT registration, name spelling, dealer claims, costs and documents."
-group: "Buying and selling the bike"
+group: "Buying and selling a motorcycle in Colombia"
+order: 1
+summary: "Registering a new bike as a foreign tourist: RUNT, name spelling, dealer claims."
 ---
 
 How I bought and registered a new motorcycle in Colombia as a foreign tourist in July 2026.

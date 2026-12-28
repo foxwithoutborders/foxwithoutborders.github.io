@@ -2,7 +2,9 @@
 layout: page
 title: Buying gear
 permalink: /planning/buying-gear/
-group: "On the road"
+group: "Before you go"
+order: 2
+summary: "Crash bar, phone mount, helmet, gloves, rain jacket and tent, with prices."
 description: "Riding gear and accessories for a motorcycle trip, bought in Medellín and Lima in 2026: crash bar, phone mount, helmet, gloves, rain jacket and tent, priced."
 redirect_from:
   - /planning/buying-gear-in-colombia/

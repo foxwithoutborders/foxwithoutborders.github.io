@@ -7,10 +7,11 @@ description: "Practical notes for a motorcycle trip through South America: buyin
 
 Notes that apply across countries rather than to one of them.
 
-{% assign groups = "Buying and selling the bike|Keeping the bike running|Riding|On the road" | split: "|" %}
+{% assign groups = "Before you go|Buying and selling a motorcycle in Colombia|Costs|Riding|On the road|Keeping the bike running" | split: "|" %}
 {% for g in groups %}
 ## {{ g }}
 
-{% assign notes = site.pages | where: "group", g | sort: "title" %}{% for p in notes %}- [{{ p.title }}]({{ p.url | relative_url }})
-{% endfor %}
+{% assign notes = site.pages | where: "group", g | sort: "order", "last" %}{% assign servicing_done = false %}{% for p in notes %}{% if p.servicing %}{% unless servicing_done %}{% assign servicing_done = true %}{% assign shops = notes | where_exp: "n", "n.servicing" %}- **Servicing the bike:** {% for s in shops %}[{{ s.servicing }}]({{ s.url | relative_url }}){% unless forloop.last %} · {% endunless %}{% endfor %}
+{% endunless %}{% else %}- **[{{ p.title }}]({{ p.url | relative_url }})**{% if p.summary %}: {{ p.summary }}{% endif %}
+{% endif %}{% endfor %}
 {% endfor %}

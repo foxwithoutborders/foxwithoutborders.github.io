@@ -2,7 +2,9 @@
 layout: page
 title: What a day cost, country by country
 permalink: /planning/what-a-day-cost/
-group: "On the road"
+group: "Costs"
+order: 1
+summary: "An average day in each country, everything included."
 description: "What an average day cost on a 2026 motorcycle trip through Colombia, Ecuador, Peru, Chile and Argentina, everything included, from my own payments."
 ---
 

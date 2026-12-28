@@ -4,6 +4,8 @@ title: Riding down mountains
 permalink: /planning/riding-down-mountains/
 description: "Riding long Andean descents on a small motorcycle: using the engine, not just the brakes, front brake pads that wear fast, and steep mud."
 group: "Riding"
+order: 3
+summary: "Long Andean descents: engine braking, brake pads, steep mud."
 ---
 
 How I learned to ride the long Andean descents on a small motorcycle.

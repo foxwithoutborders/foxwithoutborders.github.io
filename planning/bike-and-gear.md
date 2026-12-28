@@ -2,7 +2,9 @@
 layout: page
 title: The bike and what I carried
 permalink: /planning/bike-and-gear/
-group: "On the road"
+group: "Before you go"
+order: 3
+summary: "Two bags, riding gear and layers, camping kit, tools, and what I'd leave at home."
 description: "What I rode and carried on a 2026 motorcycle trip through South America: two bags, riding gear and layers, camping kit, tools, and what I'd leave at home."
 ---
 
