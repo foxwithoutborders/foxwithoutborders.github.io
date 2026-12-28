@@ -4,6 +4,8 @@ title: Finding a bed
 permalink: /planning/finding-a-bed/
 description: "Finding a bed on a motorcycle trip through Latin America in 2026: a base for a week, a safe place for the bike, where to look, and wild camping."
 group: "On the road"
+order: 3
+summary: "A base for a week, a safe place for the bike, where to look, wild camping."
 ---
 
 How I found places to sleep on a motorcycle trip through Latin America.

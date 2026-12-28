@@ -3,7 +3,9 @@ layout: page
 title: Paying for a vehicle in cash
 permalink: /planning/paying-for-a-vehicle-in-cash/
 description: "Paying for a motorcycle in Colombia in cash in 2026 when transfers from abroad failed: ATM limits and fees, rotating cards, and getting a receipt."
-group: "Buying and selling the bike"
+group: "Buying and selling a motorcycle in Colombia"
+order: 2
+summary: "When transfers from abroad failed: cash machine limits and fees, and a receipt."
 ---
 
 How I paid for a motorcycle in Colombia when no bank transfer would go through.

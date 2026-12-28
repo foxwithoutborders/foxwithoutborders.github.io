@@ -3,7 +3,9 @@ layout: page
 title: Selling a motorcycle in Colombia as a foreigner
 permalink: /planning/selling-a-motorcycle-in-colombia/
 description: "Selling a Colombian-registered motorcycle in Medellín in 2026 as a foreigner without a Colombian bank account: the rules, finding a buyer, getting paid."
-group: "Buying and selling the bike"
+group: "Buying and selling a motorcycle in Colombia"
+order: 3
+summary: "Selling in Medellín without a Colombian bank account: the rules, buyers, payment."
 ---
 
 How I sold a Colombian-registered Suzuki V-Strom 250 SX in Medellín in December 2026, as a
