@@ -3,4 +3,4 @@ A photo in two sizes. Screens up to 800 px wide (phones) always load the 800 px 
 whatever their pixel density; wider screens load the 1600 px original.
 Use: {% include photo.html src="argentina/ruta-j" alt="Ruta J along the Beagle Channel" %}
 {%- endcomment -%}
-<p><picture><source media="(max-width: 800px)" srcset="{{ '/assets/images/' | append: include.src | append: '-800.jpg' | relative_url }}"><img src="{{ '/assets/images/' | append: include.src | append: '.jpg' | relative_url }}" alt="{{ include.alt }}" loading="lazy"></picture></p>
+<p><picture><source media="(max-width: 800px)" srcset="{{ '/assets/images/' | append: include.src | append: '-800.jpg' | relative_url }}"><img src="{{ '/assets/images/' | append: include.src | append: '.jpg' | relative_url }}" alt="{{ include.alt | escape }}" loading="lazy"></picture></p>
