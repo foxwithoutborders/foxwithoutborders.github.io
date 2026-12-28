@@ -24,8 +24,7 @@ h1, h2, h3, .page-heading, .post-title { font-weight: 700; letter-spacing: 0; }
 a:visited { color: $brand-color; }
 .site-title:visited { color: #1d1d1d; }
 .site-nav .page-link:visited { color: $text-color; }
-/* No underline in lists, tables, menus and boxes; only links inside running text are underlined. */
-.page-content p a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+/* No underlines: links are recognisable by the teal colour; an underline appears only when pointing at a link. */
 a:hover { color: darken($brand-color, 10%); text-decoration: underline; }
 
 /* Home page */
