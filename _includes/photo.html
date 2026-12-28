@@ -1,0 +1,5 @@
+{%- comment -%}
+A photo in two sizes: phones load the 800 px copy (name-800.jpg), larger screens the 1600 px original.
+Use: {% include photo.html src="argentina/ruta-j" alt="Ruta J along the Beagle Channel" %}
+{%- endcomment -%}
+<p><img src="{{ '/assets/images/' | append: include.src | append: '-800.jpg' | relative_url }}" srcset="{{ '/assets/images/' | append: include.src | append: '-800.jpg' | relative_url }} 800w, {{ '/assets/images/' | append: include.src | append: '.jpg' | relative_url }} 1600w" sizes="(max-width: 800px) calc(100vw - 30px), 740px" alt="{{ include.alt }}" loading="lazy"></p>
