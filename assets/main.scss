@@ -5,12 +5,14 @@
 
 /* Home page */
 .hero img { width: 100%; height: auto; border-radius: 6px; display: block; }
-.start { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 30px; }
-.start a { display: block; padding: 14px 16px; border: 1px solid #e0e0e0; border-radius: 6px; color: inherit; }
+.start { display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 30px; }
+@media (min-width: 600px) { .start { grid-template-columns: repeat(3, 1fr); } }
+.start a { display: block; padding: 12px 16px; border: 1px solid #e0e0e0; border-radius: 6px; color: inherit; }
 .start a:hover { border-color: #2a7ae2; text-decoration: none; }
 .start strong { display: block; color: #2a7ae2; font-size: 1.1em; margin-bottom: 4px; }
 .start span { font-size: 0.9em; color: #555; }
-.moments { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin-bottom: 30px; }
+.moments { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 30px; }
+@media (min-width: 600px) { .moments { grid-template-columns: repeat(3, 1fr); } }
 .moment { display: block; color: inherit; }
 .moment:hover { text-decoration: none; }
 .moment img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; display: block; }

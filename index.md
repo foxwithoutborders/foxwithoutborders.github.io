@@ -25,13 +25,16 @@ felt like to be there. Most of the way I rode alone; for most of October a frien
 
 ## Most read
 
-- [What a day cost, country by country]({{ '/planning/what-a-day-cost/' | relative_url }})
-- [Buying a motorcycle in Colombia]({{ '/planning/buying-a-motorcycle-in-colombia/' | relative_url }})
-- [The bike and what I carried]({{ '/planning/bike-and-gear/' | relative_url }})
+{% assign most_read = "/planning/what-a-day-cost/|/planning/buying-a-motorcycle-in-colombia/|/planning/bike-and-gear/" | split: "|" %}{% for u in most_read %}{% assign p = site.pages | where: "url", u | first %}- **[{{ p.title }}]({{ p.url | relative_url }})**: {{ p.summary }}
+{% endfor %}
 
 ## Moments from the trip
 
 <div class="moments">
+<a class="moment" href="{{ '/2026/07/20/out-of-medellin-and-up-into-the-paramo.html' | relative_url }}">
+  <img src="{{ '/assets/images/home/guatape-reservoir-camp-800.jpg' | relative_url }}" srcset="{{ '/assets/images/home/guatape-reservoir-camp-800.jpg' | relative_url }} 800w, {{ '/assets/images/colombia/guatape-reservoir-camp.jpg' | relative_url }} 1600w" sizes="(max-width: 600px) 50vw, 240px" alt="Tent and motorcycle on the shore of the Guatapé reservoir" loading="lazy">
+  <span>A first night in the tent, on the Guatapé reservoir</span>
+</a>
 <a class="moment" href="{{ '/2026/11/04/ushuaia-to-santiago.html' | relative_url }}">
   <img src="{{ '/assets/images/home/lago-general-carrera-800.jpg' | relative_url }}" srcset="{{ '/assets/images/home/lago-general-carrera-800.jpg' | relative_url }} 800w, {{ '/assets/images/chile/lago-general-carrera.jpg' | relative_url }} 1600w" sizes="(max-width: 600px) 50vw, 240px" alt="Lago General Carrera on the Carretera Austral" loading="lazy">
   <span>Lago General Carrera on the Carretera Austral</span>
