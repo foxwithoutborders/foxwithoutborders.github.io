@@ -23,15 +23,15 @@ town, as too touristy.
 
 On Sunday morning I walked through the main archaeological park of San Agustín.
 
-![A statue framed by tree roots]({{ '/assets/images/colombia/san-agustin-statue-roots.jpg' | relative_url }})
+{% include photo.html src="colombia/san-agustin-statue-roots" alt="A statue framed by tree roots" %}
 
-![A guardian statue with fangs]({{ '/assets/images/colombia/san-agustin-fanged-guardian.jpg' | relative_url }})
+{% include photo.html src="colombia/san-agustin-fanged-guardian" alt="A guardian statue with fangs" %}
 
 San Agustín was what I had imagined Colombia's pre-Columbian cultures to look like before I
 arrived in the country. It looks like something out of a children's cartoon or an Indiana
 Jones film, but it is real and ancient.
 
-![Three statues standing under a stone slab]({{ '/assets/images/colombia/san-agustin-tomb-three-statues.jpg' | relative_url }})
+{% include photo.html src="colombia/san-agustin-tomb-three-statues" alt="Three statues standing under a stone slab" %}
 
 For lunch I rode to Isnos. The set lunch was very good, quickly served and fairly priced.
 There was space to leave the motorcycle right in front, but at Sunday lunchtime it got
@@ -40,9 +40,9 @@ really crowded.
 In the afternoon I saw the two other sites near Isnos, Alto de las Piedras and Alto de
 los Ídolos. A full day. In the evening it rained.
 
-![A slab with red paint at Alto de las Piedras]({{ '/assets/images/colombia/alto-de-las-piedras-painted-slab.jpg' | relative_url }})
+{% include photo.html src="colombia/alto-de-las-piedras-painted-slab" alt="A slab with red paint at Alto de las Piedras" %}
 
-![A stone coffin at Alto de los Ídolos]({{ '/assets/images/colombia/alto-de-los-idolos-stone-coffin.jpg' | relative_url }})
+{% include photo.html src="colombia/alto-de-los-idolos-stone-coffin" alt="A stone coffin at Alto de los Ídolos" %}
 
 ## The Trampolín de la Muerte
 
@@ -50,14 +50,14 @@ On Monday I rode south over the Trampolín de la Muerte, the mountain road betwe
 and San Francisco. Its name sounds frightening, but on Google Street View it had looked
 like a narrow but well-maintained gravel road, and that's what it was.
 
-![The gravel road of the Trampolín]({{ '/assets/images/colombia/trampolin-gravel-road.jpg' | relative_url }})
+{% include photo.html src="colombia/trampolin-gravel-road" alt="The gravel road of the Trampolín" %}
 
 It was a nice ride on a motorcycle, although I got wet feet crossing a small stream that
 a local on a lighter motorcycle crossed easily. For truck drivers it is probably genuinely
 dangerous. That is likely also why they tend to squeeze you slightly towards the edge when
 you pass: they are afraid of going over the edge themselves. Either way, it's not a road for riding in heavy rain.
 
-![A queue of motorbikes behind a truck on the narrow road]({{ '/assets/images/colombia/trampolin-queue.jpg' | relative_url }})
+{% include photo.html src="colombia/trampolin-queue" alt="A queue of motorbikes behind a truck on the narrow road" %}
 
 I didn't have to wait long behind trucks. In Colombia motorcyclists commonly squeeze
 through the smallest gaps in traffic.
@@ -82,6 +82,6 @@ English. Contrary to its name, it was only half about gold; it showed a lot more
 the rest of those cultures than
 [the one in Bogotá]({{ '/2026/08/02/a-sunday-in-bogota-two-museums.html' | relative_url }}).
 
-![Small ceramic heads]({{ '/assets/images/colombia/pasto-museo-del-oro-heads.jpg' | relative_url }})
+{% include photo.html src="colombia/pasto-museo-del-oro-heads" alt="Small ceramic heads" %}
 
 From Pasto I rode on to the border with Ecuador; that is the next story.

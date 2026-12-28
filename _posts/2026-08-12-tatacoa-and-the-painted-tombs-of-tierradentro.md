@@ -10,7 +10,7 @@ After the chaos on the Nevados road
 ([the story before this one](/2026/08/10/a-week-near-ulloa-and-an-earthquake.html)) I
 rode south to the Tatacoa desert and camped there for the night.
 
-![The tent and motorcycle in the Tatacoa desert at dawn]({{ '/assets/images/colombia/tatacoa-camp.jpg' | relative_url }})
+{% include photo.html src="colombia/tatacoa-camp" alt="The tent and motorcycle in the Tatacoa desert at dawn" %}
 
 The desert was a big disappointment: a pure tourist trap, and there are plenty of more
 impressive deserts further south. There was some litter at my camp spot, which I hadn't
@@ -48,20 +48,20 @@ The next morning I bought the two-day ticket
 the tomb sites, was closed that day because of the presence of armed groups in the
 region.
 
-![A stone head in the Museo Arqueológico]({{ '/assets/images/colombia/tierradentro-museum-stone-head.jpg' | relative_url }})
+{% include photo.html src="colombia/tierradentro-museum-stone-head" alt="A stone head in the Museo Arqueológico" %}
 
 I saw the Museo Arqueológico, Segovia and El Duende in two hours; by 11 am I was done.
 The tombs are dug into the hill, and you climb down into painted chambers.
 
-![A painted ceiling in one of the tombs]({{ '/assets/images/colombia/tierradentro-tomb-ceiling.jpg' | relative_url }})
+{% include photo.html src="colombia/tierradentro-tomb-ceiling" alt="A painted ceiling in one of the tombs" %}
 
 Then park security told me there was no loop: El Tablón could only be reached and left by
 the same path. The Museo Etnográfico was closed for maintenance. So I walked to
 Alto de San Andrés and to El Tablón.
 
-![A column painted in red and black]({{ '/assets/images/colombia/tierradentro-tomb-red-column.jpg' | relative_url }})
+{% include photo.html src="colombia/tierradentro-tomb-red-column" alt="A column painted in red and black" %}
 
-![A stone statue at El Tablón]({{ '/assets/images/colombia/tierradentro-el-tablon-statue.jpg' | relative_url }})
+{% include photo.html src="colombia/tierradentro-el-tablon-statue" alt="A stone statue at El Tablón" %}
 
 The locals were friendly and repeatedly offered me a lift on their motorbikes. I never
 took one: after so much time on the motorcycle I was happy to walk.

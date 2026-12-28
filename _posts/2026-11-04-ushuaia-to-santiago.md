@@ -12,7 +12,7 @@ I would have liked to take the TABSA ferry north from Puerto Natales, but I was 
 get a place for the bike. So I rode back the way I had come, across the Strait of Magellan
 again.
 
-![The ferry at the Strait of Magellan]({{ '/assets/images/argentina/strait-of-magellan-ferry.jpg' | relative_url }})
+{% include photo.html src="argentina/strait-of-magellan-ferry" alt="The ferry at the Strait of Magellan" %}
 
 On the way north from Ushuaia I also saw a rhea with its young running beside the road.
 That night I camped again next to my spot from the way south, for fear of the pumas.
@@ -22,12 +22,12 @@ That night I camped again next to my spot from the way south, for fear of the pu
 The national park next to my camps was Monte León, where pumas attack the penguins. That is
 also why I saw many dead penguins rotting on the ground.
 
-![A Magellanic penguin in Monte León]({{ '/assets/images/argentina/monte-leon-penguin.jpg' | relative_url }})
+{% include photo.html src="argentina/monte-leon-penguin" alt="A Magellanic penguin in Monte León" %}
 
 Further north, a skunk crossed my path. I was impressed by how it defended itself, stamping
 its front feet.
 
-![The skunk]({{ '/assets/images/argentina/skunk.jpg' | relative_url }})
+{% include photo.html src="argentina/skunk" alt="The skunk" %}
 
 ## Cueva de las Manos
 
@@ -35,7 +35,7 @@ The visit to the Cueva de las Manos was guided and not expensive
 ([what it cost]({{ '/planning/what-things-cost/' | relative_url }}#argentina-entrance-fees)),
 and the guide explained a lot.
 
-![Hands at the Cueva de las Manos]({{ '/assets/images/argentina/cueva-de-las-manos-hands.jpg' | relative_url }})
+{% include photo.html src="argentina/cueva-de-las-manos-hands" alt="Hands at the Cueva de las Manos" %}
 
 ## Paso Roballos and a crash
 
@@ -45,19 +45,19 @@ swerving badly from left to right, and in the end I lost control and had quite a
 Luckily my riding gear kept me from serious injury, and apart from a few new scratches the
 bike wasn't really damaged.
 
-![The gravel road towards Paso Roballos]({{ '/assets/images/argentina/road-to-paso-roballos.jpg' | relative_url }})
+{% include photo.html src="argentina/road-to-paso-roballos" alt="The gravel road towards Paso Roballos" %}
 
 I reached the border late and nearly had to spend the night between the two posts
 ([Chile page]({{ '/countries/chile/' | relative_url }}#paso-roballos-from-argentina)). In the
 end I got through, but I couldn't make it to Cochrane that night, which turned out well, as
 I could camp in this beautiful region.
 
-![My camp after Paso Roballos]({{ '/assets/images/chile/camp-after-roballos.jpg' | relative_url }})
+{% include photo.html src="chile/camp-after-roballos" alt="My camp after Paso Roballos" %}
 
 The next morning a guanaco let me come quite close. It was the only one I saw that was so
 used to people; guanacos are usually the shyest of the camelids in Latin America.
 
-![A guanaco above a turquoise river]({{ '/assets/images/chile/guanaco-turquoise-river.jpg' | relative_url }})
+{% include photo.html src="chile/guanaco-turquoise-river" alt="A guanaco above a turquoise river" %}
 
 ## The Carretera Austral
 
@@ -68,27 +68,27 @@ trucks to overtake and many roadworks holding up the traffic. At one spot I met 
 Brazilians whose camper van had slid down a slope beside the gravel road the evening
 before, when they lost control of it; a truck was pulling it out.
 
-![Lago General Carrera]({{ '/assets/images/chile/lago-general-carrera.jpg' | relative_url }})
+{% include photo.html src="chile/lago-general-carrera" alt="Lago General Carrera" %}
 
 At the end I took the bimodal ferry from Caleta Gonzalo through the night
 ([Chile page]({{ '/countries/chile/' | relative_url }}#the-bimodal-ferry-from-caleta-gonzalo)),
 and the next morning the next ferry, from Caleta Puelche to La Arena.
 
-![On the ferry at dusk]({{ '/assets/images/chile/bimodal-ferry-night.jpg' | relative_url }})
+{% include photo.html src="chile/bimodal-ferry-night" alt="On the ferry at dusk" %}
 
 ## Sea lions on the coast
 
 At Cobquecura there were many sea lions on the rock and swimming around it, but they
 wouldn't come any closer.
 
-![The sea lion colony at Cobquecura]({{ '/assets/images/chile/cobquecura-sea-lions.jpg' | relative_url }})
+{% include photo.html src="chile/cobquecura-sea-lions" alt="The sea lion colony at Cobquecura" %}
 
 Further along the coast, next to a free community campground, I found a young sea lion on
 the beach at sunset. It was a surprise, as I could get very close. But it was probably just
 exhausted from trying to reach the colony nearby, so getting that close wasn't my smartest
 idea: in the end it got scared and swam off again, exhausted as it was.
 
-![The young sea lion on the beach]({{ '/assets/images/chile/young-sea-lion.jpg' | relative_url }})
+{% include photo.html src="chile/young-sea-lion" alt="The young sea lion on the beach" %}
 
 From there I rode on to Santiago, where I again used Waze to avoid the toll roads into the
 city ([Chile page]({{ '/countries/chile/' | relative_url }}#tolls-around-santiago)).

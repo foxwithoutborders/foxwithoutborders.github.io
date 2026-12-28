@@ -5,7 +5,7 @@ description: "A free notebook of overland travel: a 2026 motorcycle loop from Me
 ---
 
 <a class="hero" href="{{ '/2026/09/09/ancash-mountains-canon-del-pato-paron-punta-olimpica-chavin.html' | relative_url }}">
-  <img src="{{ '/assets/images/home/laguna-paron-artesonraju-800.jpg' | relative_url }}" srcset="{{ '/assets/images/home/laguna-paron-artesonraju-800.jpg' | relative_url }} 800w, {{ '/assets/images/peru/laguna-paron-artesonraju.jpg' | relative_url }} 1600w" sizes="(max-width: 800px) 100vw, 740px" alt="Laguna Parón with Artesonraju, Peru">
+  <picture><source media="(max-width: 800px)" srcset="{{ '/assets/images/home/laguna-paron-artesonraju-800.jpg' | relative_url }}"><img src="{{ '/assets/images/peru/laguna-paron-artesonraju.jpg' | relative_url }}" alt="Laguna Parón with Artesonraju, Peru"></picture>
 </a>
 
 **July to December 2026, five countries, about 38,000 km on a small 250 cc motorcycle:

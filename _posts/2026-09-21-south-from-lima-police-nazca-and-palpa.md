@@ -33,7 +33,7 @@ turned out to be really useful later, when snow closed my planned crossing
 Getting to Cahuachi was a nice ride on a desert gravel road. The site is well kept, but it
 is basically only walls.
 
-![The main pyramid at Cahuachi]({{ '/assets/images/peru/nazca-cahuachi.jpg' | relative_url }})
+{% include photo.html src="peru/nazca-cahuachi" alt="The main pyramid at Cahuachi" %}
 
 ## Museo Antonini
 
@@ -41,14 +41,14 @@ The Museo Antonini was nice too, although it showed me little that I hadn't seen
 They gave me a folder with English translations of the Spanish panels, but it was so much
 text that I didn't read it all.
 
-![An Early Nasca double-spout bottle with faces, and a small plate with an animal head, at the Museo Antonini]({{ '/assets/images/peru/nazca-antonini-nasca-bottle.jpg' | relative_url }})
+{% include photo.html src="peru/nazca-antonini-nasca-bottle" alt="An Early Nasca double-spout bottle with faces, and a small plate with an animal head, at the Museo Antonini" %}
 
 ## Chauchilla
 
 The Chauchilla cemetery was a rather depressing visit: you see how much the looters
 destroyed.
 
-![Mummies and pottery in a tomb at Chauchilla]({{ '/assets/images/peru/nazca-chauchilla-tomb.jpg' | relative_url }})
+{% include photo.html src="peru/nazca-chauchilla-tomb" alt="Mummies and pottery in a tomb at Chauchilla" %}
 
 ## Petroglifos de Chichictara
 
@@ -59,19 +59,19 @@ and with only that one unmarked path it is very hard to tell which petroglyphs a
 ancient and which were added later by imitators. For me it was a poor, disappointing visit
 and not worth the trip.
 
-![A petroglyph at Chichictara]({{ '/assets/images/peru/palpa-chichictara-petroglyph.jpg' | relative_url }})
+{% include photo.html src="peru/palpa-chichictara-petroglyph" alt="A petroglyph at Chichictara" %}
 
 ## The geoglyphs of Palpa and Nazca
 
 At Palpa, the Mirador de Llipata looks onto geoglyphs on the hillsides.
 
-![Geoglyphs on a hillside seen from the Mirador de Llipata]({{ '/assets/images/peru/palpa-llipata-geoglyphs.jpg' | relative_url }})
+{% include photo.html src="peru/palpa-llipata-geoglyphs" alt="Geoglyphs on a hillside seen from the Mirador de Llipata" %}
 
 Most geoglyphs can be seen for free. Near Nazca I still went up the paid Mirador de las
 Líneas tower, and was rather disappointed: the view wasn't much better
 ([entrance fees]({{ '/planning/what-things-cost/' | relative_url }}#peru-entrance-fees)).
 
-![Geoglyphs on a hill near Nazca, seen for free at sunset]({{ '/assets/images/peru/nazca-free-viewpoint-geoglyphs.jpg' | relative_url }})
+{% include photo.html src="peru/nazca-free-viewpoint-geoglyphs" alt="Geoglyphs on a hill near Nazca, seen for free at sunset" %}
 
 ## Up the PE-30A
 
@@ -85,11 +85,11 @@ and llamas, and sheep too. The road was very good, with only a few potholes, but
 fuel ([Peru page]({{ '/countries/peru/' | relative_url }}#fuel)). I would recommend it to any
 rider travelling through Peru.
 
-![A vicuña beside the road]({{ '/assets/images/peru/pe30a-vicuna.jpg' | relative_url }})
+{% include photo.html src="peru/pe30a-vicuna" alt="A vicuña beside the road" %}
 
-![Vicuñas at a pond, with snowy peaks behind]({{ '/assets/images/peru/pe30a-vicunas-pond-peaks.jpg' | relative_url }})
+{% include photo.html src="peru/pe30a-vicunas-pond-peaks" alt="Vicuñas at a pond, with snowy peaks behind" %}
 
-![Alpacas crossing the road in a village]({{ '/assets/images/peru/pe30a-alpacas-village.jpg' | relative_url }})
+{% include photo.html src="peru/pe30a-alpacas-village" alt="Alpacas crossing the road in a village" %}
 
 That night I stayed at a private campsite in a small village, and the next morning I rode
 on to the Cusco region, where I would spend a few days.

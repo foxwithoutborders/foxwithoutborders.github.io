@@ -11,7 +11,7 @@ countries: [peru]
 The slow boat was probably the best part of the whole trip to Iquitos and back. It was unlike
 anything I had experienced so far.
 
-![My hammock on the slow boat]({{ '/assets/images/peru/slow-boat-hammock.jpg' | relative_url }})
+{% include photo.html src="peru/slow-boat-hammock" alt="My hammock on the slow boat" %}
 
 The people on the boat were very relaxed. They chatted easily with me and with each other,
 and enjoyed the time the journey gave them. Already at the port in Yurimaguas I saw dolphins
@@ -20,7 +20,7 @@ pink river dolphin has no real dorsal fin, only a low ridge
 ([OBIS-SEAMAP – Amazon river dolphin](https://seamap.env.duke.edu/species/180407/html)). There
 were birds on the banks, but too far away to see well. And there was a lot of music on board.
 
-![The boat passing a sandbank]({{ '/assets/images/peru/slow-boat-sandbank.jpg' | relative_url }})
+{% include photo.html src="peru/slow-boat-sandbank" alt="The boat passing a sandbank" %}
 
 The boat stopped at villages regularly, long enough to buy a few things now and then. A
 Peruvian traveller on board took me and some other foreigners to village shops that sold
@@ -31,7 +31,7 @@ it. Only one evening did the wind make it a little chilly, so I wrapped the hamm
 I also recommend bringing a book or something else to do; I really enjoyed reading
 *The Wager*.
 
-![Sunset at the stop in Nauta]({{ '/assets/images/peru/slow-boat-nauta-sunset.jpg' | relative_url }})
+{% include photo.html src="peru/slow-boat-nauta-sunset" alt="Sunset at the stop in Nauta" %}
 
 What the boat costs, how long it took and what to bring are on the
 [Peru page]({{ '/countries/peru/' | relative_url }}#yurimaguas-and-iquitos-leaving-the-motorcycle-and-the-boats).
@@ -51,7 +51,7 @@ there were only a few manatees for visitors to see when I was there. They also h
 animals, some of the same kinds as at Pilpintuwasi, which are there because people mistreated
 them.
 
-![A manatee at CREA]({{ '/assets/images/peru/crea-manatee.jpg' | relative_url }})
+{% include photo.html src="peru/crea-manatee" alt="A manatee at CREA" %}
 
 ## Allpahuayo-Mishana
 
@@ -59,7 +59,7 @@ Further along the same road is the Allpahuayo-Mishana national reserve: real for
 than rescued animals. My guide was trained as a tropical engineer and ecologist and shaped
 the walk around my interest in medicinal plants, which was excellent.
 
-![A poison frog on my guide's finger]({{ '/assets/images/peru/allpahuayo-poison-frog.jpg' | relative_url }})
+{% include photo.html src="peru/allpahuayo-poison-frog" alt="A poison frog on my guide's finger" %}
 
 ## The fast boat back
 
@@ -68,4 +68,4 @@ around as on the slow boat. At the port in Nauta I had a fruit drink from a stre
 was contaminated with giardia, and I got diarrhoea; luckily there were toilets on board.
 Sitting so long and having to sleep in those seats was very uncomfortable after the hammock.
 
-![On the fast boat]({{ '/assets/images/peru/fast-boat-wake.jpg' | relative_url }})
+{% include photo.html src="peru/fast-boat-wake" alt="On the fast boat" %}

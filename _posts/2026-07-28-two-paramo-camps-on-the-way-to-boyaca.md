@@ -17,7 +17,7 @@ the rain. The gate was open and nobody was there to charge. Only one carload of
 Colombians came up that afternoon, in a small city car that coped with the mud on the dirt
 road.
 
-![The abandoned hut above Laguna El Salado]({{ '/assets/images/colombia/laguna-el-salado-hut.jpg' | relative_url }})
+{% include photo.html src="colombia/laguna-el-salado-hut" alt="The abandoned hut above Laguna El Salado" %}
 
 I camped at an abandoned hut about 40 m above the lake and used its roof to keep the tent
 out of the rain. It was cold and wet. In the morning the farmer had closed the gate for
@@ -31,11 +31,11 @@ I could camp by the stream. They said yes straight away. Their dogs kept me awak
 the night was very cold even in a good sleeping bag. But it was one of the most beautiful
 places I camped anywhere in Colombia.
 
-![Tent and motorcycle against the sunset near Susacón]({{ '/assets/images/colombia/susacon-camp-sunset.jpg' | relative_url }})
+{% include photo.html src="colombia/susacon-camp-sunset" alt="Tent and motorcycle against the sunset near Susacón" %}
 
 On 28 July I rode on into Boyacá, past Lago de Tota, to Sogamoso.
 
-![Lago de Tota seen from the hills]({{ '/assets/images/colombia/lago-de-tota.jpg' | relative_url }})
+{% include photo.html src="colombia/lago-de-tota" alt="Lago de Tota seen from the hills" %}
 
 ## Over the páramo to Charalá
 
@@ -43,9 +43,9 @@ On 29 July I rode from Sogamoso over the páramo to Charalá in Santander. Aroun
 was up at almost 4,000 m, among frailejones in flower and a whole forest of tall old
 ones.
 
-![A flowering frailejón with mountains behind]({{ '/assets/images/colombia/la-rusia-frailejon-flowers.jpg' | relative_url }})
+{% include photo.html src="colombia/la-rusia-frailejon-flowers" alt="A flowering frailejón with mountains behind" %}
 
-![A forest of tall frailejones]({{ '/assets/images/colombia/la-rusia-frailejon-forest.jpg' | relative_url }})
+{% include photo.html src="colombia/la-rusia-frailejon-forest" alt="A forest of tall frailejones" %}
 
 The bike surprised me up there: at almost 4,000 m it ran better than I had expected. But
 these mountain roads didn't allow fast riding anyway, so I didn't yet notice the lack of
@@ -62,7 +62,7 @@ rock as smooth as marble. It took me so long that I ended up riding in the dark.
 forest these conditions got very difficult, so I made a huge detour until I finally
 reached a paved road.
 
-![The motorcycle on a gravel road on the way back from Charalá]({{ '/assets/images/colombia/charala-gravel-road.jpg' | relative_url }})
+{% include photo.html src="colombia/charala-gravel-road" alt="The motorcycle on a gravel road on the way back from Charalá" %}
 
 ## Paz de Río and a rock art hunt near Tasco
 
@@ -88,7 +88,7 @@ opened. It didn't impress me. The reconstructed Temple of the Sun looked a bit l
 Disneyland to me, probably because I would much rather have seen the original. The one
 surprise inside was a shrunken head on display.
 
-![The reconstructed Temple of the Sun in Sogamoso]({{ '/assets/images/colombia/sogamoso-templo-del-sol.jpg' | relative_url }})
+{% include photo.html src="colombia/sogamoso-templo-del-sol" alt="The reconstructed Temple of the Sun in Sogamoso" %}
 
 Instead of the fastest road to Bogotá I rode via Tunja, Arcabuco and Villa de Leyva. In
 Villa de Leyva I had a menú del día in a small restaurant: soup or fruit, then a main. I
@@ -102,13 +102,13 @@ was lots of space, easy access and a great view over the lake. Some grass grows 
 which makes it more comfortable for a tent, but the grassy part slopes away from the view.
 A man who seemed to be the owner told me I could camp there.
 
-![The reservoir seen from the camp in the evening]({{ '/assets/images/colombia/reservoir-camp-view.jpg' | relative_url }})
+{% include photo.html src="colombia/reservoir-camp-view" alt="The reservoir seen from the camp in the evening" %}
 
 ## The Guavio reservoir and into Bogotá
 
 On 1 August I rode to the Guavio reservoir in the morning.
 
-![The Guavio reservoir deep in its valley]({{ '/assets/images/colombia/guavio-canyon.jpg' | relative_url }})
+{% include photo.html src="colombia/guavio-canyon" alt="The Guavio reservoir deep in its valley" %}
 
 For lunch I went to Ubalá. I found the restaurant I had picked, but no staff were around.
 On the way to Bogotá there were too many roadworks, so I only arrived around 6 pm.

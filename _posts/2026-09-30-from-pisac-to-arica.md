@@ -16,9 +16,9 @@ The road went via Espinar and Imata across the high puna. Part of it was gravel,
 probably just the normal road. Later came the volcanoes, and a long freight train beside
 the road.
 
-![A gravel road across the puna]({{ '/assets/images/peru/peru-puna-gravel-road.jpg' | relative_url }})
+{% include photo.html src="peru/peru-puna-gravel-road" alt="A gravel road across the puna" %}
 
-![Volcanoes on the way towards Arequipa]({{ '/assets/images/peru/peru-volcano-view.jpg' | relative_url }})
+{% include photo.html src="peru/peru-volcano-view" alt="Volcanoes on the way towards Arequipa" %}
 
 ## A beach camp gone wrong
 
@@ -33,9 +33,9 @@ So I just slept next to the road. The rain had stopped, so I slept in the open t
 but it started again in the night and I got wet once more. I only dried out riding to the
 border in the early morning sun.
 
-![The muddy bike at a fishing harbour the next morning]({{ '/assets/images/peru/peru-muddy-bike-fishing-boats.jpg' | relative_url }})
+{% include photo.html src="peru/peru-muddy-bike-fishing-boats" alt="The muddy bike at a fishing harbour the next morning" %}
 
-![Flowers on the slope beside the coast road]({{ '/assets/images/peru/peru-coast-flowers.jpg' | relative_url }})
+{% include photo.html src="peru/peru-coast-flowers" alt="Flowers on the slope beside the coast road" %}
 
 ## Into Chile at Chacalluta
 
@@ -53,4 +53,4 @@ where they were found. The museum I visited the next day, though, turned out to 
 exceptional, with a very good insight into the Chinchorro culture
 ([the next story]({{ '/2026/10/02/northern-chile-azapa-chacabuco-desierto-florido.html' | relative_url }})).
 
-![Chinchorro remains at the Museo de Sitio Colón 10]({{ '/assets/images/chile/arica-colon-10-chinchorro.jpg' | relative_url }})
+{% include photo.html src="chile/arica-colon-10-chinchorro" alt="Chinchorro remains at the Museo de Sitio Colón 10" %}

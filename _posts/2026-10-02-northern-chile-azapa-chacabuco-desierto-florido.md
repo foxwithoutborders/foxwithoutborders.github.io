@@ -15,7 +15,7 @@ with a QR code, comes in many languages and isn't boring at all, with short expl
 what is in each display case. And don't skip the second building: there is still a lot to
 see after the first one.
 
-![Chinchorro mummies at the Azapa museum]({{ '/assets/images/chile/azapa-chinchorro-mummies.jpg' | relative_url }})
+{% include photo.html src="chile/azapa-chinchorro-mummies" alt="Chinchorro mummies at the Azapa museum" %}
 
 ## Waiting for hours at the roadworks
 
@@ -35,16 +35,16 @@ museum explains a lot about the saltpeter industry, left me with the impression 
 whole Pinochet era is still something part of Chilean society struggles to view
 objectively.
 
-![A street of the former saltpeter town of Chacabuco]({{ '/assets/images/chile/chacabuco-street.jpg' | relative_url }})
+{% include photo.html src="chile/chacabuco-street" alt="A street of the former saltpeter town of Chacabuco" %}
 
 ## Mano del Desierto
 
 The Mano del Desierto was nice for a photo, a bit like the Eiffel Tower, as it simply goes
 with travelling through the Atacama Desert. But it is certainly not an important sight.
 
-![The Mano del Desierto]({{ '/assets/images/chile/mano-del-desierto.jpg' | relative_url }})
+{% include photo.html src="chile/mano-del-desierto" alt="The Mano del Desierto" %}
 
-![Stars over my camp on the night of 3 October]({{ '/assets/images/chile/atacama-stars-camp.jpg' | relative_url }})
+{% include photo.html src="chile/atacama-stars-camp" alt="Stars over my camp on the night of 3 October" %}
 
 ## The flowering desert
 
@@ -52,14 +52,14 @@ The flowers were a lovely experience, especially where there were more colours t
 purple. But I was still a little early; two weeks later would probably have been better. At
 the time, the best flowers were a little south of Puerto Viejo.
 
-![Flowers in the desert]({{ '/assets/images/chile/desierto-florido-1.jpg' | relative_url }})
+{% include photo.html src="chile/desierto-florido-1" alt="Flowers in the desert" %}
 
-![Purple and yellow flowers]({{ '/assets/images/chile/desierto-florido-3.jpg' | relative_url }})
+{% include photo.html src="chile/desierto-florido-3" alt="Purple and yellow flowers" %}
 
 After another night camping, I tried to go further south on a country road. It got worse
 and worse until I reached a washout, so I turned back and took the highway instead.
 
-![The washed-out country road]({{ '/assets/images/chile/washed-out-road.jpg' | relative_url }})
+{% include photo.html src="chile/washed-out-road" alt="The washed-out country road" %}
 
 ## Meeting a friend
 
@@ -68,4 +68,4 @@ station further south. I was a little worried about him riding alone, as he hadn
 much recently, but there was no need: he rode better than me. That evening we camped
 together.
 
-![Two tents at night]({{ '/assets/images/chile/two-tents-night.jpg' | relative_url }})
+{% include photo.html src="chile/two-tents-night" alt="Two tents at night" %}

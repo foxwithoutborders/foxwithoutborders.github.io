@@ -20,13 +20,13 @@ On 4 August I left Bogotá for the coffee region. At Cajamarca (Tolima) I left t
 and took the road over Toche towards Salento. Several locals had told me it was open. On
 the way up I saw quite a lot of wax palms.
 
-![Wax palms above the valley]({{ '/assets/images/colombia/toche-wax-palms.jpg' | relative_url }})
+{% include photo.html src="colombia/toche-wax-palms" alt="Wax palms above the valley" %}
 
 The road was easy on my adventure bike. I camped at about 3,080 m, under old forest trees
 just off the road. It was very quiet, apart from the wind in the old trees at night. The
 evening was mild; the early morning slightly fresh. There was no phone signal and no water.
 
-![The tent and motorcycle under the forest trees]({{ '/assets/images/colombia/toche-forest-camp.jpg' | relative_url }})
+{% include photo.html src="colombia/toche-forest-camp" alt="The tent and motorcycle under the forest trees" %}
 
 ## Salento, Filandia and Ulloa
 
@@ -47,7 +47,7 @@ impressive, but I liked that it shares its rooms with community organisations.
 Instead of the botanical garden I went to the cemetery, which is built into the slope in
 terraces.
 
-![The terraces of the cemetery in Marsella]({{ '/assets/images/colombia/marsella-cemetery-terraces.jpg' | relative_url }})
+{% include photo.html src="colombia/marsella-cemetery-terraces" alt="The terraces of the cemetery in Marsella" %}
 
 Many of the niches are painted with markings like JEP, CTI and dates from 2023 and 2024.
 There are plenty of them, and in between there are graves with family names. For decades,
@@ -60,7 +60,7 @@ both checked 12 December 2026). I found this disturbing. You would expect that i
 the sides kill each other in battles, not that they murder people and drop the bodies
 into rivers.
 
-![Niches with JEP and CTI markings]({{ '/assets/images/colombia/marsella-cemetery-niches.jpg' | relative_url }})
+{% include photo.html src="colombia/marsella-cemetery-niches" alt="Niches with JEP and CTI markings" %}
 
 I stopped at a big supermarket in Pereira to stock up on things the village shops don't
 have. An employee helped me find Queso Paipa, the aged cheese I had been looking for. At
@@ -83,9 +83,9 @@ only way in is through the park's entrance at Brisas, where an entrance fee is c
 12 December 2026). So on Saturday, 8 August, I rode the public road past the park instead,
 over the páramo from the Manizales side down to Murillo in Tolima.
 
-![The páramo below the Nevado del Ruiz]({{ '/assets/images/colombia/nevados-paramo-wide.jpg' | relative_url }})
+{% include photo.html src="colombia/nevados-paramo-wide" alt="The páramo below the Nevado del Ruiz" %}
 
-![The road through a slope full of frailejones]({{ '/assets/images/colombia/nevados-road-frailejones.jpg' | relative_url }})
+{% include photo.html src="colombia/nevados-road-frailejones" alt="The road through a slope full of frailejones" %}
 
 It was a very scenic ride, probably the most scenic I had ridden so far in Colombia. The
 road climbed to about 4,100 m.
@@ -95,7 +95,7 @@ aguapanela con queso: hot panela water with cheese in it. I ordered a chocolate 
 con queso and got a huge cup of chocolate, with cheese and bread on the side. The
 chocolate itself was very watery, not what I had expected.
 
-![Chocolate caliente with cheese and bread]({{ '/assets/images/colombia/murillo-chocolate-con-queso.jpg' | relative_url }})
+{% include photo.html src="colombia/murillo-chocolate-con-queso" alt="Chocolate caliente with cheese and bread" %}
 
 Clouds covered the peaks the whole morning, so I took the same way back and rode to Ulloa
 the same afternoon. I didn't stop in Santa Rosa de Cabal: I already had enough chorizo,
@@ -107,7 +107,7 @@ On Sunday I rode to Pijao, an easy first half in about an hour, and had an avena
 main square. Then I went on up the track towards the Paso de la Vaca, the pass on the border
 between Quindío and Tolima.
 
-![The páramo near the Paso de la Vaca, with the motorcycle on the track]({{ '/assets/images/colombia/chili-paramo-panorama.jpg' | relative_url }})
+{% include photo.html src="colombia/chili-paramo-panorama" alt="The páramo near the Paso de la Vaca, with the motorcycle on the track" %}
 
 The last 10 km were more of an enduro trail. I had to climb most of it in first gear, and
 even so the engine died five times. About 20 km into the way back I crashed: the loose
@@ -133,11 +133,11 @@ road. A bump made the bike jump, and I crashed into the mud slope beside the tra
 windshield was bent backwards. For the way back I took the paved road, which looked
 better, and it turned out to be worse, because of the landslides.
 
-![A landslide on the road back from Armenia]({{ '/assets/images/colombia/quake-landslide-traffic.jpg' | relative_url }})
+{% include photo.html src="colombia/quake-landslide-traffic" alt="A landslide on the road back from Armenia" %}
 
 In Alcalá the church and several other buildings were damaged.
 
-![Inside the church in Alcalá: the roof is gone and the floor is covered in debris]({{ '/assets/images/colombia/alcala-church-inside.jpg' | relative_url }})
+{% include photo.html src="colombia/alcala-church-inside" alt="Inside the church in Alcalá: the roof is gone and the floor is covered in debris" %}
 
 On my last evening at the finca the water stopped in the middle of my laundry, so I ran
 the machine on spin only and hung everything up.

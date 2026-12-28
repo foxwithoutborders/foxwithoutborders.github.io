@@ -18,7 +18,7 @@ rattling chain, and a higher bill than agreed. I was quite disappointed
 Then I headed north. At a random food stall by the road I ordered palm-weevil larvae and
 toasted ants, with some mashed plantain. I ate them whole, but they didn't taste of much.
 
-![Palm-weevil larvae, toasted ants and mashed plantain]({{ '/assets/images/peru/palm-weevil-larvae-and-ants.jpg' | relative_url }})
+{% include photo.html src="peru/palm-weevil-larvae-and-ants" alt="Palm-weevil larvae, toasted ants and mashed plantain" %}
 
 ## A broken chain
 
@@ -75,7 +75,7 @@ after. So we headed to the coast, to Máncora, at least to keep moving. We cross
 had clearly been flooded, but arrived safely, and the next day we left Peru at Huaquillas,
 which was fast.
 
-![Motorcycles at the border in Huaquillas]({{ '/assets/images/ecuador/huaquillas-border.jpg' | relative_url }})
+{% include photo.html src="ecuador/huaquillas-border" alt="Motorcycles at the border in Huaquillas" %}
 
 ## Across Ecuador in two days
 
@@ -88,7 +88,7 @@ inside. Later we had a hot milk drink with corn and cinnamon that tasted just li
 pudding children eat in Europe. It's called morocho, after the corn it is made from
 ([El Comercio – Morocho dulce](https://www.elcomercio.com/sabores/morocho-dulce-receta-tradicional-abraza-paladar-sabores/)).
 
-![Hot chocolate and bread with cheese in Ambato]({{ '/assets/images/ecuador/ambato-hot-chocolate.jpg' | relative_url }})
+{% include photo.html src="ecuador/ambato-hot-chocolate" alt="Hot chocolate and bread with cheese in Ambato" %}
 
 The next day we reached Rumichaca late in the afternoon. My fellow traveller didn't want to
 ride on into the night, so we stopped at Chachagüí. As we rode at different speeds, I went on
@@ -106,7 +106,7 @@ point I waited at a petrol station for the heaviest rain to pass. At 4 in the mo
 a bus stop and slept two hours on the bench before going on. I finally reached the coast at
 Rincón del Mar some 28 hours after leaving Chachagüí.
 
-![Waiting at a petrol station for the heaviest rain to pass]({{ '/assets/images/colombia/night-stop-in-the-rain.jpg' | relative_url }})
+{% include photo.html src="colombia/night-stop-in-the-rain" alt="Waiting at a petrol station for the heaviest rain to pass" %}
 
 ## Swimming in light
 
@@ -118,7 +118,7 @@ when you swim in it, your whole body starts to shine in the dark, as the movemen
 water makes the plankton light up. Unfortunately you need a very good camera to capture it,
 and many others on the boat were also disappointed with their pictures.
 
-![The plankton glowing, as far as a phone camera can show it]({{ '/assets/images/colombia/plankton-glow.jpg' | relative_url }})
+{% include photo.html src="colombia/plankton-glow" alt="The plankton glowing, as far as a phone camera can show it" %}
 
 Apart from the plankton, though, Rincón del Mar is mostly a touristy beach resort.
 
@@ -130,7 +130,7 @@ of them lived there because they were fed, so I wasn't really impressed. After a
 assistant suggested it, I took tinidazole, and the diarrhoea I had had since leaving Nauta
 started to improve.
 
-![A howler monkey in the park in Puerto Escondido]({{ '/assets/images/colombia/howler-monkey-puerto-escondido.jpg' | relative_url }})
+{% include photo.html src="colombia/howler-monkey-puerto-escondido" alt="A howler monkey in the park in Puerto Escondido" %}
 
 The following day I rode straight back to Medellín, as I had already seen Santa Fe de
 Antioquia.

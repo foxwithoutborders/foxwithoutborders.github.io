@@ -28,7 +28,7 @@ so I had to ride back down to buy it
 At Pisac I saw the Intiwatana and Pisaqa, but I don't really see why people make such a
 fuss about it.
 
-![The curved terraces of Pisac above the valley]({{ '/assets/images/peru/pisac-terraces.jpg' | relative_url }})
+{% include photo.html src="peru/pisac-terraces" alt="The curved terraces of Pisac above the valley" %}
 
 ## Ollantaytambo
 
@@ -36,7 +36,7 @@ Ollantaytambo was nice but very touristy. The road around the town was under con
 so I had to ride to the far end of town on a dusty gravel road and then come back into the
 village.
 
-![Fitted stone blocks at Ollantaytambo]({{ '/assets/images/peru/ollantaytambo-blocks.jpg' | relative_url }})
+{% include photo.html src="peru/ollantaytambo-blocks" alt="Fitted stone blocks at Ollantaytambo" %}
 
 ## Moray
 
@@ -44,14 +44,14 @@ I liked Moray because it was somehow different from the other sites in the regio
 walked around it for a while, but I had the impression that you see most of it in ten
 minutes.
 
-![The circular terraces of Moray]({{ '/assets/images/peru/moray-terraces.jpg' | relative_url }})
+{% include photo.html src="peru/moray-terraces" alt="The circular terraces of Moray" %}
 
 ## Chinchero
 
 Chinchero was a little disappointing. Google Maps showed photos that weren't of this site,
 which made me hope to see more than just terraces.
 
-![Terraces at Chinchero]({{ '/assets/images/peru/chinchero-terraces.jpg' | relative_url }})
+{% include photo.html src="peru/chinchero-terraces" alt="Terraces at Chinchero" %}
 
 ## Pikillaqta, Rumicolca and Tipón
 
@@ -60,9 +60,9 @@ little different from the other sites. Rumicolca, right next to it, goes well wi
 Tipón was nice, but after what I had seen in the previous days it no longer impressed me
 much.
 
-![A walled street at Pikillaqta]({{ '/assets/images/peru/pikillaqta-street.jpg' | relative_url }})
+{% include photo.html src="peru/pikillaqta-street" alt="A walled street at Pikillaqta" %}
 
-![The gateway of Rumicolca]({{ '/assets/images/peru/rumicolca-gateway.jpg' | relative_url }})
+{% include photo.html src="peru/rumicolca-gateway" alt="The gateway of Rumicolca" %}
 
 ## Tambomachay, Puka Pukara, Q'enqo and Saqsaywaman
 
@@ -71,9 +71,9 @@ Tambomachay and Puka Pukara were only worth it because they were on my way anywa
 Saqsaywaman was a good experience, as it probably came closest to what I would have seen
 at Machu Picchu.
 
-![The carved passage at Q'enqo]({{ '/assets/images/peru/qenqo-passage.jpg' | relative_url }})
+{% include photo.html src="peru/qenqo-passage" alt="The carved passage at Q'enqo" %}
 
-![The walls of Saqsaywaman]({{ '/assets/images/peru/saqsaywaman-walls.jpg' | relative_url }})
+{% include photo.html src="peru/saqsaywaman-walls" alt="The walls of Saqsaywaman" %}
 
 ## Chicha
 
