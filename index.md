@@ -1,27 +1,55 @@
 ---
-layout: home
+layout: page
 title: Overland by motorcycle in Latin America
 description: "A free notebook of overland travel: a 2026 motorcycle loop from Medellín to Ushuaia and back, with stories, border notes, costs and planning."
 ---
 
-**Overland, off the tourist track, finding out if people are the same everywhere.**
+<a class="hero" href="{{ '/2026/09/09/ancash-mountains-canon-del-pato-paron-punta-olimpica-chavin.html' | relative_url }}">
+  <img src="{{ '/assets/images/home/laguna-paron-artesonraju-800.jpg' | relative_url }}" srcset="{{ '/assets/images/home/laguna-paron-artesonraju-800.jpg' | relative_url }} 800w, {{ '/assets/images/peru/laguna-paron-artesonraju.jpg' | relative_url }} 1600w" sizes="(max-width: 800px) 100vw, 740px" alt="Laguna Parón with Artesonraju, Peru">
+</a>
+
+**July to December 2026, five countries, about 38,000 km on a small 250 cc motorcycle:
+from Medellín to Ushuaia and back.**
 
 This site is a free, open notebook of long overland journeys: how the vehicle was chosen and
 prepared, what the paperwork at each border really required, what things cost, and what it
-felt like to be there.
+felt like to be there. Most of the way I rode alone; for most of October a friend rode with me.
 
-## The first journey: Medellín to Ushuaia and back
+## Start here
 
-From July to December 2026 I rode a small motorcycle, a Suzuki V-Strom 250 SX bought new in
-Medellín, through Colombia, Ecuador, Peru and Chile down to Ushuaia in Argentina, and back
-north to Medellín, where I sold it. Most of the way I rode alone; for most of October a friend rode with me.
+<div class="start">
+  <a href="{{ '/route/' | relative_url }}"><strong>Route and stories</strong><span>The map and all stories in travel order.</span></a>
+  <a href="{{ '/planning/' | relative_url }}"><strong>Planning</strong><span>Buying the bike, costs, gear and riding.</span></a>
+  <a href="{{ '/countries/' | relative_url }}"><strong>Countries</strong><span>Borders, insurance, tolls and roads.</span></a>
+</div>
 
-- **Stories:** the journey as it happened, listed below, newest first.
-- **[Countries]({{ '/countries/' | relative_url }}):** borders, insurance, tolls and roads,
-  country by country.
-- **[Planning]({{ '/planning/' | relative_url }}):** buying and selling the bike, servicing,
-  riding, and what things cost.
+## Most read
 
-[![Map of the motorcycle route from Medellín to Ushuaia and back]({{ '/assets/images/route/route-map-small.jpg' | relative_url }})]({{ '/route/' | relative_url }})
+- [What a day cost, country by country]({{ '/planning/what-a-day-cost/' | relative_url }})
+- [Buying a motorcycle in Colombia]({{ '/planning/buying-a-motorcycle-in-colombia/' | relative_url }})
+- [The bike and what I carried]({{ '/planning/bike-and-gear/' | relative_url }})
 
-[See the route in detail]({{ '/route/' | relative_url }})
+## Moments from the trip
+
+<div class="moments">
+<a class="moment" href="{{ '/2026/11/04/ushuaia-to-santiago.html' | relative_url }}">
+  <img src="{{ '/assets/images/home/lago-general-carrera-800.jpg' | relative_url }}" srcset="{{ '/assets/images/home/lago-general-carrera-800.jpg' | relative_url }} 800w, {{ '/assets/images/chile/lago-general-carrera.jpg' | relative_url }} 1600w" sizes="(max-width: 600px) 50vw, 240px" alt="Lago General Carrera on the Carretera Austral" loading="lazy">
+  <span>Lago General Carrera on the Carretera Austral</span>
+</a>
+<a class="moment" href="{{ '/2026/10/29/sarmiento-to-ushuaia-and-ruta-j.html' | relative_url }}">
+  <img src="{{ '/assets/images/home/ruta-j-800.jpg' | relative_url }}" srcset="{{ '/assets/images/home/ruta-j-800.jpg' | relative_url }} 800w, {{ '/assets/images/argentina/ruta-j.jpg' | relative_url }} 1600w" sizes="(max-width: 600px) 50vw, 240px" alt="The motorcycle on Ruta J along the Beagle Channel" loading="lazy">
+  <span>Ruta J along the Beagle Channel, Tierra del Fuego</span>
+</a>
+<a class="moment" href="{{ '/2026/11/21/the-slow-boat-to-iquitos-and-back.html' | relative_url }}">
+  <img src="{{ '/assets/images/home/slow-boat-hammock-800.jpg' | relative_url }}" srcset="{{ '/assets/images/home/slow-boat-hammock-800.jpg' | relative_url }} 800w, {{ '/assets/images/peru/slow-boat-hammock.jpg' | relative_url }} 1600w" sizes="(max-width: 600px) 50vw, 240px" alt="My hammock on the slow boat" loading="lazy">
+  <span>Three days in a hammock on the slow boat to Iquitos</span>
+</a>
+<a class="moment" href="{{ '/2026/10/07/calama-to-cachi-chuquicamata-stargazing-paso-de-jama.html' | relative_url }}">
+  <img src="{{ '/assets/images/home/space-milky-way-800.jpg' | relative_url }}" srcset="{{ '/assets/images/home/space-milky-way-800.jpg' | relative_url }} 800w, {{ '/assets/images/chile/space-milky-way.jpg' | relative_url }} 1600w" sizes="(max-width: 600px) 50vw, 240px" alt="The Milky Way over San Pedro de Atacama" loading="lazy">
+  <span>The Milky Way over the Atacama desert</span>
+</a>
+<a class="moment" href="{{ '/2026/08/30/chachapoyas-leymebamba-kuelap-and-the-road-to-cajamarca.html' | relative_url }}">
+  <img src="{{ '/assets/images/home/kuelap-outer-wall-800.jpg' | relative_url }}" srcset="{{ '/assets/images/home/kuelap-outer-wall-800.jpg' | relative_url }} 800w, {{ '/assets/images/peru/kuelap-outer-wall.jpg' | relative_url }} 1600w" sizes="(max-width: 600px) 50vw, 240px" alt="The outer wall of Kuélap" loading="lazy">
+  <span>The outer wall of Kuélap, northern Peru</span>
+</a>
+</div>
